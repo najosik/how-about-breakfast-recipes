@@ -25526,7 +25526,7 @@
   "weather": "-5도/부분적으로 흐림",
   "failed": false,
   "calories": null,
-  "title": "고구마샐러드",
+  "title": "고구마 샐러드",
   "credit": null,
   "hashtags": [
    "고구마샐러드",
@@ -25536,9 +25536,9 @@
    "조식",
    "조식다이어리"
   ],
-  "intro": "20241129 #조식다이어리 1247, -5도/부분적으로 흐림\n첫눈이 왔다. 아직 가을을 다 보내지 못했는데, 겨울의 첫 마음이 불쑥 도착했다. 귀뚜라미도 제 울음을 못 그쳤는데, 하늘에 구멍이 난 듯 눈이 펑펑 쏟아졌다. 거리의 은행나무들은 잎을 다 키우지 못한 채, 노란 은행잎 대신 초록 잎사귀들을 서둘러 떨궜다. 간간이 들려오는 이른 첫눈 소식들은 누가 보낸 다급한 전언일까\n(이설야, 첫눈) \n첫눈의 기습을 떠올리며 조식 위에 눈처럼 하이얀 파마산치즈라도 얹을 걸 그랬나, 라고 시든 파슬리 다지다기 생각했다. #고구마샐러드",
-  "ingredients": "고구마 2개, 파슬리, 올리브오일, 소금, (드레싱) 미소 1/2t, 타히니 1t, 물 1T\n\n👉이렇게\n1. 고구마 껍질째 씻어서 0.5cm 두께로 자른다. \n2. 달군 팬에 올리브오일 두르고 고구마를 앞뒤로 굽는다. 소금소금 한다. \n3. 접시에 고구마 담고 드레싱 얹고 다진 파슬리 조금~\n\n#조식 #레시피 #미라클모닝 #샐러드",
-  "steps": null,
+  "intro": "20241129 #조식다이어리 1247, -5도/부분적으로 흐림\n첫눈이 왔다. 아직 가을을 다 보내지 못했는데, 겨울의 첫 마음이 불쑥 도착했다. 귀뚜라미도 제 울음을 못 그쳤는데, 하늘에 구멍이 난 듯 눈이 펑펑 쏟아졌다. 거리의 은행나무들은 잎을 다 키우지 못한 채, 노란 은행잎 대신 초록 잎사귀들을 서둘러 떨궜다. 간간이 들려오는 이른 첫눈 소식들은 누가 보낸 다급한 전언일까\n(이설야, 첫눈) \n\n첫눈의 기습을 떠올리며 조식 위에 눈처럼 하이얀 파마산치즈라도 얹을 걸 그랬나, 라고 시든 파슬리 다지다기 생각했다. #고구마샐러드",
+  "ingredients": "- 고구마 2개 \n- 파슬리 \n- 올리브오일 \n- 소금 \n- 드레싱(미소 1/2t, 타히니 1t, 물 1T)\n",
+  "steps": "1. 고구마 껍질째 씻어서 0.5cm 두께로 자른다. \n2. 달군 팬에 올리브오일 두르고 고구마를 앞뒤로 굽는다. 소금으로 간한다. \n3. 접시에 고구마 담고 드레싱 얹고 다진 파슬리 조금~",
   "raw": "20241129 #조식다이어리 1247, -5도/부분적으로 흐림\n\n첫눈이 왔다. 아직 가을을 다 보내지 못했는데, 겨울의 첫 마음이 불쑥 도착했다. 귀뚜라미도 제 울음을 못 그쳤는데, 하늘에 구멍이 난 듯 눈이 펑펑 쏟아졌다. 거리의 은행나무들은 잎을 다 키우지 못한 채, 노란 은행잎 대신 초록 잎사귀들을 서둘러 떨궜다. 간간이 들려오는 이른 첫눈 소식들은 누가 보낸 다급한 전언일까\n(이설야, 첫눈) \n\n첫눈의 기습을 떠올리며 조식 위에 눈처럼 하이얀 파마산치즈라도 얹을 걸 그랬나, 라고 시든 파슬리 다지다기 생각했다. #고구마샐러드\n\n👉재료는\n고구마 2개, 파슬리, 올리브오일, 소금, (드레싱) 미소 1/2t, 타히니 1t, 물 1T\n\n👉이렇게\n1. 고구마 껍질째 씻어서 0.5cm 두께로 자른다. \n2. 달군 팬에 올리브오일 두르고 고구마를 앞뒤로 굽는다. 소금소금 한다. \n3. 접시에 고구마 담고 드레싱 얹고 다진 파슬리 조금~\n\n#조식 #레시피 #미라클모닝 #샐러드",
   "image": "https://images.how-about-breakfast.com/images/1247.jpg",
   "gallery": [
@@ -25547,13 +25547,6 @@
    "https://images.how-about-breakfast.com/images/1247_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1247.mp4",
-  "_en": {
-   "hash": "c8588d39057bc4fc82c44df2a402994ad25b99f3d5f2b43095db6dff1c6bc845",
-   "title": "Sweet Potato Salad",
-   "intro": "20241129 #breakfastdiary 1247, -5°C/partly cloudy\nThe first snow came. I still hadn't fully let go of autumn, yet winter's first heart arrived out of nowhere. Even the crickets couldn't stop their crying, and snow poured down as if the sky had a hole punched in it. The gingko trees along the street, not yet done growing their leaves, hastily shed green leaves instead of the usual yellow ones. Who sent this urgent word of early first snow, arriving here and there\n(Lee Seol-ya, First Snow)\nThinking of the first snow's surprise attack, while mincing wilted parsley I thought — maybe I should have topped breakfast with parmesan cheese, white as snow. #sweetpotatosalad",
-   "ingredients": "2 sweet potatoes, parsley, olive oil, salt, (dressing) 1/2t miso, 1t tahini, 1T water\n\n👉Like this\n1. Wash the sweet potatoes with the skin on and cut into 0.5cm thick slices.\n2. Heat a pan with olive oil and grill the sweet potato slices on both sides. Salt salt.\n3. Plate the sweet potato, drizzle the dressing, and add a little minced parsley~\n\n#breakfast #recipe #miraclemorning #salad",
-   "steps": ""
-  },
   "page_id": "고구마샐러드"
  },
  {
