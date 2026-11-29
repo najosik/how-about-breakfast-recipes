@@ -50747,7 +50747,7 @@
   "weather": "8도/흐림, 16분/운동",
   "failed": false,
   "calories": null,
-  "title": "가지덮밥 모닝루틴 덮밥",
+  "title": "가지덮밥",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50769,9 +50769,9 @@
    "혼밥",
    "홈쿡"
   ],
-  "intro": "20221129, #조식다이어리 610, 8도/흐림, 16분/운동\n앱을 활용해 돈을 버는 '앱테크' 언급량은 2019년 1분기 대비 2022년 4~5월에 4.7배 증가했다. \n출석체크, 퀴즈 등의 간단한 미션을 수행하거나 광고를 시청하고 소소한 적립 포인트를 모으는 방식으로, 기업은 비교적 적은 비용으로 소비자에게 메시지를 전달할 수 있고 사람들은 큰 노력 없이 포인트를 쌓을 수 있다.\n하루에 수십 번씩 휴대폰 들여다보는 시간을 할애해 적은 노력으로 현금화하기 편리한 적립금을 쌓는 일종의 게임이다. 돈을 많이 벌겠다는 목적보다는 일상의 소소한 재미와 함께 포인트가 조금씩 쌓이는 기쁨을 얻을 수 있다.\n퍼블리 @publy.co , 2023 마케터를 위한 트렌드 노트\n출첵 같은 이런 고전적인 방식의 이벤트가 다시 유행하는 배경에는 (역시) 도무지 원하는 걸 얻을 수 없는 현실이 반영된 것 아닐까 하는 생각, 저것이 너무 요원하니 이거라도, 가령, 장어 비주얼의 가지덮밥 같은 \n채칼로 가지의 껍질을 벗기고 얇게 썰어 (스팀에) 찐다. 달군 팬에 올리브오일, 앞뒤로 익힌다. \n굴소스1, 간장3, 꿀1, 물을 적당히 부어 드레싱을 만들어 팬에 붓고 졸인다. 플레이팅하고 쪽파를 송송 썰어 #가지덮밥",
-  "ingredients": null,
-  "steps": null,
+  "intro": "20221129, #조식다이어리 610, 8도/흐림, 16분/운동\n앱을 활용해 돈을 버는 '앱테크' 언급량은 2019년 1분기 대비 2022년 4~5월에 4.7배 증가했다. \n출석체크, 퀴즈 등의 간단한 미션을 수행하거나 광고를 시청하고 소소한 적립 포인트를 모으는 방식으로, 기업은 비교적 적은 비용으로 소비자에게 메시지를 전달할 수 있고 사람들은 큰 노력 없이 포인트를 쌓을 수 있다.\n하루에 수십 번씩 휴대폰 들여다보는 시간을 할애해 적은 노력으로 현금화하기 편리한 적립금을 쌓는 일종의 게임이다. 돈을 많이 벌겠다는 목적보다는 일상의 소소한 재미와 함께 포인트가 조금씩 쌓이는 기쁨을 얻을 수 있다.\n(퍼블리 @publy.co , 2023 마케터를 위한 트렌드 노트)\n\n출첵 같은 이런 고전적인 방식의 이벤트가 다시 유행하는 배경에는 (역시) 도무지 원하는 걸 얻을 수 없는 현실이 반영된 것 아닐까 하는 생각, 저것이 너무 요원하니 이거라도, 가령, 장어 비주얼의 가지덮밥 같은 것 말이다. \n\n채칼로 가지의 껍질을 벗기고 얇게 썰어 (스팀에) 찐다. 달군 팬에 올리브오일, 앞뒤로 익힌다. \n굴소스1, 간장3, 꿀1, 물을 적당히 부어 드레싱을 만들어 팬에 붓고 졸인다. 플레이팅하고 쪽파를 송송 썰어 #가지덮밥",
+  "ingredients": "- 가지 2개(약 300g)\n- 올리브오일 1T\n- 굴소스 1T\n- 간장 3T\n- 꿀 1T\n- 물 5T\n- 밥 1공기\n- 쪽파 20g",
+  "steps": "1. 가지는 채칼이나 필러로 껍질을 벗기고 0.5cm 두께로 얇게 썬다.\n2. 김이 오른 찜기에 가지를 넣고 뚜껑을 덮어 3~5분, 말랑해질 때까지 찐다. \n3. 달군 팬에 올리브오일을 두르고 찐 가지를 중불에서 앞뒤로 1~2분씩 익힌다.\n4. 볼에 굴소스, 간장, 꿀, 물을 섞어 드레싱을 만든다.\n5. 팬에 4의 드레싱을 붓고 중약불에서 1~2분, 소스가 가지에 배어 걸쭉하고 윤기가 날 때까지 졸인다.\n6. 그릇에 밥을 담고 가지와 졸인 소스를 올린다.\n7. 쪽파를 송송 썰어 올린다.",
   "raw": "20221129, #조식다이어리 610, 8도/흐림, 16분/운동\n\n앱을 활용해 돈을 버는 '앱테크' 언급량은 2019년 1분기 대비 2022년 4~5월에 4.7배 증가했다. \n출석체크, 퀴즈 등의 간단한 미션을 수행하거나 광고를 시청하고 소소한 적립 포인트를 모으는 방식으로, 기업은 비교적 적은 비용으로 소비자에게 메시지를 전달할 수 있고 사람들은 큰 노력 없이 포인트를 쌓을 수 있다.\n하루에 수십 번씩 휴대폰 들여다보는 시간을 할애해 적은 노력으로 현금화하기 편리한 적립금을 쌓는 일종의 게임이다. 돈을 많이 벌겠다는 목적보다는 일상의 소소한 재미와 함께 포인트가 조금씩 쌓이는 기쁨을 얻을 수 있다.\n퍼블리 @publy.co , 2023 마케터를 위한 트렌드 노트\n\n출첵 같은 이런 고전적인 방식의 이벤트가 다시 유행하는 배경에는 (역시) 도무지 원하는 걸 얻을 수 없는 현실이 반영된 것 아닐까 하는 생각, 저것이 너무 요원하니 이거라도, 가령, 장어 비주얼의 가지덮밥 같은 \n\n채칼로 가지의 껍질을 벗기고 얇게 썰어 (스팀에) 찐다. 달군 팬에 올리브오일, 앞뒤로 익힌다. \n굴소스1, 간장3, 꿀1, 물을 적당히 부어 드레싱을 만들어 팬에 붓고 졸인다. 플레이팅하고 쪽파를 송송 썰어 #가지덮밥\n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #덮밥 #가지 #쪽파\n#breakfast #eggplant #scallion",
   "image": "https://images.how-about-breakfast.com/images/610.jpg",
   "gallery": [
@@ -50780,13 +50780,6 @@
    "https://images.how-about-breakfast.com/images/610_3.jpg",
    "https://images.how-about-breakfast.com/images/610_4.jpg"
   ],
-  "_en": {
-   "hash": "55da1569c87f64146f4152620b8be577c97c4183e2ed678a41de6fa5b7db35bf",
-   "title": "Eggplant Rice Bowl Morning Routine Rice Bowl",
-   "intro": "20221129 #breakfastdiary 610, 8°C/cloudy, 16 min/workout\nMentions of 'app-tech' — making money through apps — rose 4.7 times between Q1 2019 and April–May 2022. \nBy completing simple missions like daily check-ins or quizzes, or watching ads, people rack up small reward points; companies get to deliver their message to consumers at relatively low cost, and people can pile up points without much effort. \nIt's a kind of game where you spend the time you'd spend glancing at your phone dozens of times a day anyway, and turn it into easily cashable rewards with minimal effort. The point isn't so much making a lot of money as the small daily fun of watching the points slowly add up. \nPublly @publy.co, 2023 Trend Notes for Marketers \nI wonder if the resurgence of these old-school check-in style events reflects a reality where the things we actually want feel completely out of reach — so if that's too far off, we settle for this instead. Kind of like an eggplant rice bowl made to look like grilled eel. \nPeel the eggplant with a vegetable peeler, slice it thin, and steam it. Sear both sides in a hot, oiled pan. \nMake a sauce with 1 part oyster sauce, 3 parts soy sauce, 1 part honey and a splash of water, pour it into the pan, and let it reduce. Plate it up and sprinkle with sliced scallions. #eggplantricebowl",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "가지덮밥-모닝루틴-덮밥"
  },
  {
