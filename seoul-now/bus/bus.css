@@ -94,3 +94,7 @@
 .leaflet-tooltip.gu-label::before { display: none; }
 .gu-labels-off .leaflet-tooltip.gu-label { display: none; }
 .legend-line.gu { height: 0; border-top: 2px dashed #3d3a35; background: transparent !important; }
+
+/* 시간대(낮·밤) 전환 */
+.tod-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.tod-label { font-size: .85rem; font-weight: 600; color: var(--muted); }

@@ -29,8 +29,11 @@
       stopsH: "외국인 추정 이용이 많은 정류장",
       thStop: "정류장", thArs: "정류장 번호", thDong: "행정동", thUse: "승하차", thExp: "외국인 추정", thShare: "비중",
       tipHour: (h) => `${h}시`, tipExp: "외국인 추정", tipUse: "전체 승하차", tipShare: "비중",
-      dongH: "낮 시간 외국인 비율이 높은 행정동",
-      dongDesc: "10~18시 생활인구 중 단기체류 외국인 비율(일평균). 버스 정류장이 있는 행정동만 표시합니다.",
+      dongH: (tod) => (tod === "night" ? "밤 시간 외국인 비율이 높은 행정동" : "낮 시간 외국인 비율이 높은 행정동"),
+      dongDesc: (tod, src) => (tod === "night"
+        ? "18~24시 생활인구 중 단기체류 외국인 비율(일평균). 밤 비율에는 숙소에 머무는 외국인도 포함되므로 '야간 체류 집중도'로 읽어 주세요."
+        : "10~18시 생활인구 중 단기체류 외국인 비율(일평균).") + (src === "hourly" ? "" : " 버스 정류장이 있는 행정동만 표시합니다."),
+      todLabel: "시간대", tod: { day: "낮 10~18시", night: "밤 18~24시" },
       thRank: "순위", thDongName: "행정동", thDongShare: "외국인 비율", thDongPop: "외국인 생활인구(시간당 평균)",
       methodH: "방법과 한계",
       method: [
@@ -49,9 +52,9 @@
       ],
       updated: (m, d) => `기준월 ${m} · 분석 ${d}`,
       mapH: "지도로 보기",
-      mapDesc: "행정동 색은 낮 시간 외국인 비율, 주황 원은 외국인 추정 이용이 많은 정류장(크기 = 이용량), 빨간 선은 선택한 노선입니다. 노선도는 정류장을 순서대로 이은 선이며 실제 운행 도로와 다를 수 있습니다.",
+      mapDesc: (tod) => `행정동 색은 ${tod === "night" ? "밤(18~24시)" : "낮(10~18시)"} 외국인 비율, 주황 원은 외국인 추정 이용이 많은 정류장(크기 = 이용량), 빨간 선은 선택한 노선입니다. 노선도는 정류장을 순서대로 이은 선이며 실제 운행 도로와 다를 수 있습니다.`,
       layerDong: "행정동 외국인 비율", layerHot: "주요 정류장", layerRoute: "선택 노선", layerGu: "자치구 경계", legendGu: "자치구 경계",
-      legendDong: "낮 시간 외국인 비율", legendHot: "외국인 추정 이용", legendRoute: "선택 노선",
+      legendDong: (tod) => (tod === "night" ? "밤 시간 외국인 비율" : "낮 시간 외국인 비율"), legendHot: "외국인 추정 이용", legendRoute: "선택 노선",
       noShare: "자료 없음",
       mapPrivacy: "배경 지도는 OpenStreetMap 서버에서 불러오며, 이때 접속 IP 등 기술 정보가 OpenStreetMap에 전달됩니다. 이 페이지는 쿠키나 분석 도구를 쓰지 않습니다.",
       mapAria: "서울 버스 외국인 이용 추정 지도",
@@ -83,8 +86,11 @@
       stopsH: "Stops with the most estimated foreign trips",
       thStop: "Stop", thArs: "Stop no.", thDong: "Neighborhood", thUse: "Trips", thExp: "Est. foreign", thShare: "Share",
       tipHour: (h) => `${h}:00`, tipExp: "Est. foreign", tipUse: "All trips", tipShare: "Share",
-      dongH: "Neighborhoods with the highest daytime foreign share",
-      dongDesc: "Short-stay foreigners as a share of the 10:00–18:00 living population (daily average). Only neighborhoods with bus stops.",
+      dongH: (tod) => (tod === "night" ? "Neighborhoods with the highest night-time foreign share" : "Neighborhoods with the highest daytime foreign share"),
+      dongDesc: (tod, src) => (tod === "night"
+        ? "Short-stay foreigners as a share of the 18:00–24:00 living population (daily average). Night shares include foreigners staying at their lodging, so read them as night-time presence."
+        : "Short-stay foreigners as a share of the 10:00–18:00 living population (daily average).") + (src === "hourly" ? "" : " Only neighborhoods with bus stops."),
+      todLabel: "Time of day", tod: { day: "Day 10:00–18:00", night: "Night 18:00–24:00" },
       thRank: "#", thDongName: "Neighborhood", thDongShare: "Foreign share", thDongPop: "Foreign population (avg per hour)",
       methodH: "Method & limits",
       method: [
@@ -103,9 +109,9 @@
       ],
       updated: (m, d) => `Month ${m} · analyzed ${d}`,
       mapH: "Map",
-      mapDesc: "Neighborhood shading = daytime foreign share; orange circles = stops with the most estimated foreign trips (size = volume); red line = selected route. Route lines connect stops in order and may not follow actual roads.",
+      mapDesc: (tod) => `Neighborhood shading = ${tod === "night" ? "night-time (18–24h)" : "daytime (10–18h)"} foreign share; orange circles = stops with the most estimated foreign trips (size = volume); red line = selected route. Route lines connect stops in order and may not follow actual roads.`,
       layerDong: "Foreign share by neighborhood", layerHot: "Top stops", layerRoute: "Selected route", layerGu: "District borders", legendGu: "District border",
-      legendDong: "Daytime foreign share", legendHot: "Est. foreign trips", legendRoute: "Selected route",
+      legendDong: (tod) => (tod === "night" ? "Night-time foreign share" : "Daytime foreign share"), legendHot: "Est. foreign trips", legendRoute: "Selected route",
       noShare: "No data",
       mapPrivacy: "Map tiles are loaded from OpenStreetMap servers, which receive technical data such as your IP address. This page uses no cookies or analytics.",
       mapAria: "Map of estimated foreign bus use in Seoul",
@@ -117,7 +123,10 @@
     },
   };
 
-  const state = { lang: "ko", metric: "exp", type: "", q: "", route: "" };
+  const state = { lang: "ko", metric: "exp", type: "", q: "", route: "", tod: "day" };
+  const TOD_HOURS = { day: [10, 18], night: [18, 23] };   // 포함 범위(시)
+  let hourly = null;          // dong-hourly.json(행정동×24시간 일평균). 없으면 요약값(낮)만
+  const todCache = new Map(); // tod -> Map(code -> {share, foreign})
   let data = null;
 
   const t = (k, ...a) => { const v = T[state.lang][k]; return typeof v === "function" ? v(...a) : v; };
@@ -162,11 +171,13 @@
     state.lang = lang === "en" || lang === "ko" ? lang : ((navigator.language || "").toLowerCase().startsWith("ko") ? "ko" : "en");
     if (p.get("metric") === "index") state.metric = "index";
     state.route = (p.get("route") || "").slice(0, 20);
+    state.tod = p.get("tod") === "night" ? "night" : "day";
   }
   function writeUrl() {
     const p = new URLSearchParams({ lang: state.lang });
     if (state.metric !== "exp") p.set("metric", state.metric);
     if (state.route) p.set("route", state.route);
+    if (state.tod === "night") p.set("tod", "night");
     history.replaceState(null, "", `${location.pathname}?${p}`);
   }
 
@@ -184,10 +195,10 @@
     $("lbl-type").textContent = t("lblType");
     $("lbl-q").textContent = t("lblQ");
     $("q").placeholder = t("qPh");
-    $("dong-h").textContent = t("dongH");
-    $("dong-desc").textContent = t("dongDesc");
+    $("dong-h").textContent = t("dongH", state.tod);
+    $("dong-desc").textContent = t("dongDesc", state.tod, hourly ? "hourly" : "summary");
     $("map-h").textContent = t("mapH");
-    $("map-desc").textContent = t("mapDesc");
+    $("map-desc").textContent = t("mapDesc", state.tod);
     $("map-privacy").textContent = t("mapPrivacy");
     $("map").setAttribute("aria-label", t("mapAria"));
     $("hot-h").textContent = t("hotH");
@@ -294,11 +305,41 @@
         el("td", { class: "num", text: fmt(s.use) }), el("td", { class: "num", text: fmt(s.exp) }), el("td", { class: "num", text: pct(s.index, 2) })))));
   }
 
+  // 시간대별 행정동 외국인 비율·인원(일평균, 시간당 평균). dong-hourly.json에서 계산
+  function todShares(tod) {
+    if (!hourly) return null;
+    if (todCache.has(tod)) return todCache.get(tod);
+    const [h0, h1] = TOD_HOURS[tod], n = h1 - h0 + 1, out = new Map();
+    for (const [code, row] of Object.entries(hourly.dongs || {})) {
+      const a = row && row.all;
+      if (!a || !Array.isArray(a.f) || !Array.isArray(a.l) || a.f.length !== 24 || a.l.length !== 24) continue;
+      let f = 0, l = 0;
+      for (let h = h0; h <= h1; h++) { f += Number(a.f[h]) || 0; l += Number(a.l[h]) || 0; }
+      if (f + l > 0) out.set(code, { name: String(row.name || ""), share: f / (f + l), foreign: f / n });
+    }
+    todCache.set(tod, out);
+    return out;
+  }
+  function topDongs() {
+    const m = todShares(state.tod);
+    if (!m) return data.topDongs || [];
+    return [...m.values()].sort((a, b) => b.share - a.share).slice(0, 20);
+  }
+  function renderTod() {
+    $("tod-label").textContent = t("todLabel");
+    $("tod-chips").hidden = !hourly;
+    $("tod-chips").setAttribute("aria-label", t("todLabel"));
+    $("tod-btns").replaceChildren(...["day", "night"].map((k) => el("button", {
+      type: "button", class: "chip" + (state.tod === k ? " active" : ""), "aria-pressed": String(state.tod === k), text: t("tod")[k],
+      onclick: () => { if (state.tod === k) return; state.tod = k; writeUrl(); renderAll(); },
+    })));
+  }
+
   function renderDongs() {
     $("dongs").replaceChildren(
       el("thead", {}, el("tr", {}, el("th", { class: "num", text: t("thRank") }), el("th", { text: t("thDongName") }),
         el("th", { class: "num", text: t("thDongShare") }), el("th", { class: "num", text: t("thDongPop") }))),
-      el("tbody", {}, ...(data.topDongs || []).map((d, i) => el("tr", {},
+      el("tbody", {}, ...topDongs().map((d, i) => el("tr", {},
         el("td", { class: "num", text: String(i + 1) }), el("td", { text: d.name }),
         el("td", { class: "num", text: pct(d.share) }), el("td", { class: "num", text: fmt(d.foreign) })))));
   }
@@ -355,7 +396,7 @@
     const line = el("span", { class: "legend-line" }); line.style.background = ROUTE_COLOR;
     const guLine = el("span", { class: "legend-line gu" }); guLine.style.background = GU_COLOR;
     $("map-legend").replaceChildren(
-      el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendDong") }),
+      el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendDong", state.tod) }),
         ...ranges.flatMap((r, i) => [sw(SHARE_COLORS[i]), el("span", { text: r })])),
       el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendHot") }), dot(8), dot(14), dot(22)),
       el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendRoute") }), line),
@@ -420,18 +461,34 @@
     map.getContainer().classList.toggle("gu-labels-off", map.getZoom() < 11);
   }
 
+  function dongShare(p) {
+    const m = todShares(state.tod);
+    if (!m) return state.tod === "day" ? p.share : null;
+    const v = m.get(String(p.code));
+    return v ? v.share : null;
+  }
+  async function loadHourly() {
+    if (hourly) return;
+    try {
+      const res = await fetch("data/dong-hourly.json", { cache: "no-cache", credentials: "omit" });
+      if (!res.ok) return;
+      const j = await res.json();
+      if (j && j.dongs && typeof j.dongs === "object") { hourly = j; todCache.clear(); }
+    } catch { /* 없으면 낮(요약값)만 */ }
+  }
+
   function buildDongLayer() {
     if (!map || !dongGeo) return;
     if (dongLayer) dongLayer.remove();
     dongLayer = L.geoJSON(dongGeo, {
       style: (f) => {
-        const c = shareColor(f.properties.share);
+        const c = shareColor(dongShare(f.properties));
         return { color: "#ffffff", weight: 0.6, fillColor: c || "#000", fillOpacity: c ? 0.6 : 0 };
       },
       onEachFeature: (f, layer) => {
         const p = f.properties;
         layer.bindTooltip(() => tipEl(String(p.name || ""), [
-          `${t("legendDong")}: ${p.share == null ? t("noShare") : pct(p.share)}`]), { sticky: true });
+          `${t("legendDong", state.tod)}: ${dongShare(p) == null ? t("noShare") : pct(dongShare(p))}`]), { sticky: true });
       },
     });
   }
@@ -465,8 +522,8 @@
     }
     if (state.route !== r.no) return;   // 그사이 다른 노선을 선택한 경우
     const pts = rd.stops.filter((s) => Number.isFinite(s[2]) && Number.isFinite(s[3]));
-    if (pts.length < 2) { $("map-desc").textContent = `${t("mapDesc")} ${t("routeNoMap")}`; return; }
-    $("map-desc").textContent = t("mapDesc");
+    if (pts.length < 2) { $("map-desc").textContent = `${t("mapDesc", state.tod)} ${t("routeNoMap")}`; return; }
+    $("map-desc").textContent = t("mapDesc", state.tod);
     // 좌표 없는(서울 밖) 정류장에서 선을 끊어 직선이 엉뚱하게 이어지지 않게 함
     const segs = []; let cur = [];
     for (const s of rd.stops) {
@@ -517,6 +574,7 @@
     renderDetail();
     renderHot();
     renderDongs();
+    renderTod();
     if (map) { buildGuLayer(); buildDongLayer(); buildHotLayer(); syncLayers(); showRouteOnMap(); }  // 언어 전환 시 툴팁 갱신
   }
 
@@ -547,6 +605,8 @@
       $("status").hidden = true;
       renderAll();
       setupMap();
+      // 시간대 전환용 행정동×시간 자료는 따로 받아, 오면 표·지도를 다시 그림(없으면 낮 요약값으로 계속)
+      loadHourly().then(() => { if (hourly) renderAll(); });
     } catch {
       $("status").textContent = t("loadError");
     }
