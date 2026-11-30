@@ -370,6 +370,7 @@
     서대문구: "Seodaemun", 마포구: "Mapo", 양천구: "Yangcheon", 강서구: "Gangseo", 구로구: "Guro", 금천구: "Geumcheon",
     영등포구: "Yeongdeungpo", 동작구: "Dongjak", 관악구: "Gwanak", 서초구: "Seocho", 강남구: "Gangnam", 송파구: "Songpa", 강동구: "Gangdong" };
   const routeCache = new Map();
+  let routeGen = 0, fittedRoute = null;
 
   const shareColor = (v) => (v == null ? null : SHARE_COLORS[SHARE_BREAKS.filter((b) => v >= b).length]);
 
@@ -505,8 +506,11 @@
       `${t("tipShare")}: ${pct(h.index, 2)}`, `${t("tipRoutes")}: ${(h.routes || []).join(", ")}`]))));
   }
 
+  // 노선 그리기가 겹쳐 호출돼도(첫 로딩·시간대 자료 도착·언어 전환) 마지막 호출만 지도에 남도록 세대 번호로 막는다.
+  // 예전에는 두 호출이 각각 그린 선 중 하나가 변수에서 빠져 체크박스로 지워지지 않았다.
   async function showRouteOnMap() {
     if (!map) return;
+    const gen = ++routeGen;
     if (routeLayer) { routeLayer.remove(); routeLayer = null; }
     const r = data && data.routes.find((x) => x.no === state.route);
     if (!r || !/^[0-9a-f]{12}$/.test(r.id || "")) return;
@@ -520,7 +524,7 @@
         routeCache.set(r.id, rd);
       } catch { return; }
     }
-    if (state.route !== r.no) return;   // 그사이 다른 노선을 선택한 경우
+    if (state.route !== r.no || gen !== routeGen) return;   // 그사이 다른 노선 선택·새 호출이 있으면 그리지 않음
     const pts = rd.stops.filter((s) => Number.isFinite(s[2]) && Number.isFinite(s[3]));
     if (pts.length < 2) { $("map-desc").textContent = `${t("mapDesc", state.tod)} ${t("routeNoMap")}`; return; }
     $("map-desc").textContent = t("mapDesc", state.tod);
@@ -532,6 +536,7 @@
     }
     if (cur.length) segs.push(cur);
     const maxExp = Math.max(...pts.map((s) => s[5]), 1);
+    if (routeLayer) routeLayer.remove();
     routeLayer = L.layerGroup([
       L.polyline(segs, { pane: "routePane", color: ROUTE_COLOR, weight: 4, opacity: 0.85 }),
       ...pts.map((s) => L.circleMarker([s[2], s[3]], {
@@ -542,7 +547,11 @@
         `${t("tipShare")}: ${pct(s[4] ? s[5] / s[4] : 0, 2)}`].filter(Boolean)))),
     ]);
     syncLayers();
-    map.fitBounds(L.latLngBounds(pts.map((s) => [s[2], s[3]])), { padding: [24, 24], maxZoom: 15 });
+    // 지도 맞춤은 노선이 바뀌었을 때만(시간대·언어 전환 때 보던 위치가 튀지 않게)
+    if (fittedRoute !== r.no) {
+      fittedRoute = r.no;
+      map.fitBounds(L.latLngBounds(pts.map((s) => [s[2], s[3]])), { padding: [24, 24], maxZoom: 15 });
+    }
   }
 
   function syncLayers() {
