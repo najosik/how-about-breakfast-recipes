@@ -50,7 +50,7 @@
       updated: (m, d) => `기준월 ${m} · 분석 ${d}`,
       mapH: "지도로 보기",
       mapDesc: "행정동 색은 낮 시간 외국인 비율, 주황 원은 외국인 추정 이용이 많은 정류장(크기 = 이용량), 빨간 선은 선택한 노선입니다. 노선도는 정류장을 순서대로 이은 선이며 실제 운행 도로와 다를 수 있습니다.",
-      layerDong: "행정동 외국인 비율", layerHot: "주요 정류장", layerRoute: "선택 노선",
+      layerDong: "행정동 외국인 비율", layerHot: "주요 정류장", layerRoute: "선택 노선", layerGu: "자치구 경계", legendGu: "자치구 경계",
       legendDong: "낮 시간 외국인 비율", legendHot: "외국인 추정 이용", legendRoute: "선택 노선",
       noShare: "자료 없음",
       mapPrivacy: "배경 지도는 OpenStreetMap 서버에서 불러오며, 이때 접속 IP 등 기술 정보가 OpenStreetMap에 전달됩니다. 이 페이지는 쿠키나 분석 도구를 쓰지 않습니다.",
@@ -104,7 +104,7 @@
       updated: (m, d) => `Month ${m} · analyzed ${d}`,
       mapH: "Map",
       mapDesc: "Neighborhood shading = daytime foreign share; orange circles = stops with the most estimated foreign trips (size = volume); red line = selected route. Route lines connect stops in order and may not follow actual roads.",
-      layerDong: "Foreign share by neighborhood", layerHot: "Top stops", layerRoute: "Selected route",
+      layerDong: "Foreign share by neighborhood", layerHot: "Top stops", layerRoute: "Selected route", layerGu: "District borders", legendGu: "District border",
       legendDong: "Daytime foreign share", legendHot: "Est. foreign trips", legendRoute: "Selected route",
       noShare: "No data",
       mapPrivacy: "Map tiles are loaded from OpenStreetMap servers, which receive technical data such as your IP address. This page uses no cookies or analytics.",
@@ -320,8 +320,14 @@
   const SHARE_COLORS = ["#eef3fb", "#c6d7ef", "#8fb0de", "#4a7cc2", "#1d4f9a"];
   const HOT_COLOR = "#e8590c";
   const ROUTE_COLOR = "#c8102e";
-  const layersOn = { dong: true, hot: true, route: true };
-  let map = null, dongLayer = null, hotLayer = null, routeLayer = null, dongGeo = null;
+  const layersOn = { gu: true, dong: true, hot: true, route: true };
+  let map = null, dongLayer = null, hotLayer = null, routeLayer = null, dongGeo = null, guLayer = null, guGeo = null;
+  const GU_COLOR = "#3d3a35";
+  // 자치구 영문 표기(영어 화면 이름표)
+  const GU_EN = { 종로구: "Jongno", 중구: "Jung", 용산구: "Yongsan", 성동구: "Seongdong", 광진구: "Gwangjin", 동대문구: "Dongdaemun",
+    중랑구: "Jungnang", 성북구: "Seongbuk", 강북구: "Gangbuk", 도봉구: "Dobong", 노원구: "Nowon", 은평구: "Eunpyeong",
+    서대문구: "Seodaemun", 마포구: "Mapo", 양천구: "Yangcheon", 강서구: "Gangseo", 구로구: "Guro", 금천구: "Geumcheon",
+    영등포구: "Yeongdeungpo", 동작구: "Dongjak", 관악구: "Gwanak", 서초구: "Seocho", 강남구: "Gangnam", 송파구: "Songpa", 강동구: "Gangdong" };
   const routeCache = new Map();
 
   const shareColor = (v) => (v == null ? null : SHARE_COLORS[SHARE_BREAKS.filter((b) => v >= b).length]);
@@ -331,7 +337,7 @@
   }
 
   function renderLayerToggles() {
-    const items = [["dong", "layerDong"], ["hot", "layerHot"], ["route", "layerRoute"]];
+    const items = [["gu", "layerGu"], ["dong", "layerDong"], ["hot", "layerHot"], ["route", "layerRoute"]];
     $("layer-toggles").replaceChildren(...items.map(([k, label]) => {
       const cb = el("input", { type: "checkbox" });
       cb.checked = layersOn[k];
@@ -347,11 +353,13 @@
     const sw = (c) => { const n = el("span", { class: "legend-swatch" }); n.style.background = c; return n; };
     const dot = (d) => { const n = el("span", { class: "legend-dot" }); n.style.cssText = `width:${d}px;height:${d}px;background:${HOT_COLOR}`; return n; };
     const line = el("span", { class: "legend-line" }); line.style.background = ROUTE_COLOR;
+    const guLine = el("span", { class: "legend-line gu" }); guLine.style.background = GU_COLOR;
     $("map-legend").replaceChildren(
       el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendDong") }),
         ...ranges.flatMap((r, i) => [sw(SHARE_COLORS[i]), el("span", { text: r })])),
       el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendHot") }), dot(8), dot(14), dot(22)),
-      el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendRoute") }), line));
+      el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendRoute") }), line),
+      el("div", { class: "legend-group" }, el("span", { class: "legend-title", text: t("legendGu") }), guLine));
   }
 
   function initMap() {
@@ -362,6 +370,8 @@
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     }).addTo(map);
     map.attributionControl.setPrefix(false);
+    map.createPane("guPane").style.zIndex = 440;   // 행정동 색칠(400) 위, 정류장(450) 아래
+    map.getPane("guPane").style.pointerEvents = "none";
     map.createPane("hotPane").style.zIndex = 450;
     map.createPane("routePane").style.zIndex = 460;
     // 페이지 스크롤과 충돌하지 않도록 지도를 클릭한 뒤에만 휠 확대
@@ -377,6 +387,37 @@
       const gj = await res.json();
       if (gj && gj.type === "FeatureCollection" && Array.isArray(gj.features)) dongGeo = gj;
     } catch { /* 지도 경계 없이도 나머지는 동작 */ }
+  }
+
+  async function loadGu() {
+    if (guGeo) return;
+    try {
+      const res = await fetch("data/gu.geojson", { cache: "no-cache", credentials: "omit" });
+      if (!res.ok) return;
+      const gj = await res.json();
+      if (gj && gj.type === "FeatureCollection" && Array.isArray(gj.features)) guGeo = gj;
+    } catch { /* 경계선 없이도 나머지는 동작 */ }
+  }
+
+  // 자치구 경계선 + 이름표(이름표는 DOM 노드로 만들어 HTML 문자열을 쓰지 않음)
+  function buildGuLayer() {
+    if (!map || !guGeo) return;
+    if (guLayer) guLayer.remove();
+    const lines = L.geoJSON(guGeo, { pane: "guPane", interactive: false,
+      style: () => ({ color: GU_COLOR, weight: 1.8, opacity: 0.85, dashArray: "6 4", fill: false }) });
+    const labels = guGeo.features.filter((f) => Array.isArray(f.properties.label)).map((f) => {
+      const ko = String(f.properties.name || "");
+      const node = el("span", { text: state.lang === "en" ? (GU_EN[ko] || ko) : ko });
+      return L.tooltip({ permanent: true, direction: "center", className: "gu-label", interactive: false, pane: "guPane" })
+        .setLatLng([f.properties.label[1], f.properties.label[0]]).setContent(node);
+    });
+    guLayer = L.layerGroup([lines, ...labels]);
+    syncGuLabels();
+  }
+  // 너무 멀리서 볼 때는 이름표를 숨겨 겹침 방지
+  function syncGuLabels() {
+    if (!map) return;
+    map.getContainer().classList.toggle("gu-labels-off", map.getZoom() < 11);
   }
 
   function buildDongLayer() {
@@ -449,7 +490,7 @@
 
   function syncLayers() {
     if (!map) return;
-    for (const [k, layer] of [["dong", dongLayer], ["hot", hotLayer], ["route", routeLayer]]) {
+    for (const [k, layer] of [["gu", guLayer], ["dong", dongLayer], ["hot", hotLayer], ["route", routeLayer]]) {
       if (!layer) continue;
       if (layersOn[k] && !map.hasLayer(layer)) layer.addTo(map);
       if (!layersOn[k] && map.hasLayer(layer)) layer.remove();
@@ -459,7 +500,9 @@
   async function setupMap() {
     initMap();
     if (!map) return;
-    await loadDongs();
+    await Promise.all([loadDongs(), loadGu()]);
+    map.on("zoomend", syncGuLabels);
+    buildGuLayer();
     buildDongLayer();
     buildHotLayer();
     syncLayers();
@@ -474,7 +517,7 @@
     renderDetail();
     renderHot();
     renderDongs();
-    if (map) { buildDongLayer(); buildHotLayer(); syncLayers(); showRouteOnMap(); }  // 언어 전환 시 툴팁 갱신
+    if (map) { buildGuLayer(); buildDongLayer(); buildHotLayer(); syncLayers(); showRouteOnMap(); }  // 언어 전환 시 툴팁 갱신
   }
 
   function validData(j) {
