@@ -38558,7 +38558,7 @@
   "weather": "-7도/맑음",
   "failed": false,
   "calories": null,
-  "title": "오이샐러드 나의로컬푸드샐러드 오이",
+  "title": "오이 샐러드",
   "credit": null,
   "hashtags": [
    "나의로컬푸드샐러드",
@@ -38571,8 +38571,8 @@
    "조식다이어리"
   ],
   "intro": "20231130, #조식다이어리 908, -7도/맑음\n재료: 오이 1개, 래디시 4개, 양파 1/4개, 호박씨 2T, 비네그레트 드레싱(올리브 오일 3T, 화이트와인 비니거 1T, 호그레인 머스타드 1t) \n오이와 래디시는 채칼에 썬다. 양파는 썰어서 미리 물에 담가 둔다. 호박씨는 팬에 살짝 볶아서 준비힌다. \n볼에 오이, 래디시, 양파, 호박씨를 넣고 비네그레트 드레싱 뿌리고 골고루 섞는다. 아주 간단하다. \n#나의로컬푸드샐러드 레시피 입니다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 오이 1/2개\n- 래디시 3개\n- 양파 1/6개\n- 호박씨 10g\n- 비네그레트(올리브오일 1T, 화이트와인 비니거 2t, 홀그레인 머스터드 1/2t, 소금 한 꼬집)\n- 후추 약간",
+  "steps": "1. 양파는 얇게 썰어 찬물에 10분 이상 담가 매운맛을 뺀 뒤, 물기를 꼼꼼히 짠다.\n2. 오이와 래디시는 채칼로 얇게 썬다.\n3. 호박씨는 마른 팬에서 중약불로 1~2분, 톡톡 튀며 고소한 향이 날 때까지 볶는다.\n4. 올리브오일, 화이트와인 비니거, 홀그레인 머스터드, 소금을 섞어 비네그레트를 만든다.\n5. 볼에 오이, 래디시, 양파, 호박씨를 넣고 드레싱을 뿌려 골고루 섞는다.\n6. 접시에 담고 후추를 갈아 뿌린다.",
   "raw": "20231130, #조식다이어리 908, -7도/맑음\n\n#오이샐러드\n\n재료: 오이 1개, 래디시 4개, 양파 1/4개, 호박씨 2T, 비네그레트 드레싱(올리브 오일 3T, 화이트와인 비니거 1T, 호그레인 머스타드 1t) \n\n오이와 래디시는 채칼에 썬다. 양파는 썰어서 미리 물에 담가 둔다. 호박씨는 팬에 살짝 볶아서 준비힌다. \n볼에 오이, 래디시, 양파, 호박씨를 넣고 비네그레트 드레싱 뿌리고 골고루 섞는다. 아주 간단하다. \n\n#나의로컬푸드샐러드 레시피 입니다. \n\n#조식 #레시피 #미라클모닝 #샐러드 #오이",
   "image": "https://images.how-about-breakfast.com/images/908.jpg",
   "gallery": [
@@ -38580,13 +38580,6 @@
    "https://images.how-about-breakfast.com/images/908_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/908.mp4",
-  "_en": {
-   "hash": "e315fb341a7abfb48840df2a2e818ebdc62cdd1c4126d81d7efb455bb95ca1f5",
-   "title": "Cucumber Salad",
-   "intro": "20231130, #breakfastdiary 908, -7°C/clear\nIngredients: 1 cucumber, 4 radishes, 1/4 onion, 2T pumpkin seeds, vinaigrette (3T olive oil, 1T white wine vinegar, 1t whole grain mustard) \nSlice the cucumber and radishes on a mandoline. Slice the onion and soak it in water ahead of time. Lightly toast the pumpkin seeds in a pan. \nIn a bowl, combine the cucumber, radishes, onion, and pumpkin seeds, drizzle with the vinaigrette, and toss evenly. Really simple. \nFrom the #mylocalfoodsalad recipe.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "오이샐러드-나의로컬푸드샐러드-오이"
  },
  {
