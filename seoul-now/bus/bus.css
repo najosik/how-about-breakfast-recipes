@@ -87,3 +87,10 @@
 .leaflet-container a.leaflet-popup-close-button { color: #333; }
 .route-link { border: 0; background: none; padding: 0; color: var(--on); text-decoration: underline; cursor: pointer; font: inherit; }
 @media (max-width: 560px) { .map { height: 420px; } }
+
+/* 자치구 경계 이름표 */
+.leaflet-tooltip.gu-label { background: transparent; border: 0; box-shadow: none; padding: 0; color: #2b2925; font: 700 12px/1.2 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 2px #fff; white-space: nowrap; pointer-events: none; }
+.leaflet-tooltip.gu-label::before { display: none; }
+.gu-labels-off .leaflet-tooltip.gu-label { display: none; }
+.legend-line.gu { height: 0; border-top: 2px dashed #3d3a35; background: transparent !important; }
