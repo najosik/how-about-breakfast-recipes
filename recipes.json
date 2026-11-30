@@ -50705,7 +50705,7 @@
   "weather": "-9도/맑음, 19분/운동",
   "failed": false,
   "calories": null,
-  "title": "굴샐러드 모닝루틴 덮밥",
+  "title": "굴 샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50731,8 +50731,8 @@
    "홈쿡"
   ],
   "intro": "20221130, #조식다이어리 611, -9도/맑음, 19분/운동\n겨우 하루가 지났을 뿐인데 어제와 비교해서 온도 차이가 20도나 된다. 뜨끈한 국물이 필요한 아침이지만 적당한 재료가 없어서 차디찬 굴로 하루를 시작한다. 이한치한(以寒治寒)이다. \n어린잎채소에 굴, 레몬주스와 와인비니거, 핑크페퍼, #굴샐러드",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 어린잎채소 40g\n- 생굴 100g\n- 굴 헹구는 소금물(물 1컵 + 소금 1t)\n- 레몬즙 2t\n- 화이트와인 비니거 1t\n- 핑크페퍼 6~8알",
+  "steps": "1. 굴은 소금물에서 살살 흔들어 헹구고 껍데기 조각이 있는지 확인한 뒤 체에 밭쳐 키친타월로 물기를 닦는다.\n2. 어린잎채소는 찬물에 헹궈 물기를 꼼꼼히 털어 접시에 깐다.\n3. 레몬즙과 화이트와인 비니거를 섞는다.\n4. 어린잎 위에 굴을 올리고 3의 드레싱을 두른다.\n5. 핑크페퍼를 손가락으로 굵게 부숴 올린다. ",
   "raw": "20221130, #조식다이어리 611, -9도/맑음, 19분/운동\n\n겨우 하루가 지났을 뿐인데 어제와 비교해서 온도 차이가 20도나 된다. 뜨끈한 국물이 필요한 아침이지만 적당한 재료가 없어서 차디찬 굴로 하루를 시작한다. 이한치한(以寒治寒)이다. \n\n어린잎채소에 굴, 레몬주스와 와인비니거, 핑크페퍼, #굴샐러드\n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #덮밥 #샐러드 #굴 #어린잎채소 #핑크페퍼\n#breakfast #oyster #pinkpepper #salad ",
   "image": "https://images.how-about-breakfast.com/images/611.jpg",
   "gallery": [
@@ -50741,13 +50741,6 @@
    "https://images.how-about-breakfast.com/images/611_3.jpg",
    "https://images.how-about-breakfast.com/images/611_4.jpg"
   ],
-  "_en": {
-   "hash": "1b88fc4616b8eb4618e550cecbfdf2d942b63460889297bd8ed4eef9accece86",
-   "title": "Oyster Salad Morning Routine Rice Bowl",
-   "intro": "20221130 #breakfastdiary 611, -9°C/clear, 19 min/workout\nOnly a day has passed, but the temperature has dropped a whopping 20 degrees from yesterday. This is a morning that calls for something warm and soupy, but I don't have the right ingredients on hand, so I start the day with ice-cold oysters instead — fighting cold with cold, as the saying goes. \nBaby greens with oysters, lemon juice and wine vinegar, pink pepper. #oystersalad",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "굴샐러드-모닝루틴-덮밥"
  },
  {
