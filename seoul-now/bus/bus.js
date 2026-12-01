@@ -34,6 +34,12 @@
         ? "18~24시 생활인구 중 단기체류 외국인 비율(일평균). 밤 비율에는 숙소에 머무는 외국인도 포함되므로 '야간 체류 집중도'로 읽어 주세요."
         : "10~18시 생활인구 중 단기체류 외국인 비율(일평균).") + (src === "hourly" ? "" : " 버스 정류장이 있는 행정동만 표시합니다."),
       todLabel: "시간대", tod: { day: "낮 10~18시", night: "밤 18~24시" },
+      guH: "자치구별 외국인 생활인구 (낮·밤)",
+      guDesc: (ym) => `${ym} 일평균 단기체류 외국인 생활인구를 자치구별로 합쳤습니다. 낮 = 10~18시, 밤 = 18~24시 평균. 열 제목을 누르면 내림차순↔오름차순으로 정렬됩니다.`,
+      guInsight: (top, dPct, nPct) => `서울 단기체류 외국인의 ${dPct}(낮), ${nPct}(밤)가 ${top} 세 구에 머뭅니다.`,
+      guTh: { gu: "자치구", dShare: "서울 외국인 중 비중 · 낮", nShare: "비중 · 밤", dRatio: "구 인구 중 외국인 · 낮", nRatio: "외국인 · 밤", dPop: "외국인 수 · 낮", nPop: "외국인 수 · 밤" },
+      guDay: "낮", guNight: "밤", guTotal: "서울 전체",
+      guNote: "비중 = 그 구의 외국인 ÷ 서울 전체 외국인(구 합계 100%). 외국인 비율 = 그 구의 외국인 ÷ (내국인 + 외국인). 밤에는 숙소에 머무는 외국인도 포함됩니다. 추정치(서울시·KT 생활인구).",
       thRank: "순위", thDongName: "행정동", thDongShare: "외국인 비율", thDongPop: "외국인 생활인구(시간당 평균)",
       methodH: "방법과 한계",
       method: [
@@ -91,6 +97,12 @@
         ? "Short-stay foreigners as a share of the 18:00–24:00 living population (daily average). Night shares include foreigners staying at their lodging, so read them as night-time presence."
         : "Short-stay foreigners as a share of the 10:00–18:00 living population (daily average).") + (src === "hourly" ? "" : " Only neighborhoods with bus stops."),
       todLabel: "Time of day", tod: { day: "Day 10:00–18:00", night: "Night 18:00–24:00" },
+      guH: "Short-stay foreigners by district (day vs night)",
+      guDesc: (ym) => `Daily-average short-stay foreign living population for ${ym}, summed by district. Day = 10:00–18:00, night = 18:00–24:00. Tap a column heading to sort descending ↔ ascending.`,
+      guInsight: (top, dPct, nPct) => `${dPct} (day) and ${nPct} (night) of Seoul's short-stay foreigners are in just three districts: ${top}.`,
+      guTh: { gu: "District", dShare: "Share of Seoul · day", nShare: "Share · night", dRatio: "Foreign share of district · day", nRatio: "· night", dPop: "Foreigners · day", nPop: "Foreigners · night" },
+      guDay: "Day", guNight: "Night", guTotal: "Seoul total",
+      guNote: "Share of Seoul = district foreigners ÷ all Seoul foreigners (districts sum to 100%). Foreign share of district = foreigners ÷ (residents + foreigners). Night includes foreigners at their lodging. Estimates (Seoul/KT living population).",
       thRank: "#", thDongName: "Neighborhood", thDongShare: "Foreign share", thDongPop: "Foreign population (avg per hour)",
       methodH: "Method & limits",
       method: [
@@ -334,6 +346,68 @@
       onclick: () => { if (state.tod === k) return; state.tod = k; writeUrl(); renderAll(); },
     })));
   }
+
+  // ---------- 자치구별 낮·밤 ----------
+  let guSort = { key: "dShare", dir: "desc" };
+  function guRows() {
+    if (!hourly) return null;
+    const acc = new Map();
+    for (const [, row] of Object.entries(hourly.dongs || {})) {
+      const a = row && row.all, gu = String(row && row.name || "").split(" ")[0];
+      if (!gu || !a || !Array.isArray(a.f) || a.f.length !== 24 || !Array.isArray(a.l) || a.l.length !== 24) continue;
+      const g = acc.get(gu) || { gu, df: 0, dl: 0, nf: 0, nl: 0 };
+      for (let h = 10; h <= 18; h++) { g.df += Number(a.f[h]) || 0; g.dl += Number(a.l[h]) || 0; }
+      for (let h = 18; h <= 23; h++) { g.nf += Number(a.f[h]) || 0; g.nl += Number(a.l[h]) || 0; }
+      acc.set(gu, g);
+    }
+    const rows = [...acc.values()];
+    const DF = rows.reduce((s, r) => s + r.df, 0) || 1, NF = rows.reduce((s, r) => s + r.nf, 0) || 1;
+    return rows.map((r) => ({ gu: r.gu, dShare: r.df / DF, nShare: r.nf / NF,
+      dRatio: r.df / Math.max(1, r.df + r.dl), nRatio: r.nf / Math.max(1, r.nf + r.nl), dPop: r.df / 9, nPop: r.nf / 6 }));
+  }
+  function renderGu() {
+    const rows = guRows();
+    $("gu-sec").hidden = !rows;
+    if (!rows) return;
+    const th = t("guTh");
+    const ym = fmtMonth(String(hourly.month || ""));
+    $("gu-h").textContent = t("guH");
+    $("gu-desc").textContent = t("guDesc", ym);
+    $("gu-note").textContent = t("guNote");
+    const name = (g) => (state.lang === "en" ? (GU_EN[g] || g) : g);
+    const sep = state.lang === "ko" ? "·" : ", ";
+    const dTop = [...rows].sort((a, b) => b.dShare - a.dShare).slice(0, 3);
+    const nOfD = dTop.reduce((s, r) => s + r.nShare, 0);
+    $("gu-insight").textContent = t("guInsight", dTop.map((r) => name(r.gu)).join(sep), pct(dTop.reduce((s, r) => s + r.dShare, 0)), pct(nOfD));
+    const dot = (c, txt) => { const d = el("span", { class: "legend-dot" }); d.style.width = d.style.height = "10px"; d.style.background = c; return el("span", {}, d, ` ${txt}`); };
+    $("gu-legend").replaceChildren(dot(cssVar("--c-day", "#c9782a"), t("guDay")), dot(cssVar("--c-night", "#3b4cc0"), t("guNight")));
+    const k = guSort.key, dir = guSort.dir === "asc" ? 1 : -1;
+    const sorted = [...rows].sort((a, b) => dir * (a[k] - b[k]) || a.gu.localeCompare(b.gu));
+    const maxS = Math.max(...rows.map((r) => Math.max(r.dShare, r.nShare)), 0.01);
+    const cols = [["gu", th.gu, false], ["dShare", th.dShare, true], ["nShare", th.nShare, true], ["dRatio", th.dRatio, true], ["nRatio", th.nRatio, true], ["dPop", th.dPop, true], ["nPop", th.nPop, true]];
+    const head = cols.map(([key, label, num]) => {
+      if (key === "gu") return el("th", { scope: "col", text: label });
+      const on = guSort.key === key;
+      return el("th", { class: "num sortable" + (on ? " on" : ""), scope: "col", "aria-sort": on ? (guSort.dir === "desc" ? "descending" : "ascending") : "none" },
+        el("button", { type: "button", class: "sort-btn", "data-sort": key, onclick: () => {
+          guSort = guSort.key === key ? { key, dir: guSort.dir === "desc" ? "asc" : "desc" } : { key, dir: "desc" };
+          renderGu(); const b = $("gu-table").querySelector(`button[data-sort="${key}"]`); if (b) b.focus();
+        } }, label, el("span", { class: "sort-ico", "aria-hidden": "true", text: on ? (guSort.dir === "desc" ? "▼" : "▲") : "↕" })));
+    });
+    const bar = (v, cls) => { const s = el("span", { class: `gbar ${cls}` }); s.style.width = `${(v / maxS) * 100}%`; return s; };
+    const tot = rows.reduce((a, r) => ({ dPop: a.dPop + r.dPop, nPop: a.nPop + r.nPop }), { dPop: 0, nPop: 0 });
+    $("gu-table").replaceChildren(
+      el("thead", {}, el("tr", {}, ...head)),
+      el("tbody", {}, ...sorted.map((r) => el("tr", {},
+        el("td", { class: "gu-name" }, el("span", { text: name(r.gu) }),
+          el("span", { class: "gbars", "aria-hidden": "true" }, bar(r.dShare, "day"), bar(r.nShare, "night"))),
+        el("td", { class: "num", text: pct(r.dShare) }), el("td", { class: "num", text: pct(r.nShare) }),
+        el("td", { class: "num", text: pct(r.dRatio) }), el("td", { class: "num", text: pct(r.nRatio) }),
+        el("td", { class: "num", text: fmt(r.dPop) }), el("td", { class: "num", text: fmt(r.nPop) })))),
+      el("tfoot", {}, el("tr", {}, el("th", { scope: "row", text: t("guTotal") }), el("td", { class: "num", text: "100%" }), el("td", { class: "num", text: "100%" }),
+        el("td", { class: "num", text: "" }), el("td", { class: "num", text: "" }), el("td", { class: "num", text: fmt(tot.dPop) }), el("td", { class: "num", text: fmt(tot.nPop) }))));
+  }
+  const cssVar = (n, fb) => (getComputedStyle(document.documentElement).getPropertyValue(n).trim() || fb);
 
   function renderDongs() {
     $("dongs").replaceChildren(
@@ -584,6 +658,7 @@
     renderHot();
     renderDongs();
     renderTod();
+    renderGu();
     if (map) { buildGuLayer(); buildDongLayer(); buildHotLayer(); syncLayers(); showRouteOnMap(); }  // 언어 전환 시 툴팁 갱신
   }
 
