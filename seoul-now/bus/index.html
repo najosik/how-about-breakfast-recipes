@@ -12,7 +12,7 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../vendor/leaflet-1.9.4/leaflet.css">
   <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="bus.css?v=20261130c">
+  <link rel="stylesheet" href="bus.css?v=20261201a">
 </head>
 <body>
   <header class="site-header">
@@ -86,6 +86,15 @@
       <div class="table-wrap"><table id="dongs" class="data-table"></table></div>
     </section>
 
+    <section id="gu-sec" class="panel" aria-labelledby="gu-h" hidden>
+      <h2 id="gu-h"></h2>
+      <p id="gu-desc" class="note"></p>
+      <p id="gu-insight" class="gu-insight"></p>
+      <div id="gu-legend" class="map-legend"></div>
+      <div class="table-wrap"><table id="gu-table" class="data-table gu-table"></table></div>
+      <p id="gu-note" class="note small-note"></p>
+    </section>
+
     <section class="panel method" aria-labelledby="method-h">
       <h2 id="method-h"></h2>
       <div id="method"></div>
@@ -103,6 +112,6 @@
 
   <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
   <script src="../vendor/leaflet-1.9.4/leaflet.js"></script>
-  <script src="bus.js?v=20261130c"></script>
+  <script src="bus.js?v=20261201a"></script>
 </body>
 </html>
