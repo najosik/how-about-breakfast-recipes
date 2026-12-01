@@ -67629,7 +67629,7 @@
   "weather": "-7도/맑음, 10분/운동",
   "failed": false,
   "calories": null,
-  "title": "플무원 고등어우동 모닝리추얼",
+  "title": "고등어 우동",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -67652,22 +67652,15 @@
    "혼밥",
    "홈쿡"
   ],
-  "intro": "20211202, #조식다이어리 284, -7도/맑음, 10분/운동\n#플무원 해물우동에 고등어 구이를 얹은 #고등어우동\n당신의 얼굴은 봄하늘의 고요한 별이어요.\n그러나 찢어진 구름 사이로 돋아오는 반달 같은 얼굴이 없는 것이 아닙니다.\n만일 어여쁜 얼굴만을 사랑한다면 왜 나의 베갯모에 달을 수놓지 않고 별을 수놓아요.\n한용운, ‘사랑'을 사랑하여요",
-  "ingredients": null,
-  "steps": null,
+  "intro": "20211202, #조식다이어리 284, -7도/맑음, 10분/운동\n#풀무원 해물우동에 고등어 구이를 얹은 #고등어우동\n당신의 얼굴은 봄하늘의 고요한 별이어요.\n그러나 찢어진 구름 사이로 돋아오는 반달 같은 얼굴이 없는 것이 아닙니다.\n만일 어여쁜 얼굴만을 사랑한다면 왜 나의 베갯모에 달을 수놓지 않고 별을 수놓아요.\n한용운, ‘사랑'을 사랑하여요",
+  "ingredients": "- 풀무원 해물우동 1인분\n- 고등어 1토막\n- 소금\n- 후추 약간\n- 쪽파 1대(송송 썬 것, 선택)",
+  "steps": "1. 고등어는 키친타월로 물기를 닦고 가시가 남아 있는지 확인한다. \n2. 전자레인지에 2분 굽는다. \n3. 풀무원 해물우동은 포장지 안내대로 끓인다\n4. 그릇에 우동과 국물을 담는다.\n5. 구운 고등어를 위에 얹고 쪽파를 올린다.",
   "raw": "20211202, #조식다이어리 284, -7도/맑음, 10분/운동\n\n#플무원 해물우동에 고등어 구이를 얹은 #고등어우동\n\n당신의 얼굴은 봄하늘의 고요한 별이어요.\n그러나 찢어진 구름 사이로 돋아오는 반달 같은 얼굴이 없는 것이 아닙니다.\n만일 어여쁜 얼굴만을 사랑한다면 왜 나의 베갯모에 달을 수놓지 않고 별을 수놓아요.\n한용운, ‘사랑'을 사랑하여요\n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #우동 #고등어\n#breakfast #recipe #udon #mackerel",
   "image": "https://images.how-about-breakfast.com/images/284.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/284.jpg",
    "https://images.how-about-breakfast.com/images/284_2.jpg"
   ],
-  "_en": {
-   "hash": "2dd8727d5940fa8435544bb8a62a082a30ce6e803647af600ad7e514fef7c767",
-   "title": "Pulmuone Mackerel Udon",
-   "intro": "20211202 #breakfastdiary 284, -7°C/clear, 10min/workout\n#Pulmuone seafood udon topped with grilled mackerel. #mackereludon\nYour face is a quiet star in the spring sky.\nAnd yet, that doesn't mean there's no face like a half-moon rising through torn clouds.\nIf I loved only pretty faces, why would I embroider a star on my pillow instead of a moon?\n— Han Yong-un, 'I Love Love'",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "플무원-고등어우동-모닝리추얼"
  },
  {
