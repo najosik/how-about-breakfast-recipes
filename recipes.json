@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-03",
+  "date_raw": "20261203",
+  "diary_no": 1942,
+  "weather": "9도/이슬비",
+  "failed": false,
+  "calories": 300,
+  "title": "브로콜리 고구마 피자",
+  "credit": null,
+  "hashtags": [
+   "고구마",
+   "레시피",
+   "조식",
+   "조식다이어리"
+  ],
+  "intro": "20261203 #조식다이어리 1913, 9도/이슬비\n형식이 \n내용을\n규정함\n파운드 케이크 틀에 담았다면 프리타타가 되었을텐데, 원형팬에 들어간 재료는 피자가 되어 나왔다. 형식은 내용을 규정하고 도구는 조식을 정의한다. \n1인분 약 300kcal 브로콜리 고구마 피자",
+  "ingredients": "- 작은 고구마 3개(약 300g) \n- 베이비 시금치 한 줌\n- 브로콜리 1/4개\n- 페타 치즈 20g\n- 계란 3개\n- 소금 한 꼬집, 후추 약간",
+  "steps": "1. 고구마는 전자레인지에서 5~7분 익힌다. \n2. 틀 바닥과 옆면에 유산지를 깐다. 익힌 고구마를 넣고 , 포테이토 라이서로 으깨 평평하게 바닥층을 만든다.\n3. 으깬 고구마 위에 시금치, 브로콜리, 페페치즈를 차례로 올린다.\n4. 볼에 계란을 풀어 소금, 후추를 넣고 위에 고르게 붓는다.\n5. 180도 오븐에서 35~45분 굽는다. 윗면이 먼저 노릇해지면 호일을 덮는다.",
+  "raw": "20261203 #조식다이어리 1913, 9도/이슬비\n\n형식이 \n내용을\n규정함\n\n파운드 케이크 틀에 담았다면 프리타타가 되었을텐데, 원형팬에 들어간 재료는 피자가 되어 나왔다. 형식은 내용을 규정하고 도구는 조식을 정의한다. \n\n1인분 약 300kcal 브로콜리 고구마 피자\n\n👉재료(2인분)\n- 작은 고구마 3개(약 300g) \n- 베이비 시금치 한 줌\n- 브로콜리 1/4개\n- 페타 치즈 20g\n- 계란 3개\n- 소금 한 꼬집, 후추 약간\n\n👉조리\n1. 고구마는 전자레인지에서 5~7분 익힌다. \n2. 틀 바닥과 옆면에 유산지를 깐다. 익힌 고구마를 넣고 , 포테이토 라이서로 으깨 평평하게 바닥층을 만든다.\n3. 으깬 고구마 위에 시금치, 브로콜리, 페페치즈를 차례로 올린다.\n4. 볼에 계란을 풀어 소금, 후추를 넣고 위에 고르게 붓는다.\n5. 180도 오븐에서 35~45분 굽는다. 윗면이 먼저 노릇해지면 호일을 덮는다.\n\n#조식 #레시피 #고구마",
+  "permalink": "https://www.instagram.com/p/DggT65Ok8oy/",
+  "image": "https://images.how-about-breakfast.com/images/1942.jpg",
+  "gallery": [
+   "https://images.how-about-breakfast.com/images/1942.jpg",
+   "https://images.how-about-breakfast.com/images/1942_2.jpg",
+   "https://images.how-about-breakfast.com/images/1942_3.jpg",
+   "https://images.how-about-breakfast.com/images/1942_4.jpg",
+   "https://images.how-about-breakfast.com/images/1942_5.jpg",
+   "https://images.how-about-breakfast.com/images/1942_6.jpg"
+  ],
+  "video": "https://images.how-about-breakfast.com/images/1942.mp4",
+  "page_id": "브로콜리-고구마-피자"
+ },
+ {
   "date": "2026-12-02",
   "date_raw": "20261202",
   "diary_no": 1941,
