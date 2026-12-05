@@ -68039,7 +68039,7 @@
   "weather": "1도/맑음, 30분/운동",
   "failed": false,
   "calories": null,
-  "title": "프렌치토스트",
+  "title": "프렌치 토스트",
   "credit": null,
   "hashtags": [
    "blueberry",
@@ -68063,8 +68063,8 @@
    "홈쿡"
   ],
   "intro": "20211203, #조식다이어리 285, 1도/맑음, 30분/운동\n우유 100ml, 설탕 1, 메이플시럽 1, 소금 한 꼬집, 계란 2개를 쒜낏, 20분 정도 식빵 두 장을 충분히 적신다. \n버터 두른 팬에 앞뒤로 은근과 끈기로 굽는다. \n접시에 올리고 블루베리와 메이플시럽 주와악~ #프렌치토스트",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 식빵 2장\n- 우유 100ml\n- 계란 2개\n- 설탕 1T\n- 메이플시럽 1T(계란물용)\n- 소금 한 꼬집\n- 버터 10g\n- 블루베리 한 줌(약 50g)\n- 메이플시럽 1T(토핑)",
+  "steps": "1. 볼에 우유, 설탕, 메이플시럽 1T, 소금, 계란을 넣고 설탕이 녹을 때까지 푼다.\n2. 식빵 2장을 넣고 중간에 한 번 뒤집으며 20분 정도 속까지 충분히 적신다.\n3. 버터를 두른 팬에 약불에서 앞뒤로 3~4분씩, 노릇해질 때까지 은근하게 굽는다.\n4. 접시에 올리고 블루베리와 메이플시럽 1T를 뿌린다.",
   "raw": "20211203, #조식다이어리 285, 1도/맑음, 30분/운동\n\n우유 100ml, 설탕 1, 메이플시럽 1, 소금 한 꼬집, 계란 2개를 쒜낏, 20분 정도 식빵 두 장을 충분히 적신다. \n버터 두른 팬에 앞뒤로 은근과 끈기로 굽는다. \n접시에 올리고 블루베리와 메이플시럽 주와악~ #프렌치토스트\n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #빵 #토스트 \n#breakfast #frenchtoast #toast #blueberry #maplesyrup",
   "image": "https://images.how-about-breakfast.com/images/285.jpg",
   "gallery": [
@@ -68072,14 +68072,7 @@
    "https://images.how-about-breakfast.com/images/285_2.jpg",
    "https://images.how-about-breakfast.com/images/285_3.jpg"
   ],
-  "page_id": "프렌치토스트-모닝리추얼-모닝루틴-3",
-  "_en": {
-   "hash": "aca232dd31afc4a0707f9ae05fbfb98d722772cbd1a44e2b2a9b36f2239e69fc",
-   "title": "French Toast",
-   "intro": "20211203, #breakfastdiary 285, 1°C/clear, 30min/exercise\nWhisk together 100ml milk, 1 tbsp sugar, 1 tbsp maple syrup, a pinch of salt, and 2 eggs, and soak two slices of bread thoroughly for about 20 minutes.\nGrill patiently and persistently on both sides in a buttered pan.\nPlate it and pour on blueberries and a generous helping of maple syrup~ #FrenchToast",
-   "ingredients": "",
-   "steps": ""
-  }
+  "page_id": "프렌치토스트-모닝리추얼-모닝루틴-3"
  },
  {
   "date": "2021-12-02",
