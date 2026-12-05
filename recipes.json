@@ -38633,7 +38633,7 @@
   "weather": "4도/흐림, 21분/운동(L)",
   "failed": false,
   "calories": null,
-  "title": "어묵탕 어묵 오뎅",
+  "title": "어묵탕",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38645,8 +38645,8 @@
    "조식다이어리"
   ],
   "intro": "20231206, #조식다이어리 914, 4도/흐림, 21분/운동(L) \n냄비에 물 700ml 붓고 시판 어묵에 담긴 분말 스프를 넣는다. 이미 세속의 맛이 완성됐으나 조금이라도 깊은 맛을 즐기기 위해 큼지막한 무 한 덩어리, 표고버섯 넣고 (🎱🎱)끓인다. (물을 많이 부었는지 싱거워서 쯔유 2T 추가) \n어묵을 꼬치에 꽂아 냄비에 넣고 5분 정도 데친다. \n그릇에 쑥갓, 표고버섯, 삶은 계란, 어묵 담고 국물을 붓는다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 물 700ml\n- 시판 어묵 200g\n- 어묵에 든 분말 스프 1봉\n- 무 150g(큼지막하게 썬 것)\n- 표고버섯 2개\n- 쯔유 2T(국물이 싱거울 때)\n- 쑥갓 한 줌(약 20g)\n- 삶은 계란 2개\n- 꼬치 3~4개",
+  "steps": "1. 냄비에 물 700ml와 어묵 분말 스프를 넣는다. 무와 표고버섯을 넣고 무가 투명해질 때까지 15~20분 끓인다.\n2. 맛을 보고 싱거우면 쯔유 2T를 넣는다.\n3. 어묵을 꼬치에 꽂아 냄비에 넣고 5분 정도 데친다.\n4. 그릇에 쑥갓, 표고버섯, 삶은 계란, 어묵을 담고 국물을 붓는다.",
   "raw": "20231206, #조식다이어리 914, 4도/흐림, 21분/운동(L) \n\n#어묵탕\n\n냄비에 물 700ml 붓고 시판 어묵에 담긴 분말 스프를 넣는다. 이미 세속의 맛이 완성됐으나 조금이라도 깊은 맛을 즐기기 위해 큼지막한 무 한 덩어리, 표고버섯 넣고 (🎱🎱)끓인다. (물을 많이 부었는지 싱거워서 쯔유 2T 추가) \n어묵을 꼬치에 꽂아 냄비에 넣고 5분 정도 데친다. \n그릇에 쑥갓, 표고버섯, 삶은 계란, 어묵 담고 국물을 붓는다. \n\n#조식 #레시피 #미라클모닝 #어묵 #오뎅",
   "image": "https://images.how-about-breakfast.com/images/914.jpg",
   "gallery": [
@@ -38655,13 +38655,6 @@
    "https://images.how-about-breakfast.com/images/914_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/914.mp4",
-  "_en": {
-   "hash": "394814bcf6f866b1ae97f3252c6bb72af2a5b8e7bb11faab7b8bb2a21108f23c",
-   "title": "Fish Cake Soup (Eomuk-tang)",
-   "intro": "20231206, #breakfastdiary 914, 4°C/cloudy, 21min/workout(L) \nPour 700ml of water into a pot and add the powdered soup packet that comes with the store-bought fish cakes. The broth is already worldly-perfect on its own, but for a little extra depth I add a big chunk of radish and some shiitake mushrooms and (🎱🎱) let it simmer. (The water made it a bit bland, so I added 2T of tsuyu.) \nSkewer the fish cakes on sticks, drop them into the pot, and blanch for about 5 minutes. \nIn a bowl, arrange crown daisy greens, shiitake mushrooms, a boiled egg, and the fish cakes, then pour in the broth.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "어묵탕-어묵-오뎅"
  },
  {
