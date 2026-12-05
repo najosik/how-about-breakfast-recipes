@@ -38810,8 +38810,8 @@
    "조식다이어리"
   ],
   "intro": "20231203, #조식다이어리 911, 4도/맑음\n냉장고를 열 때 마다 애매하게 남은 양배추가 일주일 넘게 눈에 거슬려서 간단하게 해치웠다. \n재료: 양배추, 간장 드레싱(간장2, 맛술2, 설탕1, 마늘0.5, 물 반 컵), 실파(생략 가능) \n달군 팬에 오일 두르고 양배추를 얹는다. 앞뒤로 한 번씩 굽고 간장 드레싱을 둘러 다시 한 번 앞뒤로 굽는다. 양배추가 야들야들해질 무렵에 접시에 옮겨 담고 남은 드레싱 두르고 실파를 얹는다. \n정말 간단한 #양배추스테이크",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 양배추 300g(약 1/4통)\n- 식용유 1T\n- 간장 2T\n- 맛술 2T\n- 설탕 1T\n- 다진 마늘 1/2T\n- 물 100ml\n- 실파 1~2대(생략 가능)",
+  "steps": "1. 양배추는 심을 붙인 채로 2~3cm 두께로 썬다.\n2. 간장, 맛술, 설탕, 다진 마늘, 물을 섞어 드레싱을 만든다.\n3. 달군 팬에 식용유를 두르고 양배추를 얹어 중불에서 앞뒤로 한 번씩 굽는다.\n4. 드레싱의 2/3를 둘러 앞뒤로 한 번씩 더 굽는다. 양배추가 야들야들해질 때까지 졸인다.\n5. 접시에 옮기고 남은 드레싱을 두른 뒤 송송 썬 실파를 얹는다.",
   "raw": "20231203, #조식다이어리 911, 4도/맑음\n\n냉장고를 열 때 마다 애매하게 남은 양배추가 일주일 넘게 눈에 거슬려서 간단하게 해치웠다. \n\n재료: 양배추, 간장 드레싱(간장2, 맛술2, 설탕1, 마늘0.5, 물 반 컵), 실파(생략 가능) \n\n달군 팬에 오일 두르고 양배추를 얹는다. 앞뒤로 한 번씩 굽고 간장 드레싱을 둘러 다시 한 번 앞뒤로 굽는다. 양배추가 야들야들해질 무렵에 접시에 옮겨 담고 남은 드레싱 두르고 실파를 얹는다. \n\n정말 간단한 #양배추스테이크\n\n#조식 #레시피 #미라클모닝 #양배추",
   "video": "https://images.how-about-breakfast.com/images/911.mp4",
   "page_id": "양배추스테이크-양배추",
@@ -38820,14 +38820,7 @@
    "https://images.how-about-breakfast.com/images/922b.jpg",
    "https://images.how-about-breakfast.com/images/922b_2.jpg",
    "https://images.how-about-breakfast.com/images/922b_3.jpg"
-  ],
-  "_en": {
-   "hash": "f382be19ebbdff808cf1d6b235d92d2c9ca924abe8b6af8964c1773197bbb68e",
-   "title": "Cabbage Steak",
-   "intro": "20231203, #breakfastdiary 911, 4°C/clear\nEvery time I opened the fridge, half-used cabbage that had been sitting there for over a week kept catching my eye, so I finally took care of it in the simplest way.\nIngredients: cabbage, soy sauce dressing (soy sauce 2, cooking wine 2, sugar 1, garlic 0.5, half a cup of water), scallion shoots (optional)\nHeat a pan with oil and place the cabbage in. Grill both sides once, then drizzle with the soy sauce dressing and grill both sides once more. Once the cabbage turns tender, transfer to a plate, drizzle with the remaining dressing, and top with scallion shoots.\nA truly simple #CabbageSteak",
-   "ingredients": "",
-   "steps": ""
-  }
+  ]
  },
  {
   "date": "2023-12-02",
