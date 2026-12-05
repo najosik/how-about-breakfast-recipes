@@ -67798,7 +67798,7 @@
   "weather": "-3도/맑음, 20분/운동",
   "failed": false,
   "calories": null,
-  "title": "메밀소바 한국대중음악100명반 신촌블루스",
+  "title": "오크라 낫토 메밀 소바",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -67828,8 +67828,8 @@
    "홈쿡"
   ],
   "intro": "20211206, #조식다이어리 288, -3도/맑음, 20분/운동\n끓는 물에 세 번 정도 찬물을 부어가며 메밀면을 삶는다. 데친 오크라, 낫또를 얹은 뒤 연하고 미지근한 쯔유를 부어 #메밀소바\n일본에서는 오크라, 낫또, 마를 넣은 것을 네바네바(ネバネバ , 일본어 ‘끈적끈적’을 뜻하는 의성어) 소바라고 부른다. 호불호가 있을 음식이나 다행히 이런 식감에는 자신 있는 편이다. \n출근길, 역시 끈적함으로는 결코 뒤지지 않을 블루스, 그 가운데서도 #한국대중음악100명반 72위에 오른 #신촌블루스 의 데뷔 앨범 #신촌Blues 를 추천한다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 메밀면(건면) 100g\n- 오크라 4~5개\n- 낫또 1팩\n- 쯔유 2T\n- 미지근한 물 120ml(쯔유 1 : 물 4 비율)\n- 소금 한 꼬집(오크라 데칠 때)\n- 찬물 1/2컵 x 3번(면 삶을 때)",
+  "steps": "1. 냄비에 물을 넉넉히 끓이고 소금 한 꼬집을 넣어 오크라를 1분 데친다. 건져 찬물에 헹구고 꼭지를 떼어 송송 썬다.\n2. 같은 물에 메밀면을 넣는다. 물이 끓어오를 때마다 찬물 1/2컵을 붓는 걸 세 번 정도 반복한다. 포장지에 적힌 시간(보통 4~5분)에 맞춰 익힌다.\n3. 면을 체에 건져 찬물에 박박 비벼 헹구고 물기를 꼭 뺀다.\n4. 쯔유 30ml에 미지근한 물 120ml를 섞는다.\n5. 그릇에 면을 담고 데친 오크라와 낫또를 얹는다. 쯔유를 부어 낸다.",
   "raw": "20211206, #조식다이어리 288, -3도/맑음, 20분/운동\n\n끓는 물에 세 번 정도 찬물을 부어가며 메밀면을 삶는다. 데친 오크라, 낫또를 얹은 뒤 연하고 미지근한 쯔유를 부어 #메밀소바\n\n일본에서는 오크라, 낫또, 마를 넣은 것을 네바네바(ネバネバ , 일본어 ‘끈적끈적’을 뜻하는 의성어) 소바라고 부른다. 호불호가 있을 음식이나 다행히 이런 식감에는 자신 있는 편이다. \n출근길, 역시 끈적함으로는 결코 뒤지지 않을 블루스, 그 가운데서도 #한국대중음악100명반 72위에 오른 #신촌블루스 의 데뷔 앨범 #신촌Blues 를 추천한다. \n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #소바 #메밀 #낫또 #오크라 \n#breakfast #salad #soba #okra #natto ",
   "image": "https://images.how-about-breakfast.com/images/288.jpg",
   "gallery": [
@@ -67837,13 +67837,6 @@
    "https://images.how-about-breakfast.com/images/288_2.jpg",
    "https://images.how-about-breakfast.com/images/288_3.jpg"
   ],
-  "_en": {
-   "hash": "a2c265027919018682c2bcaa85e30761dd4d2fd020dcaa6f8d04080b18a2b33e",
-   "title": "Buckwheat Soba",
-   "intro": "20211206 #breakfastdiary 288, -3°C/clear, 20min/workout\nBoil the buckwheat noodles, pouring in cold water two or three times along the way. Top with blanched okra and natto, then pour over a light, lukewarm tsuyu. #buckwheatsoba\nIn Japan, noodles made with okra, natto, and mountain yam are called nebaneba (ネバネバ, an onomatopoeia meaning 'sticky-sticky') soba. It's a food people either love or hate, but luckily I'm quite confident about this kind of texture. \nOn my way to work — speaking of stickiness that never falls behind, I'd recommend the blues, especially #SinchonBlues's debut album, the self-titled #SinchonBlues, which ranked 72nd on the #100GreatestKoreanPopAlbums list.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "메밀소바-한국대중음악100명반-신촌블루스"
  },
  {
