@@ -50767,7 +50767,7 @@
   "weather": "-3도/대체로흐림, 21분/운동",
   "failed": false,
   "calories": null,
-  "title": "모닝루틴 덮밥 병아리콩",
+  "title": "후무스",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50791,8 +50791,8 @@
    "후무스"
   ],
   "intro": "20221206, #조식다이어리 616, -3도/대체로흐림, 21분/운동\n신형철 선생의 책을 가까이 두고 매일 조금씩 읽고 있다. \n영혼은 비행기처럼 빨리 날 수 없다는 것을 인디언에 관해 쓴 어떤 책에서 읽은 적이 있다. 그래서 사람들은 비행 기를 타고 여행할 때 영혼을 잃어버리고 영혼이 없는 채 로 목적지에 도착한다. 심지어는 시베리아 열차도 영혼이 나는 것보다 빨리 간다. 나는 처음 유럽에 올 때 시베리아 기차를 타고 오면서 내 영혼을 잃어버렸다. (…) 그 다음에 나는 몇 번 비행기를 타고 오고 가고 했는데 도무지 내 영혼이 어디에 있는지를 알 수 없었다. 어찌 되었든 그것이 여행자들은 왜 모두 영혼이 없는지에 대한 이유가 된다.\n(신형철, 슬픔을 공부하는 슬픔) \n불린 병아리콩을 잘 삶아서 올리브오일, 참깨, 레몬주스, 다진 마늘, 소금, 후추를 넣고 간다. 간다. 간다. 타임과 파프리카 분말, 요거트를 넣으면 더욱 그럴싸한 후무스가 된다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 불린 병아리콩 160g\n- 올리브오일 2T\n- 참깨 1T\n- 레몬즙 1T\n- 다진 마늘 1/2t\n- 소금 1/4t\n- 후추 약간\n- 플레인 요거트 2T\n- 말린 타임 1/4t\n- 파프리카 분말 1/4t\n- 병아리콩 삶은 물 2~3T(농도 조절용)\n- 쪽파 1대(다진 것)\n- 사워도우 2조각(각 약 50g)",
+  "steps": "1. 불린 병아리콩을 물을 넉넉히 붓고 부드럽게 으깨질 때까지 40~60분 삶는다. 삶은 물 3T는 남기고 건진다. 병아리콩 2T는 올릴 용으로 따로 둔다.\n2. 믹서에 나머지 병아리콩, 올리브오일, 참깨, 레몬즙, 다진 마늘, 소금, 후추를 넣고 곱게 간다. 되직하면 삶은 물을 1T씩 넣어가며 간다.\n3. 요거트, 타임, 파프리카 분말을 넣고 한 번 더 간다.\n4. 그릇에 후무스를 펴 담고 남겨둔 병아리콩과 다진 쪽파를 올린다.\n5. 사워도우를 곁들여 먹는다.",
   "raw": "20221206, #조식다이어리 616, -3도/대체로흐림, 21분/운동\n\n신형철 선생의 책을 가까이 두고 매일 조금씩 읽고 있다. \n\n영혼은 비행기처럼 빨리 날 수 없다는 것을 인디언에 관해 쓴 어떤 책에서 읽은 적이 있다. 그래서 사람들은 비행 기를 타고 여행할 때 영혼을 잃어버리고 영혼이 없는 채 로 목적지에 도착한다. 심지어는 시베리아 열차도 영혼이 나는 것보다 빨리 간다. 나는 처음 유럽에 올 때 시베리아 기차를 타고 오면서 내 영혼을 잃어버렸다. (…) 그 다음에 나는 몇 번 비행기를 타고 오고 가고 했는데 도무지 내 영혼이 어디에 있는지를 알 수 없었다. 어찌 되었든 그것이 여행자들은 왜 모두 영혼이 없는지에 대한 이유가 된다.\n(신형철, 슬픔을 공부하는 슬픔) \n\n불린 병아리콩을 잘 삶아서 올리브오일, 참깨, 레몬주스, 다진 마늘, 소금, 후추를 넣고 간다. 간다. 간다. 타임과 파프리카 분말, 요거트를 넣으면 더욱 그럴싸한 후무스가 된다. \n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #덮밥 #샐러드 #병아리콩 #후무스\n#breakfast #salad #humus #chickpeas ",
   "image": "https://images.how-about-breakfast.com/images/616.jpg",
   "gallery": [
@@ -50800,13 +50800,6 @@
    "https://images.how-about-breakfast.com/images/616_2.jpg",
    "https://images.how-about-breakfast.com/images/616_3.jpg"
   ],
-  "_en": {
-   "hash": "5e231afcf530364a268d4877c4f62be0ff5e58f6384fa9b84620fb35988e6ddb",
-   "title": "Homemade Hummus",
-   "intro": "20221206, #breakfastdiary 616, -3°C/mostly cloudy, 21min/exercise\nI keep a book by Shin Hyung-cheol close at hand and read a little of it every day.\nI once read, in a book about Native Americans, that the soul cannot fly as fast as an airplane. So when people travel by plane, they lose their soul along the way and arrive at their destination soulless. Even the Trans-Siberian train travels faster than a soul can fly. When I first came to Europe, I lost my soul somewhere along that train ride. (…) After that, I flew back and forth by plane several times, and I could never quite tell where my soul was. That, in any case, is the reason travelers are all soulless.\n(Shin Hyung-cheol, The Sorrow of Studying Sorrow)\nBoil well-soaked chickpeas, then blend them with olive oil, sesame seeds, lemon juice, minced garlic, salt, and pepper. Blend, blend, blend. Add thyme, paprika powder, and yogurt, and it turns into a proper-tasting hummus.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "모닝루틴-덮밥-병아리콩"
  },
  {
