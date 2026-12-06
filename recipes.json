@@ -67936,7 +67936,7 @@
   "weather": "5도/맑음, 40분/운동",
   "failed": false,
   "calories": null,
-  "title": "알리오올리오샐러드 모닝리추얼 모닝루틴",
+  "title": "알리오올리오 샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -67965,8 +67965,8 @@
    "홈쿡"
   ],
   "intro": "20211205, #조식다이어리 287, 5도/맑음, 40분/운동\n끓는 물에 소금소금소금, 파스타면을 삶는다. \n올리브오일 듬뿍 넣은 팬에 다진 마늘, 편마늘, 페페론치노, 파슬리를 넣고 볶다가 마늘이 노릇해지면 파스타면을 넣고 데친다. 면수를 적당히 부어 농도를 조절한다. \n로메인, 세상에서 제일 예쁜 토마토를 썰어 드레싱에 휘적휘적휘적 파스타에 곁들인다. #알리오올리오샐러드\n불가능해, 자존심이 말했다.\n위험해, 경험이 말했다.\n해결책이 없어, 이성이 말했다.\n한 번 해보자, 심장이 속삭였다.",
-  "ingredients": "- 파스타 1인분\n- 소금(파스타 삶는 물용)\n- 올리브오일 듬뿍\n- 마늘(다진 것, 편 썬 것)\n- 페페론치노\n- 파슬리\n- 로메인\n- 토마토\n- 드레싱(기호에 따라)",
-  "steps": "1. 끓는 물에 소금을 넉넉히 넣고 파스타면을 삶는다.\n2. 올리브오일을 듬뿍 두른 팬에 다진 마늘, 편마늘, 페페론치노, 파슬리를 넣고 볶는다.\n3. 마늘이 노릇해지면 삶은 파스타면을 넣고 데친다. 면수를 적당히 부어 농도를 조절한다.\n4. 로메인과 토마토를 썰어 드레싱에 버무린다.\n5. 파스타에 로메인 토마토 샐러드를 곁들인다.",
+  "ingredients": "- 스파게티 80g(건면)\n- 면 삶는 물 1L + 소금 1T\n- 올리브오일 3T(파스타용)\n- 다진 마늘 1/2T\n- 편마늘 3쪽\n- 페페론치노 2~3개\n- 다진 파슬리 1t\n- 면수 4~5T\n- 로메인 한 줌(약 60g)\n- 토마토 1/2개(약 80g)\n- 올리브오일 1/2T(드레싱용)\n- 레몬즙 1t(드레싱용)\n- 소금 한 꼬집(드레싱용)",
+  "steps": "1. 끓는 물에 소금 1T를 넣고 스파게티를 포장지 시간보다 1분 짧게 삶는다. 면수를 남기고 건진다.\n2. 올리브오일 3T를 두른 팬에 다진 마늘, 편마늘, 페페론치노, 파슬리를 넣고 약불에서 볶는다. 마늘이 노릇해지면 스파게티를 넣고 1분 정도 데치듯 볶는다.\n3. 면수 4~5T를 부어 농도를 맞춘다.\n4. 로메인과 토마토를 먹기 좋게 썰어 드레싱에 버무린다.\n5. 파스타에 샐러드를 곁들여 낸다.",
   "raw": "20211205, #조식다이어리 287, 5도/맑음, 40분/운동\n\n끓는 물에 소금소금소금, 파스타면을 삶는다. \n올리브오일 듬뿍 넣은 팬에 다진 마늘, 편마늘, 페페론치노, 파슬리를 넣고 볶다가 마늘이 노릇해지면 파스타면을 넣고 데친다. 면수를 적당히 부어 농도를 조절한다. \n로메인, 세상에서 제일 예쁜 토마토를 썰어 드레싱에 휘적휘적휘적 파스타에 곁들인다. #알리오올리오샐러드\n\n불가능해, 자존심이 말했다.\n위험해, 경험이 말했다.\n해결책이 없어, 이성이 말했다.\n한 번 해보자, 심장이 속삭였다.\n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #알리오올리오 #마늘 #토마토 #로메인 #파스타 \n#breakfast #salad #tomato #parsley #galric #romaine ",
   "image": "https://images.how-about-breakfast.com/images/287.jpg",
   "gallery": [
@@ -67974,13 +67974,6 @@
    "https://images.how-about-breakfast.com/images/287_2.jpg",
    "https://images.how-about-breakfast.com/images/287_3.jpg"
   ],
-  "_en": {
-   "hash": "304798f424278678e1a3f00a3c2b2438d2fe70a649a4b714db26b7219e3579bc",
-   "title": "Aglio e Olio Pasta Salad",
-   "intro": "20211205 #breakfastdiary 287, 5°C/clear, 40min/workout\nBoil the pasta in salted, salted, salted water. \nIn a pan with plenty of olive oil, sauté minced garlic, sliced garlic, peperoncino, and parsley; once the garlic turns golden, add the pasta and toss to coat. Add a little pasta water to adjust the consistency. \nSlice romaine and the prettiest tomatoes in the world, toss, toss, toss them in dressing, and serve alongside the pasta. #aglioeoliosalad\n'Impossible,' said pride.\n'Dangerous,' said experience.\n'There's no solution,' said reason.\n'Let's give it a try,' whispered the heart.",
-   "ingredients": "- 1 serving pasta\n- Salt (for the pasta water)\n- Olive oil, generously\n- Garlic (some chopped, some sliced)\n- Pepperoncino\n- Parsley\n- Romaine\n- Tomato\n- Dressing (to taste)",
-   "steps": "1. Add a generous amount of salt to boiling water and cook the pasta.\n2. Heat a pan with plenty of olive oil and sauté the chopped garlic, sliced garlic, pepperoncino, and parsley.\n3. Once the garlic turns golden, add the cooked pasta and toss to coat. Add a little pasta water to adjust the consistency.\n4. Slice the romaine and tomato and toss in the dressing.\n5. Serve the romaine tomato salad alongside the pasta."
-  },
   "page_id": "알리오올리오샐러드-모닝리추얼-모닝루틴"
  },
  {
