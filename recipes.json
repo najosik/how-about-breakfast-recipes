@@ -67800,7 +67800,7 @@
   "weather": "0도/안개, 15분/운동",
   "failed": false,
   "calories": null,
-  "title": "고구마샐러드 나의로컬푸드샐러드 모닝리추얼",
+  "title": "고구마 샐러드",
   "credit": null,
   "hashtags": [
    "bean",
@@ -67829,21 +67829,14 @@
    "홈쿡"
   ],
   "intro": "20211207, #조식다이어리 289, 0도/안개, 15분/운동\n불려둔 강낭콩과 렌틸콩을 보글보글 끓는 물에 삶는다. 고구마를 으깬 후 요거트를 넣고 쒜낏, 플레이팅하고 비네그레트 드레싱, 후추후추후추 #고구마샐러드\n#나의로컬푸드샐러드 레시피를 토대로\n기다림의 미학에 대해서 생각 중",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 불린 강낭콩 40g\n- 불린 렌틸콩 30g\n- 익힌 고구마 150g\n- 플레인 요거트 3T\n- 올리브오일 1t(드레싱용)\n- 화이트와인 비니거 1t(드레싱용)\n- 소금 한 꼬집(드레싱용)\n- 후추 넉넉히",
+  "steps": "1. 냄비에 물을 넉넉히 붓고 불린 강낭콩을 보글보글 40~50분 삶는다. 렌틸콩을 넣고 10~15분 더 삶아 부드럽게 익힌다. 체에 건져 물기를 뺀다.\n2. 익힌 고구마는 껍질을 벗겨 으깬다. 요거트를 넣고 섞는다.\n3. 접시에 고구마 요거트를 담고 삶은 강낭콩과 렌틸콩을 올린다.\n4. 올리브오일, 비니거, 소금을 섞은 비네그레트를 뿌리고 후추를 넉넉히 뿌린다.",
   "raw": "20211207, #조식다이어리 289, 0도/안개, 15분/운동\n\n불려둔 강낭콩과 렌틸콩을 보글보글 끓는 물에 삶는다. 고구마를 으깬 후 요거트를 넣고 쒜낏, 플레이팅하고 비네그레트 드레싱, 후추후추후추 #고구마샐러드\n#나의로컬푸드샐러드 레시피를 토대로\n\n기다림의 미학에 대해서 생각 중\n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #고구마 #렌틸콩 #강낭콩 #요거트\n#breakfast #salad #bean #lentil #sweetpotato #yogurt ",
   "image": "https://images.how-about-breakfast.com/images/289.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/289.jpg",
    "https://images.how-about-breakfast.com/images/289_2.jpg"
   ],
-  "_en": {
-   "hash": "10ce5f84a14d98c5ec743a41bb9a7191e606bcf184e27360d8b4965d99092f7c",
-   "title": "Sweet Potato Salad",
-   "intro": "20211207 #breakfastdiary 289, 0°C/foggy, 15min/workout\nBoil the pre-soaked kidney beans and lentils in bubbling water. Mash the sweet potato, mix in yogurt, give it a good toss, plate it up, then finish with vinaigrette dressing and pepper, pepper, pepper. #sweetpotatosalad\nBased on a #mylocalfoodsalad recipe.\nThinking about the aesthetics of waiting.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "고구마샐러드-나의로컬푸드샐러드-모닝리추얼"
  },
  {
