@@ -50916,7 +50916,7 @@
   "failed": false,
   "calories": null,
   "title": "토마토 시금치 병아리콩 샐러드",
-  "credit": null,
+  "credit": "@vo.s_kitchen",
   "hashtags": [
    "breakfast",
    "chickpeas",
@@ -50942,9 +50942,9 @@
    "혼밥",
    "홈쿡"
   ],
-  "intro": "20221204, #조식다이어리 614, -6도/대체로흐림, 27분/운동\n월드컵이 한창이다. 대체로 내가 보지 않으면 우리나라가 이기는 경우가 많아 실시간 시청은 자제하는 편이다. \n눈에 띈 독일 대표팀의 사진 한 장이 있었다. 성 소수자 인권과 차별 반대를 의미하는 무지개색 ‘원 러브’ 완장 착용을 막은 FIFA의 조치에 항의하는 의미로 경기에 앞서 입으로 손을 가리는 퍼포먼스를 했다고. 차별 반대를 사회의 중요한 가치로 생각하는 독일의 면모가 돋보이는 대목이다. \n달군 팬에 올리브오일, 방울토마토를 굽다가 세상에서 제일 예쁜 시금치를 넣고 데친다. 소금소금, 후추후추, 삶아놓은 병아리콩을 넣고 조금 더 데친다. 접시로 옮기고 비네그레트 드레싱, #토마토시금치병아리콩샐러드 \n@vo.s_kitchen 레시피입니다.",
-  "ingredients": null,
-  "steps": null,
+  "intro": "20221204, #조식다이어리 614, -6도/대체로흐림, 27분/운동\n월드컵이 한창이다. 대체로 내가 보지 않으면 우리나라가 이기는 경우가 많아 실시간 시청은 자제하는 편이다. \n눈에 띈 독일 대표팀의 사진 한 장이 있었다. 성 소수자 인권과 차별 반대를 의미하는 무지개색 ‘원 러브’ 완장 착용을 막은 FIFA의 조치에 항의하는 의미로 경기에 앞서 입으로 손을 가리는 퍼포먼스를 했다고. 차별 반대를 사회의 중요한 가치로 생각하는 독일의 면모가 돋보이는 대목이다. \n달군 팬에 올리브오일, 방울토마토를 굽다가 세상에서 제일 예쁜 시금치를 넣고 데친다. 소금소금, 후추후추, 삶아놓은 병아리콩을 넣고 조금 더 데친다. 접시로 옮기고 비네그레트 드레싱, #토마토시금치병아리콩샐러드 ",
+  "ingredients": "- 방울토마토 8개(약 120g)\n- 올리브오일 1/2T(굽기용)\n- 시금치 한 줌(약 60g)\n- 삶은 병아리콩 80g\n- 소금 두 꼬집\n- 후추 약간\n- 올리브오일 1/2T(드레싱용)\n- 화이트와인 비니거 1t(드레싱용)\n- 소금 한 꼬집(드레싱용)",
+  "steps": "1. 달군 팬에 올리브오일 1/2T를 두르고 방울토마토를 중불에서 2~3분, 껍질이 살짝 터질 때까지 굽는다.\n2. 시금치를 넣고 30초~1분 뒤적이며 숨이 죽을 때까지 데친다.\n3. 소금과 후추를 뿌리고 병아리콩을 넣어 1~2분 더 데운다.\n4. 접시로 옮기고 올리브오일 1/2T, 화이트와인 비니거, 소금을 섞은 비네그레트를 뿌린다.",
   "raw": "20221204, #조식다이어리 614, -6도/대체로흐림, 27분/운동\n\n월드컵이 한창이다. 대체로 내가 보지 않으면 우리나라가 이기는 경우가 많아 실시간 시청은 자제하는 편이다. \n눈에 띈 독일 대표팀의 사진 한 장이 있었다. 성 소수자 인권과 차별 반대를 의미하는 무지개색 ‘원 러브’ 완장 착용을 막은 FIFA의 조치에 항의하는 의미로 경기에 앞서 입으로 손을 가리는 퍼포먼스를 했다고. 차별 반대를 사회의 중요한 가치로 생각하는 독일의 면모가 돋보이는 대목이다. \n\n달군 팬에 올리브오일, 방울토마토를 굽다가 세상에서 제일 예쁜 시금치를 넣고 데친다. 소금소금, 후추후추, 삶아놓은 병아리콩을 넣고 조금 더 데친다. 접시로 옮기고 비네그레트 드레싱, #토마토시금치병아리콩샐러드 \n@vo.s_kitchen 레시피입니다. \n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #덮밥 #샐러드 #토마토 #시금치 #병아리콩 #나의프랑스식샐러드 \n#breakfast #salad #tomatoes #chickpeas #spinach ",
   "image": "https://images.how-about-breakfast.com/images/614.jpg",
   "gallery": [
@@ -50954,14 +50954,7 @@
    "https://images.how-about-breakfast.com/images/614_4.jpg",
    "https://images.how-about-breakfast.com/images/614_5.jpg"
   ],
-  "page_id": "토마토시금치병아리콩샐러드-모닝루틴-덮밥",
-  "_en": {
-   "hash": "e1f667a28630f6a0ff0c384abc1c40da1f1d73554a3ff4eedd9d863bf9877e61",
-   "title": "Tomato Spinach Chickpea Salad",
-   "intro": "20221204, #breakfastdiary 614, -6°C/mostly cloudy, 27min/exercise\nThe World Cup is in full swing. Since Korea tends to win more often when I'm not watching, I generally avoid watching live.\nOne photo of the German national team caught my eye. In protest of FIFA's move to block the rainbow 'OneLove' armband — a symbol of LGBTQ+ rights and anti-discrimination — the players reportedly covered their mouths with their hands before the match as a gesture of protest. It really highlighted Germany's stance of treating anti-discrimination as an important social value.\nHeat a pan with olive oil and grill the cherry tomatoes, then add the world's prettiest spinach and blanch it. Salt salt, pepper pepper, add pre-boiled chickpeas and blanch a bit more. Transfer to a plate with a vinaigrette dressing, #TomatoSpinachChickpeaSalad\n@vo.s_kitchen recipe.",
-   "ingredients": "",
-   "steps": ""
-  }
+  "page_id": "토마토시금치병아리콩샐러드-모닝루틴-덮밥"
  },
  {
   "date": "2022-12-03",
