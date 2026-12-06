@@ -50759,7 +50759,7 @@
   "weather": "-1도/대체로맑음",
   "failed": false,
   "calories": null,
-  "title": "두부구이 모닝루틴 덮밥",
+  "title": "유자폰즈를 곁들인 두부구이",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50782,8 +50782,8 @@
    "홈쿡"
   ],
   "intro": "20221207, #조식다이어리 617, -1도/대체로맑음\nAnti-ti-ti-ti fragile, fragile\nAnti-ti-ti-ti fragile\nAnti-ti-ti-ti fragile, fragile\n(Anti-fragile)\n(Anti-fragile)\n두부 한 모를 꺼내 물기를 잘 닦아낸 뒤 전분을 골고루 바른다. 달군 팬에 오일을 두르고 앞뒤옆 골고루 굽는다. 접시로 옮기고 유자폰즈, 가쓰오부시를 올린다. #두부구이",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 부침용 두부 1모(약 300g)\n- 전분 2T\n- 식용유 2T(굽기용)\n- 유자폰즈 2T\n- 가쓰오부시 한 줌(약 3g)",
+  "steps": "1. 두부는 키친타월로 물기를 꼼꼼히 닦아 먹기 좋은 크기로 썬다. 전분을 앞뒤옆 골고루 얇게 바르고 털어낸다.\n2. 달군 팬에 식용유를 두르고 중불에서 앞뒤옆을 2~3분씩 노릇하게 굽는다.\n3. 접시로 옮기고 유자폰즈를 뿌린 뒤 가쓰오부시를 올린다.",
   "raw": "20221207, #조식다이어리 617, -1도/대체로맑음\n\nAnti-ti-ti-ti fragile, fragile\nAnti-ti-ti-ti fragile\nAnti-ti-ti-ti fragile, fragile\n(Anti-fragile)\n(Anti-fragile)\n\n두부 한 모를 꺼내 물기를 잘 닦아낸 뒤 전분을 골고루 바른다. 달군 팬에 오일을 두르고 앞뒤옆 골고루 굽는다. 접시로 옮기고 유자폰즈, 가쓰오부시를 올린다. #두부구이\n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #덮밥 #샐러드 #두부\n#breakfast #salad #dubu ",
   "image": "https://images.how-about-breakfast.com/images/617.jpg",
   "gallery": [
@@ -50792,13 +50792,6 @@
    "https://images.how-about-breakfast.com/images/617_3.jpg",
    "https://images.how-about-breakfast.com/images/617_4.jpg"
   ],
-  "_en": {
-   "hash": "e317a4de29cdf07986b9911de5c93cf1726404c8ffcdc12b04cc96008916c5fa",
-   "title": "Pan-Seared Tofu",
-   "intro": "20221207, #breakfastdiary 617, -1°C/mostly clear\nAnti-ti-ti-ti fragile, fragile\nAnti-ti-ti-ti fragile\nAnti-ti-ti-ti fragile, fragile\n(Anti-fragile)\n(Anti-fragile)\nTake out a block of tofu, pat it thoroughly dry, and coat it evenly with starch. Heat oil in a pan and sear it on all sides. Move it to a plate and top with yuzu ponzu and bonito flakes. #panseartofu",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "두부구이-모닝루틴-덮밥"
  },
  {
