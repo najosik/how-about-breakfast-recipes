@@ -86117,8 +86117,8 @@
    "조식"
   ],
   "intro": "20201204, 매년 이맘때쯤 과일 트럭 한켠에 뀰(귤+꿀)이라 쓰인 팻말을 쉽게 볼 수 있다. 얼마나 달길래 #뀰 일까? 그리고 그 옆에 자리잡고 있는 건 열에 아홉 #꿀사과 다. \n사과를 갈랐을 때, 우리가 #꿀 이라 부르는, 사과 안쪽의 반투명한 부위는 밀병(water core, glassiness)이라는 생리장해의 일종으로 정상적인 환경에서 자란 사과에선 발견할 수 없다고. \n사과를 가른다. 아, 꿀은 없다. 섭섭해서 채썬 뒤 꿀물에 담가둔다. 콜라비를 채썬 뒤, 꿀물에 담가둔 사과와 오늘의 동반자 콜라비를 접시에 올리고 올리브 오일, 화이트와인 비니거, 홀그레인 머스타드 드레싱을 붓고, 후추로 마무리한다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 사과 1/2개\n- 꿀물(꿀 1t + 물 100ml)\n- 콜라비 1/2개(약 150g)\n- 올리브오일 1T\n- 화이트와인 비니거 1T\n- 홀그레인 머스터드 1t\n- 후추 약간",
+  "steps": "1. 사과는 반으로 갈라 씨를 빼고 채썬다. 꿀물에 10분 정도 담가두었다가 물기를 뺀다.\n2. 콜라비는 껍질을 두껍게 벗기고 채썬다.\n3. 접시에 콜라비와 꿀물에 담갔던 사과를 올린다.\n4. 올리브오일, 화이트와인 비니거, 홀그레인 머스터드를 섞어 접시에 붓는다.\n5. 후추를 뿌려 마무리한다.",
   "raw": "20201204, 매년 이맘때쯤 과일 트럭 한켠에 뀰(귤+꿀)이라 쓰인 팻말을 쉽게 볼 수 있다. 얼마나 달길래 #뀰 일까? 그리고 그 옆에 자리잡고 있는 건 열에 아홉 #꿀사과 다. \n\n사과를 갈랐을 때, 우리가 #꿀 이라 부르는, 사과 안쪽의 반투명한 부위는 밀병(water core, glassiness)이라는 생리장해의 일종으로 정상적인 환경에서 자란 사과에선 발견할 수 없다고. \n\n사과를 가른다. 아, 꿀은 없다. 섭섭해서 채썬 뒤 꿀물에 담가둔다. 콜라비를 채썬 뒤, 꿀물에 담가둔 사과와 오늘의 동반자 콜라비를 접시에 올리고 올리브 오일, 화이트와인 비니거, 홀그레인 머스타드 드레싱을 붓고, 후추로 마무리한다. \n\n#조식 #아침밥 #아침밥상 #샐러드 #breakfast #salad #kohlrabi #apple #applekohlrabisalad #사과콜라비샐러드",
   "pre_label": "D-70",
   "image": "https://images.how-about-breakfast.com/images/pre-70.jpg",
@@ -86126,14 +86126,7 @@
    "https://images.how-about-breakfast.com/images/pre-70.jpg",
    "https://images.how-about-breakfast.com/images/pre-70_2.jpg"
   ],
-  "page_id": "뀰-꿀사과-꿀",
-  "_en": {
-   "hash": "6e47a710176e8f381430e1e3b7efe87bb5cc49e997b27beada0947df87b08aa2",
-   "title": "Kohlrabi Apple Salad",
-   "intro": "20201204, Around this time every year, you can easily spot a sign on a fruit truck reading 'ggyul' (a portmanteau of gyul/tangerine and ggul/honey). Just how sweet does it have to be to earn a name like that? And right next to it, nine times out of ten, sits #KkulApple (honey apple).\nWhen you cut an apple open, that translucent part near the core that we call 'honey' is actually a kind of physiological disorder called water core (or glassiness), and apparently it can't be found in apples grown under normal conditions.\nI cut the apple open. Ah, no honey. Disappointed, I julienne it and soak it in honey water instead. After julienning the kohlrabi, I plate today's companion kohlrabi together with the honey-water-soaked apple, pour over an olive oil, white wine vinegar, whole grain mustard dressing, and finish with pepper.",
-   "ingredients": "",
-   "steps": ""
-  }
+  "page_id": "뀰-꿀사과-꿀"
  },
  {
   "date": "2020-12-03",
