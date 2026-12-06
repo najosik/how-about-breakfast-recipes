@@ -38720,7 +38720,7 @@
   "weather": "1도/대체로 흐림, 21분/운동(Y)",
   "failed": false,
   "calories": null,
-  "title": "쑥갓두부샐러드 김대석셰프 두부",
+  "title": "쑥갓 두부 샐러드",
   "credit": null,
   "hashtags": [
    "김대석셰프",
@@ -38734,8 +38734,8 @@
    "조식다이어리"
   ],
   "intro": "20231205, #조식다이어리 913, 1도/대체로 흐림, 21분/운동(Y) \n같은 재료도 무치면 사이드 메뉴가 되고, 쌓아 올리면 메인 메뉴가 된다는 시실을 다시 깨달았다. \n재료: 쑥갓 270g, (데칠 때 천일염 1t사용), 두부 한 모, 다진마늘 1/t, 소금 1/3t, 간장 1/2t, 참기름 1/2, 검은깨 1T, 땅콩 10알\n(재료는 유튜브 #김대석셰프 레시피 입니다.) \n끓는 물에 소금 넣고 3cm 크기로 자른 쑥갓을 데친다. 찬물에 헹구고 물기를 짠다. \n두부는 쑥갓 데친 물에 1분 가량 데친다. \n접시에 쑥갓, 두부 으깨서 올리고 드레싱, 검은깨, 다진 땅콩 올린다. 살살 비벼서 먹는다. \n(무치지 않는다면 마늘은 빼도 좋을 것 같다.)",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 쑥갓 한 줌(약 60g)\n- 두부 1/2모(약 150g)\n- 소금 한 꼬집(데칠 물에)\n- 간장 1t(드레싱용)\n- 참기름 1t(드레싱용)\n- 다진 마늘 1/4t(드레싱용, 생략 가능)\n- 검은깨 1t\n- 다진 땅콩 1T",
+  "steps": "1. 끓는 물에 소금을 넣고 3cm 크기로 자른 쑥갓을 10~20초 데친다. 찬물에 헹구고 물기를 꼭 짠다.\n2. 같은 물에 두부를 1분 정도 데쳐 건져 물기를 뺀다.\n3. 접시에 쑥갓을 올리고 두부를 손으로 으깨 올린다.\n4. 간장, 참기름, 다진 마늘을 섞은 드레싱을 뿌리고 검은깨와 다진 땅콩을 올린다.\n5. 살살 비벼서 먹는다.",
   "raw": "20231205, #조식다이어리 913, 1도/대체로 흐림, 21분/운동(Y) \n\n#쑥갓두부샐러드\n\n같은 재료도 무치면 사이드 메뉴가 되고, 쌓아 올리면 메인 메뉴가 된다는 시실을 다시 깨달았다. \n\n재료: 쑥갓 270g, (데칠 때 천일염 1t사용), 두부 한 모, 다진마늘 1/t, 소금 1/3t, 간장 1/2t, 참기름 1/2, 검은깨 1T, 땅콩 10알\n(재료는 유튜브 #김대석셰프 레시피 입니다.) \n\n끓는 물에 소금 넣고 3cm 크기로 자른 쑥갓을 데친다. 찬물에 헹구고 물기를 짠다. \n두부는 쑥갓 데친 물에 1분 가량 데친다. \n접시에 쑥갓, 두부 으깨서 올리고 드레싱, 검은깨, 다진 땅콩 올린다. 살살 비벼서 먹는다. \n(무치지 않는다면 마늘은 빼도 좋을 것 같다.) \n\n#조식 #레시피 #미라클모닝 #샐러드 #두부 #쑥갓",
   "image": "https://images.how-about-breakfast.com/images/913.jpg",
   "gallery": [
@@ -38743,13 +38743,6 @@
    "https://images.how-about-breakfast.com/images/913_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/913.mp4",
-  "_en": {
-   "hash": "93f7c4611dfc7594cbb6cfa0491898a6bfc1c76d4df7adeb2cb09ff550d9b467",
-   "title": "Crown Daisy and Tofu Salad",
-   "intro": "20231205, #breakfastdiary 913, 1°C/mostly cloudy, 21min/workout(Y) \nI was reminded again that the same ingredients become a side dish when tossed, and a main dish when stacked up. \nIngredients: 270g crown daisy greens (1t sea salt for blanching), 1 block tofu, 1/3t minced garlic, 1/3t salt, 1/2t soy sauce, 1/2 sesame oil, 1T black sesame seeds, 10 peanuts\n(Ingredients from a YouTube recipe by #chefkimdaeseok.) \nAdd salt to boiling water and blanch crown daisy greens cut into 3cm pieces. Rinse in cold water and squeeze out the moisture. \nBlanch the tofu in the same water used for the greens for about 1 minute. \nOn a plate, arrange the crown daisy greens and mash the tofu on top, then add the dressing, black sesame seeds, and chopped peanuts. Toss gently and enjoy. \n(If you're not tossing it, you could probably skip the garlic.)",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "쑥갓두부샐러드-김대석셰프-두부"
  },
  {
