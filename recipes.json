@@ -25722,7 +25722,7 @@
   "weather": "0도/맑음, 20분/운동(M)",
   "failed": false,
   "calories": null,
-  "title": "가지구이 가지",
+  "title": "퀴노아 가지구이",
   "credit": null,
   "hashtags": [
    "가지",
@@ -25733,8 +25733,8 @@
    "조식다이어리"
   ],
   "intro": "20241208 #조식다이어리 1252, 0도/맑음, 20분/운동(M)\n‘별일이 없으면 날마나 어제와 다른 조식을 만들어 먹’는데 ‘별일’이 있었다. 주방과 조식이 그리웠다. \n보통 퀴노아는 냄비에 물붓고 삶는 게 일반적인데 오일 두른 팬에 구우면 바삭바삭 재미난 식감이 난다. 볶은 퀴노아와 그래도팜 @farm_nevertheless 의 매콤한 토마토 딥을 곁들인 #가지구이",
-  "ingredients": "가지 1개, 퀴노아 1T, 올리브오일, 대파 조금, (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 가지는 깨끗하게 씻고 반으로 갈라 달군 팬에 올리브오일 두르고 굽는다. 자른 단면부터 굽는다. 한켠에 덜어두고, \n2. 약불로 줄이고 가지 구웠던 팬에 퀴노아 볶는다.\n3. 접시에 구운 가지와 퀴노아 담고, 얇게 자른 파, 토마토, 드레싱 얹는다. \n\n#조식 #레시피 #미라클모닝 #가지",
-  "steps": null,
+  "ingredients": "- 가지 1개 \n- 퀴노아 1T \n- 올리브오일 \n- 대파 조금 \n- 드레싱(올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t)",
+  "steps": "1. 가지는 깨끗하게 씻고 반으로 갈라 달군 팬에 올리브오일 두르고 굽는다. 자른 단면부터 굽는다. 한켠에 덜어두고, \n2. 약불로 줄이고 가지 구웠던 팬에 퀴노아 볶는다.\n3. 접시에 구운 가지와 퀴노아 담고, 얇게 자른 파, 토마토, 드레싱 얹는다. ",
   "raw": "20241208 #조식다이어리 1252, 0도/맑음, 20분/운동(M)\n\n‘별일이 없으면 날마나 어제와 다른 조식을 만들어 먹’는데 ‘별일’이 있었다. 주방과 조식이 그리웠다. \n\n보통 퀴노아는 냄비에 물붓고 삶는 게 일반적인데 오일 두른 팬에 구우면 바삭바삭 재미난 식감이 난다. 볶은 퀴노아와 그래도팜 @farm_nevertheless 의 매콤한 토마토 딥을 곁들인 #가지구이 \n\n👉재료는\n가지 1개, 퀴노아 1T, 올리브오일, 대파 조금, (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 가지는 깨끗하게 씻고 반으로 갈라 달군 팬에 올리브오일 두르고 굽는다. 자른 단면부터 굽는다. 한켠에 덜어두고, \n2. 약불로 줄이고 가지 구웠던 팬에 퀴노아 볶는다.\n3. 접시에 구운 가지와 퀴노아 담고, 얇게 자른 파, 토마토, 드레싱 얹는다. \n\n#조식 #레시피 #미라클모닝 #가지",
   "image": "https://images.how-about-breakfast.com/images/1252.jpg",
   "gallery": [
@@ -25745,13 +25745,6 @@
    "https://images.how-about-breakfast.com/images/1252_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1252.mp4",
-  "_en": {
-   "hash": "8d2fcbd9921f57bf8f151509873bf84868f26b98296601d177be737cb146dc3a",
-   "title": "Grilled Eggplant, Eggplant",
-   "intro": "20241208 #breakfastdiary 1252, 0°C/clear, 20min/exercise(M)\n'If nothing comes up, I make a different breakfast every day from the one before,' but 'something' came up. I missed my kitchen and my breakfasts. \nUsually quinoa is boiled in a pot of water, but roasting it in an oiled pan gives it a fun crispy texture. #grilledeggplant with sautéed quinoa and a spicy tomato dip from @farm_nevertheless",
-   "ingredients": "1 eggplant, 1T quinoa, olive oil, a bit of scallion, (dressing) 3T olive oil, 1T white wine vinegar, 1t whole grain mustard\n\n👉Like this\n1. Wash the eggplant, cut in half, heat a pan with olive oil, and grill it, starting cut-side down. Set aside.\n2. Lower the heat and sauté the quinoa in the same pan the eggplant was cooked in.\n3. Plate the grilled eggplant and quinoa, and top with thinly sliced scallion, tomato, and the dressing.\n\n#breakfast #recipe #miraclemorning #eggplant",
-   "steps": ""
-  },
   "page_id": "가지구이-가지"
  },
  {
