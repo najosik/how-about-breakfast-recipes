@@ -67853,7 +67853,7 @@
   "weather": "-1도/맑음, 27분/운동",
   "failed": false,
   "calories": null,
-  "title": "소금집델리 잠봉뵈르 모닝리추얼",
+  "title": "잠봉뵈르",
   "credit": null,
   "hashtags": [
    "baguette",
@@ -67879,16 +67879,9 @@
    "홈쿡"
   ],
   "intro": "20211208, #조식다이어리 289, -1도/맑음, 27분/운동\n#소금집델리 에서 사용한다는 바게트에 버터를 듬뿍, 소금집델리 햄을 얹어 #잠봉뵈르",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 바게트 약 20cm(약 80g)\n- 버터 20g\n- 소금집델리 햄(잠봉) 3~4장(약 60g)",
+  "steps": "1. 바게트를 먹기 좋은 길이로 자르고 반으로 가른다.\n2. 버터를 실온에 두어 말랑해지면 안쪽 양면에 듬뿍 바른다.\n3. 소금집델리 햄을 올리고 덮는다.",
   "raw": "20211208, #조식다이어리 289, -1도/맑음, 27분/운동\n\n#소금집델리 에서 사용한다는 바게트에 버터를 듬뿍, 소금집델리 햄을 얹어 #잠봉뵈르\n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #빵 #바게트 #잠봉 #뵈르 \n#breakfast #salad #baguette #jambonbeurre ",
-  "_en": {
-   "hash": "f7dff68b61381f5e4e1fbd741bc76a546603596e34dc178c41600590f4294f9c",
-   "title": "Sogeumjip Deli Jambon-Beurre",
-   "intro": "20211208 #breakfastdiary 289, -1°C/clear, 27min/workout\nOn a baguette said to be the same one #sogeumjipdeli uses, a generous layer of butter and Sogeumjip Deli ham. #jambonbeurre",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "소금집델리-잠봉뵈르-모닝리추얼"
  },
  {
