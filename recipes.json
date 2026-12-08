@@ -67784,7 +67784,7 @@
   "weather": "-1도/안개, 33분/운동",
   "failed": false,
   "calories": null,
-  "title": "죽순 나의로컬푸드레시피 모닝리추얼",
+  "title": "죽순 샐러드",
   "credit": null,
   "hashtags": [
    "bambooshoot",
@@ -67806,21 +67806,14 @@
    "홈쿡"
   ],
   "intro": "20211209, #조식다이어리 290, -1도/안개, 33분/운동\n모르겠습니다. \n어떤 때, 얼마만큼, 구워야 하는지\n너무 덜 구워서 질긴 적도 있고\n너무 더 구워서 탄 적도 있습니다. \n굽다 말아서 식감을 망쳐 버린 경우고 있고\n너무 많이 구워 내가 먹다 지친 때도 있습니다\n나는 아직 #죽순 은 얼마큼 구워야 하는건지 잘 모르겠습니다\n(feat. 냉정과 열정 사이) \n#나의로컬푸드레시피 로 만들었습니다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 삶은 죽순 150g\n- 올리브오일 1t(굽기용)\n- 소금 한 꼬집(굽기용)\n- 올리브오일 1/2T(드레싱용)\n- 화이트와인 비니거 1t(드레싱용)\n- 소금 한 꼬집(드레싱용)\n- 후추 약간\n- 딜 조금",
+  "steps": "1. 삶은 죽순은 물기를 닦고 0.5cm 두께로 얇게 자른다.\n2. 달군 팬에 올리브오일 1t를 두르고 죽순을 중불에서 앞뒤로 2~3분씩 노릇하게 굽고 소금 한 꼬집을 뿌린다.\n3. 올리브오일 1/2T, 화이트와인 비니거, 소금, 후추를 섞어 비네그레트를 만든다.\n4. 접시에 구운 죽순을 담고 비네그레트를 두른 뒤 딜을 올린다.",
   "raw": "20211209, #조식다이어리 290, -1도/안개, 33분/운동\n\n모르겠습니다. \n어떤 때, 얼마만큼, 구워야 하는지\n너무 덜 구워서 질긴 적도 있고\n너무 더 구워서 탄 적도 있습니다. \n굽다 말아서 식감을 망쳐 버린 경우고 있고\n너무 많이 구워 내가 먹다 지친 때도 있습니다\n나는 아직 #죽순 은 얼마큼 구워야 하는건지 잘 모르겠습니다\n(feat. 냉정과 열정 사이) \n\n#나의로컬푸드레시피 로 만들었습니다. \n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #죽순\n#breakfast #salad #bambooshoot",
   "image": "https://images.how-about-breakfast.com/images/290.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/290.jpg",
    "https://images.how-about-breakfast.com/images/290_2.jpg"
   ],
-  "_en": {
-   "hash": "8e55f9f6931c3b5de61486ed025279a2746c8c09a18074e2239cb7c317c3206c",
-   "title": "Grilled Bamboo Shoots",
-   "intro": "20211209 #breakfastdiary 290, -1°C/foggy, 33min/workout\nI honestly don't know. \nWhen, and for how long, I'm supposed to grill it.\nSometimes I've undercooked it and it turned out tough,\nsometimes I've overcooked it and burned it. \nOther times I stopped halfway and ruined the texture,\nand once I grilled so much I got tired of eating it before I even finished.\nI still don't quite know how long to grill #bambooshoots.\n(feat. Between Calm and Passion) \nMade with a #mylocalfoodrecipe.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "죽순-나의로컬푸드레시피-모닝리추얼"
  },
  {
