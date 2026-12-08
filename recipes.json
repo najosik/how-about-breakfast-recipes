@@ -85928,7 +85928,7 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "호불호 호불호조식 직장인",
+  "title": "셀러리 오이 샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -85946,9 +85946,9 @@
    "호불호",
    "호불호조식"
   ],
-  "intro": "20201209, 1단계, 다음 음료의 공통점은? 맥콜, 데자와, 솔의 눈, 닥터페퍼, 덴마크우유의 민트라떼, 민트초코우유\n2단계, 다음 채소의 공통점은? 오이, 고수, 가지, 셀러리\n3단계, 다음 식재료의 공통점은? 선짓국, 양고기, 번데기, 굴, 홍어\n정답: #호불호 가 극단적으로 나뉘는 먹을거리\n어쩌다 보니 의도치 않게 오늘은 #호불호조식 이 됐다. 샐러리는 칼로, 오이는 채칼로 얇게 썬다. 마요네즈, 새싹채소를 올린다. 화이트 와인 비니거, 후추, 소금 약간 드레싱으로 마무리한다. \n새싹채소 대신에 고수를 다져서 올렸으면 완벽했을 뻔",
-  "ingredients": null,
-  "steps": null,
+  "intro": "20201209, 1단계, 다음 음료의 공통점은? 맥콜, 데자와, 솔의 눈, 닥터페퍼, 덴마크우유의 민트라떼, 민트초코우유\n2단계, 다음 채소의 공통점은? 오이, 고수, 가지, 셀러리\n3단계, 다음 식재료의 공통점은? 선짓국, 양고기, 번데기, 굴, 홍어\n정답: #호불호 가 극단적으로 나뉘는 먹을거리\n어쩌다 보니 의도치 않게 오늘은 #호불호조식 이 됐다. 셀러리는 칼로, 오이는 채칼로 얇게 썬다. 마요네즈, 새싹채소를 올린다. 화이트 와인 비니거, 후추, 소금 약간 드레싱으로 마무리한다. \n새싹채소 대신에 고수를 다져서 올렸으면 완벽했을 뻔",
+  "ingredients": "- 셀러리 1대(약 60g)\n- 오이 1/2개(약 100g)\n- 마요네즈 1T\n- 새싹채소 한 줌(약 20g)\n- 화이트와인 비니거 1t\n- 후추 약간\n- 소금 약간",
+  "steps": "1. 샐러리는 칼로, 오이는 채칼로 얇게 썬다.\n2. 접시에 담고 마요네즈를 올리고 새싹채소를 올린다.\n3. 화이트와인 비니거, 후추, 소금을 약간 뿌려 마무리한다.",
   "raw": "20201209, 1단계, 다음 음료의 공통점은? 맥콜, 데자와, 솔의 눈, 닥터페퍼, 덴마크우유의 민트라떼, 민트초코우유\n\n2단계, 다음 채소의 공통점은? 오이, 고수, 가지, 셀러리\n\n3단계, 다음 식재료의 공통점은? 선짓국, 양고기, 번데기, 굴, 홍어\n\n정답: #호불호 가 극단적으로 나뉘는 먹을거리\n\n어쩌다 보니 의도치 않게 오늘은 #호불호조식 이 됐다. 샐러리는 칼로, 오이는 채칼로 얇게 썬다. 마요네즈, 새싹채소를 올린다. 화이트 와인 비니거, 후추, 소금 약간 드레싱으로 마무리한다. \n새싹채소 대신에 고수를 다져서 올렸으면 완벽했을 뻔\n\n#직장인 #조식 #아침밥 #아침밥상 #샐러드 #셀러리오이샐러드 #breakfast #salad #cucumber #celery #celerycucumbersalad #likesanddislikes",
   "pre_label": "D-65",
   "image": "https://images.how-about-breakfast.com/images/pre-65.jpg",
@@ -85956,13 +85956,6 @@
    "https://images.how-about-breakfast.com/images/pre-65.jpg",
    "https://images.how-about-breakfast.com/images/pre-65_2.jpg"
   ],
-  "_en": {
-   "hash": "8374a7720a50e8d3fdf918d9b4381ebb2d156de311949ef7f4e751ff396393b3",
-   "title": "Love It or Hate It: Office Worker's Breakfast",
-   "intro": "20201209, Level 1: what do these drinks have in common? Maccol, Dejawa, Sol's Pine Needle, Dr Pepper, Denmark Milk's mint latte, mint choco milk\nLevel 2: what do these vegetables have in common? Cucumber, cilantro, eggplant, celery\nLevel 3: what do these ingredients have in common? Ox blood soup, lamb, silkworm pupae, oyster, skate\nAnswer: foods that split people sharply into #LoveItOrHateIt camps\nSomehow, without really meaning to, today ended up being a #LoveItOrHateItBreakfast. Slice the celery thin with a knife and the cucumber thin with a mandoline. Top with mayonnaise and sprouts. Finish with a dressing of white wine vinegar, pepper, and a little salt. \nWould've been perfect if I'd chopped cilantro on top instead of the sprouts.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "호불호-호불호조식-직장인"
  },
  {
