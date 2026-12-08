@@ -38666,7 +38666,7 @@
   "weather": "10도/대체로 흐림",
   "failed": false,
   "calories": null,
-  "title": "만두",
+  "title": "눈꽃 만두",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38676,8 +38676,8 @@
    "조식다이어리"
   ],
   "intro": "20231209, #조식다이어리 917, 10도/대체로 흐림\n잠깐 멍하니 있다가 탔다. 내 마음이 탄 건 아니니 다행이라고 생각한다. \n달군 팬에 오일 두르고 만두를 굽는다. 적당히 익으면 전분물(전분 1T에 물 반 컵) 붓고 실파실파실파, 약불로 줄인 다음 뚜껑 닫고 전분물이 졸아들 때까지 10분 정도 그대로 둔다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 냉동 만두 5개\n- 식용유 1T\n- 전분 1T\n- 물 100ml(반 컵)\n- 실파 3대(송송 썬 것)",
+  "steps": "1. 달군 팬에 식용유를 두르고 만두를 올려 중불에서 밑면이 노릇해지도록 굽는다.\n2. 만두가 적당히 익으면 전분 1T를 물 100ml에 푼 전분물을 붓는다. 전분이 가라앉으니 붓기 직전에 다시 젓는다.\n3. 송송 썬 실파를 올리고 약불로 줄인 뒤 뚜껑을 덮는다.\n4. 전분물이 졸아들어 날개가 생길 때까지 10분 정도 그대로 둔다.",
   "raw": "20231209, #조식다이어리 917, 10도/대체로 흐림\n\n잠깐 멍하니 있다가 탔다. 내 마음이 탄 건 아니니 다행이라고 생각한다. \n\n달군 팬에 오일 두르고 만두를 굽는다. 적당히 익으면 전분물(전분 1T에 물 반 컵) 붓고 실파실파실파, 약불로 줄인 다음 뚜껑 닫고 전분물이 졸아들 때까지 10분 정도 그대로 둔다. \n\n#조식 #레시피 #미라클모닝 #만두",
   "image": "https://images.how-about-breakfast.com/images/917.jpg",
   "gallery": [
@@ -38686,13 +38686,6 @@
    "https://images.how-about-breakfast.com/images/917_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/917.mp4",
-  "_en": {
-   "hash": "2324cdf6a77fc84b9335360c319f076070d6f17ba04de498bea622cb88af470b",
-   "title": "Dumplings",
-   "intro": "20231209, #breakfastdiary 917, 10°C/mostly cloudy\nI zoned out for just a moment and burned it. At least it was the dumplings and not my peace of mind, so I'll call that a win. \nHeat oil in a pan and pan-fry the dumplings. Once they're cooked through, pour in a starch slurry (1T starch to half a cup of water), scatter on plenty of chives, lower to a simmer, cover, and leave for about 10 minutes until the slurry reduces down.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "만두"
  },
  {
