@@ -38641,7 +38641,7 @@
   "weather": "5도/흐림, 21분/운동(U)",
   "failed": false,
   "calories": null,
-  "title": "콩고기?’ 대체육 비욘드미트",
+  "title": "런천 더블 김치덮밥",
   "credit": null,
   "hashtags": [
    "대체육",
@@ -38657,8 +38657,8 @@
    "콩고기?’"
   ],
   "intro": "20231210, #조식다이어리 918, 5도/흐림, 21분/운동(U)\n‘대체육? 아, 그거? #콩고기?’ \n#대체육 이라고 하면 대개 이런 반응이었다. 고기의 텍스처와 향을 흉내냈지반 뭔가 기대에는 한참 미치지 못했는데 최근 몇 년간 이 분야에서도 많은 발전이 있었다. \n이미 수 년 전부터 해외에선 #비욘드미트 #임파서블푸드 가 KFC나 버거킹에 대체육을 공급하고 있고 국내에서도 신세계푸드나 풀무원 같은 기업들이 대체육은 물론 대체육을 사용하는 음식점까지 시장을 확대해 나가고 있다. \n신세계푸드 #런천김치덮밥 전자렌지에 2분 30초 데운다. 덮밥에 (런천 한 조각이 들어 있지만) #식물성런천 한 조각 잘라 팬에 구워 얹는다. \n물론 이대로 먹어도 맛있지만 다진 실파, 런천 한 조각 베어 물고 나서 빼먹은 참기름을 더한다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 신세계푸드 런천김치덮밥 1개\n- 식물성 런천 1조각\n- 다진 실파 1T\n- 참기름 1t",
+  "steps": "1. 런천김치덮밥을 전자레인지에 2분 30초 데운다.\n2. 식물성 런천을 한 조각 잘라 팬에 굽는다.\n3. 덮밥 위에 구운 식물성 런천을 올린다.\n4. 다진 실파를 올린다.\n5. 참기름을 더한다. (런천을 한 입 베어 문 뒤에 빼먹은 걸 알았다면 그때 더해도 된다.)",
   "raw": "20231210, #조식다이어리 918, 5도/흐림, 21분/운동(U)\n\n‘대체육? 아, 그거? #콩고기?’ \n#대체육 이라고 하면 대개 이런 반응이었다. 고기의 텍스처와 향을 흉내냈지반 뭔가 기대에는 한참 미치지 못했는데 최근 몇 년간 이 분야에서도 많은 발전이 있었다. \n이미 수 년 전부터 해외에선 #비욘드미트 #임파서블푸드 가 KFC나 버거킹에 대체육을 공급하고 있고 국내에서도 신세계푸드나 풀무원 같은 기업들이 대체육은 물론 대체육을 사용하는 음식점까지 시장을 확대해 나가고 있다. \n\n신세계푸드 #런천김치덮밥 전자렌지에 2분 30초 데운다. 덮밥에 (런천 한 조각이 들어 있지만) #식물성런천 한 조각 잘라 팬에 구워 얹는다. \n물론 이대로 먹어도 맛있지만 다진 실파, 런천 한 조각 베어 물고 나서 빼먹은 참기름을 더한다.\n\n#조식 #레시피 #미라클모닝 #대체육 #유아왓유잇챌린지 ",
   "image": "https://images.how-about-breakfast.com/images/918.jpg",
   "gallery": [
@@ -38666,13 +38666,6 @@
    "https://images.how-about-breakfast.com/images/918_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/918.mp4",
-  "_en": {
-   "hash": "c4ed98e6136841c19987ccd57249c3dbaaa2559185dbdfeb760b68d347beae22",
-   "title": "'Bean Meat?' — Alternative Meat",
-   "intro": "20231210, #breakfastdiary 918, 5°C/cloudy, 21 min/workout (U)\n'Alternative meat? Oh, that? #beanmeat?' \nThat used to be the typical reaction to #alternativemeat. It mimicked the texture and aroma of real meat, but fell well short of expectations — though the category has come a long way in just the past few years. \nOverseas, #BeyondMeat and #ImpossibleFoods have already been supplying alternative meat to chains like KFC and Burger King for years, and domestically, companies like Shinsegae Food and Pulmuone are expanding the market too — not just the alternative meat itself, but restaurants built around it. \nMicrowave Shinsegae Food's #luncheonkimchiricebowl for 2 minutes 30 seconds. Even though it already comes with a slice of luncheon meat, I slice up a piece of #plantbasedluncheonmeat, pan-fry it, and add it on top anyway. \nOf course it's tasty just like that, but after a bite with the chopped chives and luncheon meat, I remember the sesame oil I forgot to add, and stir that in too.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "콩고기-대체육-비욘드미트"
  },
  {
