@@ -67746,7 +67746,7 @@
   "weather": "5도/실안개",
   "failed": false,
   "calories": null,
-  "title": "트리아지 모닝리추얼 모닝루틴",
+  "title": "후무스",
   "credit": null,
   "hashtags": [
    "Triage",
@@ -67769,21 +67769,14 @@
    "후무스"
   ],
   "intro": "20211210, #조식다이어리 291, 5도/실안개\n시판 후무스에 올리브오일, 파프리카 가루, 파슬리 \n#트리아지 #Triage 는 원래 선별을 뜻하는 프랑스어로 응급상황에서 한정된 의료 자원으로 치료의 우선 순위를 정하기 위한 환자 분류 체계를 뜻하는 용어다. \n가령, 걸을수 있는 사람은 - 초록색 Tag \n호흡이 없을때 기도를 확보해도 계속 호흡이 없다면 사망 - 검정색 Tag\n(중략)\n호흡도 정상이고 CRT도 정상인데 의식이 없으면 - 붉은색 Tag, 이런 식이다. \n오늘 아침, 코로나19 확진자 증가로 서울의 경우 중증병상 가동률이 88%에 이른다는 뉴스를 읽었다. 현명한 의료진은 아마 나름대로의 Triage를 가지고 최선을 다해 대응하고 있을 것이다. 16세기 나폴레옹 전쟁 때 Triage가 개발됐을 당시에는 수 세기 후에 감염병과의 전쟁에서 Triage가 쓰이게 될 줄은 몰랐을 것이다. 이 시간에도 코로나19와 사투를 벌이고 있을 전 세계의 의료진을 응원한다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 시판 후무스 100g\n- 올리브오일 1t\n- 파프리카 가루 1/4t\n- 다진 파슬리 1t",
+  "steps": "1. 후무스를 접시에 담고 숟가락 뒷면으로 둥글게 밀어 가운데가 오목하게 만든다.\n2. 오목한 곳에 올리브오일을 두른다.\n3. 파프리카 가루를 뿌리고 다진 파슬리를 올린다.",
   "raw": "20211210, #조식다이어리 291, 5도/실안개\n\n시판 후무스에 올리브오일, 파프리카 가루, 파슬리 \n\n#트리아지 #Triage 는 원래 선별을 뜻하는 프랑스어로 응급상황에서 한정된 의료 자원으로 치료의 우선 순위를 정하기 위한 환자 분류 체계를 뜻하는 용어다. \n\n가령, 걸을수 있는 사람은 - 초록색 Tag \n호흡이 없을때 기도를 확보해도 계속 호흡이 없다면 사망 - 검정색 Tag\n(중략)\n호흡도 정상이고 CRT도 정상인데 의식이 없으면 - 붉은색 Tag, 이런 식이다. \n\n오늘 아침, 코로나19 확진자 증가로 서울의 경우 중증병상 가동률이 88%에 이른다는 뉴스를 읽었다. 현명한 의료진은 아마 나름대로의 Triage를 가지고 최선을 다해 대응하고 있을 것이다. 16세기 나폴레옹 전쟁 때 Triage가 개발됐을 당시에는 수 세기 후에 감염병과의 전쟁에서 Triage가 쓰이게 될 줄은 몰랐을 것이다. 이 시간에도 코로나19와 사투를 벌이고 있을 전 세계의 의료진을 응원한다. \n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #후무스 \n#breakfast #salad #humus",
   "image": "https://images.how-about-breakfast.com/images/291.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/291.jpg",
    "https://images.how-about-breakfast.com/images/291_2.jpg"
   ],
-  "_en": {
-   "hash": "1860e4b95a86ca6957236f7db5d8cddab61b0d3e7357058be9b9833b99b42eed",
-   "title": "Triage Hummus",
-   "intro": "20211210 #breakfastdiary 291, 5°C/light mist\nStore-bought hummus with olive oil, paprika powder, and parsley \n#Triage — originally a French word meaning 'to sort' — refers to the system used in emergencies to prioritize patient care when medical resources are limited. \nFor example, someone who can walk — Green Tag \nNo breathing, and still no breathing even after securing the airway — deceased, Black Tag\n(details omitted)\nNormal breathing and normal CRT, but unconscious — Red Tag, and so on. \nThis morning I read that with COVID-19 cases rising, Seoul's severe-case bed occupancy rate has reached 88%. Wise medical staff are probably out there right now, doing their best with their own version of triage. Back when triage was developed during the Napoleonic Wars in the 16th century, no one could have known it would still be in use centuries later in a war against infectious disease. I'm rooting for medical workers all over the world who are still battling COVID-19 at this very hour.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "트리아지-모닝리추얼-모닝루틴"
  },
  {
