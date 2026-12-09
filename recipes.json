@@ -85890,7 +85890,7 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "직장인뫼비우스의띠 새우메밀국수샐러드 메밀국수",
+  "title": "새우 메밀국수 샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -85905,8 +85905,8 @@
    "직장인뫼비우스의띠"
   ],
   "intro": "20201210, 1)모르면 물어보라고 -> 2)물어본다 -> 3)넌 아직도 그걸 모르냐? -> 4)안 물어본다 -> 다시 1번으로\n1)너는 꼭 시켜야 하냐 -> 2)스스로 한다 -> 3)그걸 왜 니 맘대로 해? ->4)수동적으로 한다 —> 다시 1번으로\n#직장인뫼비우스의띠 라는 이름으로 돌아다니는 이야기, 엊그제 열정 가득한 입사 지원자들을 보고 든 생각, 선배 여러분, 인생은 시행착오의 연속, 그러지 맙시다. \n조식의 세계 또한 적어도 세 번은 시행착오를 거듭해야 만족스러운 맛과 비주얼이 나온다. 오늘로써 두 번째, 새우메일국수 샐러드, 다음 번에 좀 괜찮아질 것이라 생각한다. 메밀국수를 삶고, 건져내 찬물에 헹군 후 올리브 오일과 소금 약간 뿌려 준비한다. 팬에 올리브 오일을 두르고 소금, 후추에 새우를 데친 후 오이를 필러로 얇게 저며서 새우를 포근하게 감싸 메밀국수 위에 올린다. 올리브 오일, 화이트 와인 비니거, 홀그레인 머스타드 드레싱을 뿌려서 먹는다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 메밀국수(건면) 80g\n- 올리브오일 1t(면 버무리기용)\n- 소금 한 꼬집(면용)\n- 손질한 새우 6마리(약 100g)\n- 올리브오일 1t(새우 굽기용)\n- 소금 한 꼬집, 후추 약간(새우용)\n- 오이 1/2개(약 100g)\n- 올리브오일 1/2T(드레싱용)\n- 화이트와인 비니거 1t(드레싱용)\n- 홀그레인 머스터드 1t(드레싱용)",
+  "steps": "1. 끓는 물에 메밀국수를 삶아 건진 뒤 찬물에 헹구고 물기를 뺀다. 올리브오일 1t와 소금 한 꼬집을 뿌려 버무려 준비한다.\n2. 팬에 올리브오일 1t를 두르고 소금, 후추를 뿌린 새우를 중불에서 앞뒤로 1~2분 익힌다.\n3. 오이는 필러로 길고 얇게 저민다.\n4. 접시에 메밀국수를 담고, 오이 슬라이스로 새우를 포근하게 감싸 국수 위에 올린다.\n5. 올리브오일, 화이트와인 비니거, 홀그레인 머스터드를 섞어 뿌려 먹는다.",
   "raw": "20201210, 1)모르면 물어보라고 -> 2)물어본다 -> 3)넌 아직도 그걸 모르냐? -> 4)안 물어본다 -> 다시 1번으로\n\n1)너는 꼭 시켜야 하냐 -> 2)스스로 한다 -> 3)그걸 왜 니 맘대로 해? ->4)수동적으로 한다 —> 다시 1번으로\n\n#직장인뫼비우스의띠 라는 이름으로 돌아다니는 이야기, 엊그제 열정 가득한 입사 지원자들을 보고 든 생각, 선배 여러분, 인생은 시행착오의 연속, 그러지 맙시다. \n\n조식의 세계 또한 적어도 세 번은 시행착오를 거듭해야 만족스러운 맛과 비주얼이 나온다. 오늘로써 두 번째, 새우메일국수 샐러드, 다음 번에 좀 괜찮아질 것이라 생각한다. 메밀국수를 삶고, 건져내 찬물에 헹군 후 올리브 오일과 소금 약간 뿌려 준비한다. 팬에 올리브 오일을 두르고 소금, 후추에 새우를 데친 후 오이를 필러로 얇게 저며서 새우를 포근하게 감싸 메밀국수 위에 올린다. 올리브 오일, 화이트 와인 비니거, 홀그레인 머스타드 드레싱을 뿌려서 먹는다. \n\n#직장인 #조식 #아침밥 #아침밥상 #샐러드 #새우메밀국수샐러드 #나의프랑스식샐러드 #메밀국수 #breakfast",
   "pre_label": "D-64",
   "image": "https://images.how-about-breakfast.com/images/pre-64.jpg",
@@ -85914,13 +85914,6 @@
    "https://images.how-about-breakfast.com/images/pre-64.jpg",
    "https://images.how-about-breakfast.com/images/pre-64_2.jpg"
   ],
-  "_en": {
-   "hash": "19ca60d5546ec29bb1953b8deae22cea4ee86241e5d2bb5b3d2c9bd1373b931a",
-   "title": "The Office Worker's Möbius Strip: Shrimp Buckwheat Noodle Salad",
-   "intro": "20201210, 1) 'If you don't know, ask' -> 2) you ask -> 3) 'You still don't know that?' -> 4) you stop asking -> back to 1\n1) 'Do you really need to be told everything?' -> 2) you use your own judgment -> 3) 'Why'd you just decide that on your own?' -> 4) you go passive -> back to 1\nA story that circulates under the name #TheOfficeWorkersMobiusStrip — something that crossed my mind after watching a batch of passionate job applicants the other day. Fellow seniors, life is one long string of trial and error; let's not do this to them. \nThe world of breakfast is no different — it takes at least three rounds of trial and error before the taste and look come together properly. This is only my second attempt at shrimp buckwheat noodle salad, so I figure it'll come together better next time. Boil the buckwheat noodles, drain, rinse in cold water, then toss with a little olive oil and salt. Sear the shrimp in a pan with olive oil, salt, and pepper, then slice cucumber thin with a peeler and wrap it snugly around the shrimp before laying it over the noodles. Drizzle with a dressing of olive oil, white wine vinegar, and whole-grain mustard, and enjoy.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "직장인뫼비우스의띠-새우메밀국수샐러드-메밀국수"
  },
  {
