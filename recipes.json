@@ -25620,7 +25620,7 @@
   "weather": "-4도/맑음",
   "failed": false,
   "calories": null,
-  "title": "양파구이 양파",
+  "title": "버터 양파구이 ",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -25631,8 +25631,8 @@
    "조식다이어리"
   ],
   "intro": "20241212 #조식다이어리 1256, -4도/맑음\n연말이 됐으나 차분하게 한해를 맞이하기 어려운 시절이다. \n구운 새우와 토마토 딥을 얹은 #양파구이",
-  "ingredients": "양파 1개, 새우 1마리, 버터 적당히, 소금, 후추, 허브(생략 가능)\n\n👉이렇게\n1. 양파는 껍질 벗기고 싹이 나는 윗부분과 뿌리가 있는 아랫 부분만 잘라낸 뒤 랩 씌워서 전자렌지에 2분 데운다. (모양을 잘 유지하려면 속껍질은 남겨둔다.)\n2. 달군 팬에 버터 넣고 데운 양파를 반으로 잘라 약불에서 천천히 굽는다. \n3. 한쪽에 새우도 소금, 후추, 허브 넣고 굽는다. \n4. 접시에 양파 얹고 토마토 딥, 새우 얹고 후추로 마무리한다.  \n\n#조식 #레시피 #미라클모닝 #양파",
-  "steps": null,
+  "ingredients": "- 양파 1개 \n- 새우 1마리 \n- 버터 5g\n- 소금 1/4t\n- 후추 1/4t\n- 허브(생략 가능)",
+  "steps": "1. 양파는 껍질 벗기고 싹이 나는 윗부분과 뿌리가 있는 아랫 부분만 잘라낸 뒤 랩 씌워서 전자레인지에 2분 데운다. (모양을 잘 유지하려면 속껍질은 남겨둔다.)\n2. 달군 팬에 버터 넣고 데운 양파를 반으로 잘라 약불에서 천천히 굽는다. \n3. 한쪽에 새우도 소금, 후추, 허브 넣고 굽는다. \n4. 접시에 양파 얹고 토마토 딥, 새우 얹고 후추로 마무리한다.  ",
   "raw": "20241212 #조식다이어리 1256, -4도/맑음\n\n연말이 됐으나 차분하게 한해를 맞이하기 어려운 시절이다. \n\n구운 새우와 토마토 딥을 얹은 #양파구이\n\n👉재료는\n양파 1개, 새우 1마리, 버터 적당히, 소금, 후추, 허브(생략 가능)\n\n👉이렇게\n1. 양파는 껍질 벗기고 싹이 나는 윗부분과 뿌리가 있는 아랫 부분만 잘라낸 뒤 랩 씌워서 전자렌지에 2분 데운다. (모양을 잘 유지하려면 속껍질은 남겨둔다.)\n2. 달군 팬에 버터 넣고 데운 양파를 반으로 잘라 약불에서 천천히 굽는다. \n3. 한쪽에 새우도 소금, 후추, 허브 넣고 굽는다. \n4. 접시에 양파 얹고 토마토 딥, 새우 얹고 후추로 마무리한다.  \n\n#조식 #레시피 #미라클모닝 #양파",
   "image": "https://images.how-about-breakfast.com/images/1256.jpg",
   "gallery": [
@@ -25643,13 +25643,6 @@
    "https://images.how-about-breakfast.com/images/1256_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1256.mp4",
-  "_en": {
-   "hash": "ee7e2a747e4e017ca60e850bd9083063582dd0e2307e23432c3fa78759b894c7",
-   "title": "Grilled Onion, Onion",
-   "intro": "20241212 #breakfastdiary 1256, -4°C/clear\nIt's nearly year-end but it's hard to greet the new year calmly these days. \n#grilledonion topped with grilled shrimp and tomato dip",
-   "ingredients": "1 onion, 1 shrimp, a good amount of butter, salt, pepper, herbs (optional)\n\n👉Like this\n1. Peel the onion, trim off just the sprouting top and the rooted bottom, wrap in cling film and microwave for 2 minutes. (Leave the inner skin on to help it keep its shape.)\n2. Melt butter in a heated pan, cut the warmed onion in half, and slowly roast on low heat.\n3. On the side, season the shrimp with salt, pepper and herbs and grill it too.\n4. Plate the onion, add the tomato dip and shrimp, and finish with pepper.\n\n#breakfast #recipe #miraclemorning #onion",
-   "steps": ""
-  },
   "page_id": "양파구이-양파"
  },
  {
