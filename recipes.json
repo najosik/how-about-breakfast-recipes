@@ -38620,7 +38620,7 @@
   "weather": "9도/흐림, 21분/운동(Y)",
   "failed": false,
   "calories": null,
-  "title": "길거리토스트 시애틀핫도그 핫도그",
+  "title": "시애틀 스타일 핫도그",
   "credit": null,
   "hashtags": [
    "길거리토스트",
@@ -38632,8 +38632,8 @@
    "핫도그"
   ],
   "intro": "20231211, #조식다이어리 919, 9도/흐림, 21분/운동(Y)\n#길거리토스트 가 한국의 대표적인 먹을거리로 뉴욕타임즈에 실린 게 벌써 몇 해 전이다. 마찬가지로 (최근이라고 하기엔 좀 지난 얘기지만) 한국식 핫도그 역시 해외에서 큰 인기다. 그 인기의 비결은 다양한 재료와 소스(의 조합)에 있다고 한다. \n사실 미국식 핫도그도 지역별로 다양한 재료와 소스가 사용된다. 물론 해당 지역에서도 개인의 취향에 따라 다양한 조합의 핫도그가 나올 수 있다.\n시애틀식 핫도그는 특이하게 크림 치즈가 들어가는데 여기저기 찾아보고 챗gpt에게도 물어봤지만 그 이유를 찾진 못했다. \n소금, 후추 넣고 양파 흠뻑 볶아서(보통 캐러멜라이즈드 양파라고 한다) 준비한다. \n소시지는 세로로 길게 반으로 갈라 에프에 5분 굽는다. \n그동안 핫도그 번을 반으로 갈라 버터 두른 팬에 굽는다. (이런 또 탔다) \n번에 크림 치즈 듬뿍 바르고 준비된 소시지, 흠뻑 볶은 양파, 사워크라우트 올리고 스리라차 소스 좌악~ \n보기 보단 맛도리, 본격 시애틀식 핫도그",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 핫도그 번 1개\n- 소시지 1개 (약 70g)\n- 양파 1/2개 (100g)\n- 크림치즈 2T (30g)\n- 사워크라우트 2T (30g)\n- 스리라차 1t\n- 버터 10g (번 굽는 용)\n- 식용유 또는 버터 1t (양파 볶는 용)\n- 소금 한 꼬집\n- 후추 약간",
+  "steps": "1. 양파를 썰어 소금, 후추를 넣고 약불에서 갈색이 될 때까지 푹 볶아 캐러멜라이즈드 양파를 만든다.\n2. 소시지를 세로로 길게 반으로 갈라 에어프라이어에 5분 굽는다.\n3. 핫도그 번을 반으로 갈라 버터 두른 팬에 굽는다. 타지 않게 중약불에서 굽는다.\n4. 번에 크림치즈를 듬뿍 바른다.\n5. 구운 소시지, 볶은 양파, 사워크라우트를 올린다.\n6. 스리라차를 뿌린다.",
   "raw": "20231211, #조식다이어리 919, 9도/흐림, 21분/운동(Y)\n\n#길거리토스트 가 한국의 대표적인 먹을거리로 뉴욕타임즈에 실린 게 벌써 몇 해 전이다. 마찬가지로 (최근이라고 하기엔 좀 지난 얘기지만) 한국식 핫도그 역시 해외에서 큰 인기다. 그 인기의 비결은 다양한 재료와 소스(의 조합)에 있다고 한다. \n사실 미국식 핫도그도 지역별로 다양한 재료와 소스가 사용된다. 물론 해당 지역에서도 개인의 취향에 따라 다양한 조합의 핫도그가 나올 수 있다.\n시애틀식 핫도그는 특이하게 크림 치즈가 들어가는데 여기저기 찾아보고 챗gpt에게도 물어봤지만 그 이유를 찾진 못했다. \n\n#시애틀핫도그\n\n소금, 후추 넣고 양파 흠뻑 볶아서(보통 캐러멜라이즈드 양파라고 한다) 준비한다. \n소시지는 세로로 길게 반으로 갈라 에프에 5분 굽는다. \n그동안 핫도그 번을 반으로 갈라 버터 두른 팬에 굽는다. (이런 또 탔다) \n번에 크림 치즈 듬뿍 바르고 준비된 소시지, 흠뻑 볶은 양파, 사워크라우트 올리고 스리라차 소스 좌악~ \n\n#조식 #레시피 #미라클모닝 #핫도그\n\n보기 보단 맛도리, 본격 시애틀식 핫도그",
   "image": "https://images.how-about-breakfast.com/images/919.jpg",
   "gallery": [
@@ -38641,13 +38641,6 @@
    "https://images.how-about-breakfast.com/images/919_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/919.mp4",
-  "_en": {
-   "hash": "4377a7c90fa30b461eb0663fff7029adaa7264957ba74e414e8b526eae6bc551",
-   "title": "Seattle-Style Hot Dog (Street Toast Style)",
-   "intro": "20231211, #breakfastdiary 919, 9°C/cloudy, 21 min/workout (Y)\nIt's already been a few years since #streettoast made it into the New York Times as a signature Korean street food. In the same vein (though this news is a bit old too), Korean-style hot dogs have become quite popular abroad as well. The secret to that popularity is said to lie in the sheer variety of ingredients and sauces used. \nActually, American hot dogs vary a lot by region too, each with its own signature ingredients and sauces. And of course, within any one region, personal taste produces all kinds of combinations. \nSeattle-style hot dogs oddly include cream cheese, and even after searching around and asking ChatGPT, I never did find out why. \nSauté onion thoroughly with salt and pepper (usually called caramelized onion) and set aside. \nSplit the sausage lengthwise and air-fry for 5 minutes. \nMeanwhile, split the hot dog bun in half and toast in a buttered pan. (Oh no, burnt it again) \nSpread the bun generously with cream cheese, then top with the sausage, the well-sautéed onion, sauerkraut, and a good squeeze of sriracha~ \nBetter than it looks — a proper Seattle-style hot dog",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "길거리토스트-시애틀핫도그-핫도그"
  },
  {
