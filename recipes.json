@@ -50559,7 +50559,7 @@
   "weather": "-4도/흐림, 11분/운동",
   "failed": false,
   "calories": null,
-  "title": "챗지피티 딸기오픈샌드위치 모닝루틴",
+  "title": "리코타 딸기 오픈 토스트",
   "credit": null,
   "hashtags": [
    "ChatGPT",
@@ -50587,8 +50587,8 @@
    "홈쿡"
   ],
   "intro": "20221212, #조식다이어리 623, -4도/흐림, 11분/운동\n인간의 언어에 인간처럼 반응하고 글을 쏟아내는 기계를 대하고 있자니, 자명한 지식을 습득하기 위해 10여년을 허비하는 교육체계가 얼마나 허망한지 더욱 절실하게 다가온다. 답을 내는 것은 이제 기계의 몫이 돼가고 있다. 제대로 질문하고 문제화하는 능력을 기르는 게 더욱 중요해졌다. 정말이지 그저 수사가 아니라 실질적으로, 질문하는 능력이 인간 조건의 근간이 되고 있다.\n(김진화, 챗봇이 일깨워 준 인간의 조건)\n#챗지피티 #ChatGPT 얘기다. 아직 한글 서비스 수준은 아쉽지만, 어쩐지 인간 같다는 느낌을 주었는데 그 가운데 하나는 답변 확인을 위해 다시 물으면 그게 아니라 이거야 혹은 맞아 하면서 주는 피드백이었다. \n질문하는 능력 뿐만 아니라 적절한 피드백 능력이야 말로 인간의 기본 조건 아닐까하는 생각이 들면서 챗지피티 앞에서 부끄러운 생각이, \n달군 팬, 사워도우 앞뒤로 올리브오일을 두르고 바삭하게 굽는다. \n리코타치즈를 바르고 딸기를 반으로 썰어 예쁘게 올린다. #딸기오픈샌드위치",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 사워도우 1장 (60g)\n- 올리브오일 1t\n- 리코타치즈 3T (45g)\n- 딸기 4~5개 (70g)",
+  "steps": "1. 팬을 달군다. 사워도우 앞뒤로 올리브오일을 두르고 바삭하게 굽는다.\n2. 구운 빵에 리코타치즈를 바른다.\n3. 딸기를 반으로 썰어 예쁘게 올린다.",
   "raw": "20221212, #조식다이어리 623, -4도/흐림, 11분/운동\n\n인간의 언어에 인간처럼 반응하고 글을 쏟아내는 기계를 대하고 있자니, 자명한 지식을 습득하기 위해 10여년을 허비하는 교육체계가 얼마나 허망한지 더욱 절실하게 다가온다. 답을 내는 것은 이제 기계의 몫이 돼가고 있다. 제대로 질문하고 문제화하는 능력을 기르는 게 더욱 중요해졌다. 정말이지 그저 수사가 아니라 실질적으로, 질문하는 능력이 인간 조건의 근간이 되고 있다.\n(김진화, 챗봇이 일깨워 준 인간의 조건)\n\n#챗지피티 #ChatGPT 얘기다. 아직 한글 서비스 수준은 아쉽지만, 어쩐지 인간 같다는 느낌을 주었는데 그 가운데 하나는 답변 확인을 위해 다시 물으면 그게 아니라 이거야 혹은 맞아 하면서 주는 피드백이었다. \n질문하는 능력 뿐만 아니라 적절한 피드백 능력이야 말로 인간의 기본 조건 아닐까하는 생각이 들면서 챗지피티 앞에서 부끄러운 생각이, \n\n달군 팬, 사워도우 앞뒤로 올리브오일을 두르고 바삭하게 굽는다. \n리코타치즈를 바르고 딸기를 반으로 썰어 예쁘게 올린다. #딸기오픈샌드위치 \n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #덮밥 #샌드위치 #오픈샌드위치 #딸기 #리코타치즈\n#breakfast #openfacedsandwich #strawberries #ricottacheese ",
   "image": "https://images.how-about-breakfast.com/images/623.jpg",
   "gallery": [
@@ -50597,13 +50597,6 @@
    "https://images.how-about-breakfast.com/images/623_3.jpg",
    "https://images.how-about-breakfast.com/images/623_4.jpg"
   ],
-  "_en": {
-   "hash": "00b6950f5b85fd2e9fa6bd0337ec10e82556fcce8a82a7d4031f46a8aa261bdd",
-   "title": "Strawberry Open Sandwich",
-   "intro": "20221212, #breakfastdiary 623, -4°C/cloudy, 11min/exercise\nFacing a machine that responds to human language and pours out text almost like a person, the emptiness of an education system that wastes ten-plus years teaching self-evident knowledge hits home even harder. Producing answers is increasingly becoming the machine's job. What matters more now is cultivating the ability to ask the right questions and frame the right problems. Truly, not just as a rhetorical flourish but in practical terms, the ability to ask questions is becoming the foundation of the human condition.\n(Kim Jin-hwa, What the Chatbot Taught Us About Being Human)\nThis is about #chatgpt #ChatGPT. Its Korean-language service still leaves something to be desired, but it somehow felt oddly human — one reason being that when I asked it to double-check an answer, it would come back with feedback like \"no, actually it's this\" or \"yes, that's right.\"\nIt struck me that not just the ability to ask questions, but the ability to give proper feedback, might really be a basic condition of being human — and that made me feel a bit humbled in front of ChatGPT.\nIn a hot pan, toast sourdough on both sides in olive oil until crisp.\nSpread on ricotta cheese and arrange halved strawberries neatly on top. #strawberryopensandwich",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "챗지피티-딸기오픈샌드위치-모닝루틴"
  },
  {
