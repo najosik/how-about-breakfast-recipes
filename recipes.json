@@ -38568,7 +38568,7 @@
   "weather": "4도/흐림, 21분/운동(L)",
   "failed": false,
   "calories": null,
-  "title": "베러미트 쿠스쿠스샐러드 식물성대체육",
+  "title": "쿠스쿠스 샐러드",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38580,9 +38580,9 @@
    "조식다이어리",
    "쿠스쿠스샐러드"
   ],
-  "intro": "20231212, #조식다이어리 920, 4도/흐림, 21분/운동(L)\nTo #베러미트, 논란의 여지는 있으나 100% 식물성 원료, 아질산나트륨, 동물성 지방 등은 들어가지 않았다니 샐러드에 들어가 다른 채소들과 어깨를 나란히 해도 되지 않겠는가? 🤔\n쿠스쿠스 100g에 물 100g 넣어 불린다. \n토마토, 사과, 양파, 올리브, 오이와 더불어 베러미트 잘라 넣고 올리브오일, 소금소금, 후추후추, 레몬주스까지 넣은 뒤 골고루 잘 섞는다. \n그릇에 담고 민트잎 몇 장 올린다. \n@leplat_pmj 님 레시피를 참고했습니다. \n#",
-  "ingredients": null,
-  "steps": null,
+  "intro": "20231212, #조식다이어리 920, 4도/흐림, 21분/운동(L)\nTo #베러미트, 논란의 여지는 있으나 100% 식물성 원료, 아질산나트륨, 동물성 지방 등은 들어가지 않았다니 샐러드에 들어가 다른 채소들과 어깨를 나란히 해도 되지 않겠는가? 🤔\n쿠스쿠스 100g에 물 100g 넣어 불린다. \n토마토, 사과, 양파, 올리브, 오이와 더불어 베러미트 잘라 넣고 올리브오일, 소금소금, 후추후추, 레몬주스까지 넣은 뒤 골고루 잘 섞는다. \n그릇에 담고 민트잎 몇 장 올린다. \n@leplat_pmj 님 레시피를 참고했습니다. \n",
+  "ingredients": "- 쿠스쿠스 100g\n- 물 100g\n- 토마토 1/2개 (100g)\n- 사과 1/4개 (60g)\n- 양파 1/8개 (25g)\n- 올리브 5알\n- 오이 1/4개 (50g)\n- 베러미트 50g\n- 올리브오일 1T\n- 레몬즙 1T\n- 소금 두 꼬집\n- 후추 넉넉히\n- 민트잎 몇 장",
+  "steps": "1. 쿠스쿠스에 물을 넣고 뚜껑을 덮어 불린다.\n2. 토마토, 사과, 양파, 올리브, 오이, 베러미트를 먹기 좋게 썬다.\n3. 불린 쿠스쿠스에 썬 재료를 넣는다.\n4. 올리브오일, 레몬즙, 소금, 후추를 넣고 골고루 섞는다.\n5. 그릇에 담고 민트잎을 올린다.",
   "raw": "20231212, #조식다이어리 920, 4도/흐림, 21분/운동(L)\n\nTo #베러미트, 논란의 여지는 있으나 100% 식물성 원료, 아질산나트륨, 동물성 지방 등은 들어가지 않았다니 샐러드에 들어가 다른 채소들과 어깨를 나란히 해도 되지 않겠는가? 🤔\n\n#쿠스쿠스샐러드\n\n쿠스쿠스 100g에 물 100g 넣어 불린다. \n토마토, 사과, 양파, 올리브, 오이와 더불어 베러미트 잘라 넣고 올리브오일, 소금소금, 후추후추, 레몬주스까지 넣은 뒤 골고루 잘 섞는다. \n그릇에 담고 민트잎 몇 장 올린다. \n\n@leplat_pmj 님 레시피를 참고했습니다. \n\n#조식 #레시피 #미라클모닝 #샐러드 #식물성대체육\n\n#",
   "image": "https://images.how-about-breakfast.com/images/920.jpg",
   "gallery": [
@@ -38590,13 +38590,6 @@
    "https://images.how-about-breakfast.com/images/920_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/920.mp4",
-  "_en": {
-   "hash": "7cd29c5ce9b3fcb5d3f5664f789807bdc3ed24fd60ed0c0f9992932343be60ab",
-   "title": "Couscous Salad with Plant-Based Meat",
-   "intro": "20231212, #breakfastdiary 920, 4°C/cloudy, 21 min/workout (L)\nTo #BetterMeat — it's debatable, sure, but they say it's 100% plant-based with no sodium nitrite or animal fat, so surely it's earned a seat at the table alongside the other vegetables in this salad? 🤔\nSoak 100g couscous in 100g water. \nCut up the Better Meat and add it along with tomato, apple, onion, olives, and cucumber, then mix in olive oil, salt, salt, pepper, pepper, and lemon juice, and toss well. \nPlate it and top with a few mint leaves. \nReference recipe from @leplat_pmj. \n#",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "베러미트-쿠스쿠스샐러드-식물성대체육"
  },
  {
