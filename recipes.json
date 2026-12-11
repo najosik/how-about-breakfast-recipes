@@ -50685,7 +50685,7 @@
   "weather": "3도/대체로흐림, 27분/대체로흐림",
   "failed": false,
   "calories": null,
-  "title": "이것저것야채과일샐러드 모닝루틴 덮밥",
+  "title": "시금치 아보카도 딸기 샐러드",
   "credit": null,
   "hashtags": [
    "avocado",
@@ -50717,8 +50717,8 @@
    "홈쿡"
   ],
   "intro": "20221211, #조식다이어리 621, 3도/대체로흐림, 27분/대체로흐림\n우리는 지나치게 긍정의 힘을 찬양합니다. 슬픔과 갈망을 진지하게 받아들이는 걸 부끄럽게 생각하죠. 쾌활하고 즐거운 기분을 승자라고 여기고, 상처받고 우울한 기분을 패자로 생각해요. ‘긍정의 횡포’예요.\n(비터스위트 : 인간의 달콤씁쓸한 본성이 창의성의 원천이다, @longblack.co )\n하지만 다른 이의 슬픔과 아픔에 대한 연민의 감정이 인류를 하나로 잇고 진화시켜왔다는 걸 잊지 마시기를, \n시금치, 아보카도, 세상에서 제일 예쁜 딸기, 브리치즈와 팬에 구운 호두에 비네그레트 드레싱, #이것저것야채과일샐러드",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 시금치 40g (한 줌)\n- 아보카도 1/2개\n- 딸기 5개\n- 브리치즈 30g\n- 호두 15g\n- 드레싱(올리브오일 2t, 발사믹식초 1t, 꿀 1/2t, 소금 한 꼬집, 후추 약간)",
+  "steps": "1. 호두를 마른 팬에서 노릇하게 굽는다.\n2. 시금치를 씻어 물기를 털어 접시에 담는다.\n3. 아보카도, 딸기, 브리치즈를 먹기 좋게 썰어 올린다.\n4. 올리브오일, 발사믹식초, 꿀, 소금, 후추를 섞어 비네그레트를 만든다.\n5. 구운 호두를 올리고 드레싱을 뿌린다.",
   "raw": "20221211, #조식다이어리 621, 3도/대체로흐림, 27분/대체로흐림\n\n우리는 지나치게 긍정의 힘을 찬양합니다. 슬픔과 갈망을 진지하게 받아들이는 걸 부끄럽게 생각하죠. 쾌활하고 즐거운 기분을 승자라고 여기고, 상처받고 우울한 기분을 패자로 생각해요. ‘긍정의 횡포’예요.\n(비터스위트 : 인간의 달콤씁쓸한 본성이 창의성의 원천이다, @longblack.co )\n\n하지만 다른 이의 슬픔과 아픔에 대한 연민의 감정이 인류를 하나로 잇고 진화시켜왔다는 걸 잊지 마시기를, \n\n시금치, 아보카도, 세상에서 제일 예쁜 딸기, 브리치즈와 팬에 구운 호두에 비네그레트 드레싱, #이것저것야채과일샐러드\n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #덮밥 #샐러드 #딸기 #호두 #브리치즈 #시금치 #아보카도 \n#breakfast #salad #strawberry #walnut #vinaigrette #spinach #briecheese #avocado ",
   "image": "https://images.how-about-breakfast.com/images/621.jpg",
   "gallery": [
@@ -50726,13 +50726,6 @@
    "https://images.how-about-breakfast.com/images/621_2.jpg",
    "https://images.how-about-breakfast.com/images/621_3.jpg"
   ],
-  "_en": {
-   "hash": "669f4848cb279135a9c0cf08775af4aed29f82d7a7f21e9cb4aa3bd0c76f6f70",
-   "title": "This-and-That Vegetable Fruit Salad",
-   "intro": "20221211, #breakfastdiary 621, 3°C/mostly cloudy, 27min/mostly cloudy\nWe tend to overly worship the power of positivity. We're embarrassed to take sadness and longing seriously. Cheerful, joyful moods are treated as the winners, while hurt, depressed moods are treated as the losers. It's a kind of \"tyranny of positivity.\"\n(Bittersweet: How Our Bittersweet Human Nature Is a Source of Creativity, @longblack.co)\nBut don't forget that compassion for another's sorrow and pain is exactly what has connected and driven the evolution of humankind.\nSpinach, avocado, the prettiest strawberries in the world, brie cheese, and pan-toasted walnuts, all finished with vinaigrette — #thisandthatvegetablefruitsalad",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "이것저것야채과일샐러드-모닝루틴-덮밥"
  },
  {
