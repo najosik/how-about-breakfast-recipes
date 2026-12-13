@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-12",
+  "date_raw": "20261212",
+  "diary_no": 1950,
+  "weather": "0도/대체로 흐림",
+  "failed": false,
+  "calories": 580,
+  "title": "토마토 가지 우동",
+  "credit": null,
+  "hashtags": [
+   "레시피",
+   "조식",
+   "조식다이어리",
+   "토마토"
+  ],
+  "intro": "20261212 #조식다이어리 1921, 0도/대체로 흐림\n간 토마토 한 컵으로 국물을 냈다. 우동에 토마토, 의외로 잘 어울린다. \n걸쭉한 질감의 약 580kcal 토마토 가지 우동",
+  "ingredients": "- 우동면 1팩 (200g)\n- 간 토마토 1컵 (240ml)\n- 물 1컵(2컵 넣어도 될 것 같다.) \n- 쯔유 1T\n- 토마토 1개 (150g)\n- 가지 1/2개 (80g)\n- 청경채 1포기 \n- 올리브오일 1t\n- 후추 약간",
+  "steps": "1. 가지를 1cm 두께로 썰어 올리브오일 두른 팬에서 앞뒤로 노릇하게 굽는다.\n2. 토마토는 깍둑썰기 하고 청경채는 반으로 가른다.\n3. 냄비에 간 토마토, 물, 쯔유를 넣고 끓인다.\n4. 끓으면 토마토를 넣고 3분 더 끓인다.\n5. 우동면을 넣고 2분 끓인다.\n6. 청경채를 넣고 1분 더 끓인다.\n7. 그릇에 담고 구운 가지를 올린 뒤 후추를 뿌린다.",
+  "raw": "20261212 #조식다이어리 1921, 0도/대체로 흐림\n\n간 토마토 한 컵으로 국물을 냈다. 우동에 토마토, 의외로 잘 어울린다. \n\n걸쭉한 질감의 약 580kcal 토마토 가지 우동\n\n👉재료\n- 우동면 1팩 (200g)\n- 간 토마토 1컵 (240ml)\n- 물 1컵(2컵 넣어도 될 것 같다.) \n- 쯔유 1T\n- 토마토 1개 (150g)\n- 가지 1/2개 (80g)\n- 청경채 1포기 \n- 올리브오일 1t\n- 후추 약간\n\n👉조리\n1. 가지를 1cm 두께로 썰어 올리브오일 두른 팬에서 앞뒤로 노릇하게 굽는다.\n2. 토마토는 깍둑썰기 하고 청경채는 반으로 가른다.\n3. 냄비에 간 토마토, 물, 쯔유를 넣고 끓인다.\n4. 끓으면 토마토를 넣고 3분 더 끓인다.\n5. 우동면을 넣고 2분 끓인다.\n6. 청경채를 넣고 1분 더 끓인다.\n7. 그릇에 담고 구운 가지를 올린 뒤 후추를 뿌린다.\n\n#조식 #레시피 #토마토",
+  "permalink": "https://www.instagram.com/p/Dg3rmmuHVlz/",
+  "image": "https://images.how-about-breakfast.com/images/1950.jpg",
+  "gallery": [
+   "https://images.how-about-breakfast.com/images/1950.jpg",
+   "https://images.how-about-breakfast.com/images/1950_2.jpg",
+   "https://images.how-about-breakfast.com/images/1950_3.jpg"
+  ],
+  "video": "https://images.how-about-breakfast.com/images/1950.mp4",
+  "page_id": "토마토-가지-우동"
+ },
+ {
   "date": "2026-12-10",
   "date_raw": "20261210",
   "diary_no": 1949,
