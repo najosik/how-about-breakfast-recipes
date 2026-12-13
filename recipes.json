@@ -50552,7 +50552,7 @@
   "weather": "0도/대체로흐림, 11분/운동",
   "failed": false,
   "calories": null,
-  "title": "폴렌타 모닝루틴 느타리버섯",
+  "title": "버섯 폴렌타",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50574,22 +50574,15 @@
    "혼밥",
    "홈쿡"
   ],
-  "intro": "20221213, #조식다이어리 624, 0도/대체로흐림, 11분/운동\n이탈리아나 우리나라나 어려운 시절에 옥수수죽을 끓여 먹었고 그게 폴렌타다. 한편, 이탈리아 남부에서 북부 사람들을 멸시하는 표현으로 폴렌따를 사용하기도 했다고,\n폴렌타와 물은 1:4 비율, 끓는 물에 소금, 올리브오일을 넣고 폴렌타를 조금씩 넣어가며 저어준다. 파마산치즈를 한 움큼 넣고 불을 끈다. \n올리브오일, 소금, 후추, 허브에 구운 느타리버섯을 올리고 파마산치즈를 갉갉갉, #폴렌타\n다음에는 파마산을 갈지 않고 얇게 잘라 올려볼 것,",
-  "ingredients": null,
-  "steps": null,
+  "intro": "20221213, #조식다이어리 624, 0도/대체로흐림, 11분/운동\n이탈리아나 우리나라나 어려운 시절에 옥수수죽을 끓여 먹었고 그게 폴렌타다. 한편, 이탈리아 남부에서 북부 사람들을 멸시하는 표현으로 폴렌타를 사용하기도 했다고,\n폴렌타와 물은 1:4 비율, 끓는 물에 소금, 올리브오일을 넣고 폴렌타를 조금씩 넣어가며 저어준다. 파마산치즈를 한 움큼 넣고 불을 끈다. \n올리브오일, 소금, 후추, 허브에 구운 느타리버섯을 올리고 파마산치즈를 갉갉갉, #폴렌타\n다음에는 파마산을 갈지 않고 얇게 잘라 올려볼 것,",
+  "ingredients": "- 폴렌타 1/4컵 (약 40g)\n- 물 1컵 (폴렌타와 1:4)\n- 소금 한 꼬집 (물용)\n- 올리브오일 2t (폴렌타 1t · 버섯 1t)\n- 파마산치즈 한 움큼 (15g, 폴렌타에 넣는 용)\n- 느타리버섯 100g\n- 소금 한 꼬집 (버섯용)\n- 후추 약간\n- 허브 1/2t\n- 파마산치즈 10g (토핑용)",
+  "steps": "1. 냄비에 물을 끓이고 한 꼬집 넣는다.\n2. 폴렌타를 조금씩 넣으며 계속 저어준다.\n3. 파마산치즈 한 움큼을 넣고 불을 끈다.\n4. 올리브오일 두른 팬에 느타리버섯을 굽고 소금, 후추, 허브로 간한다.\n5. 폴렌타 위에 구운 느타리버섯을 올린다.\n6. 파마산치즈를 갈아 올린다.",
   "raw": "20221213, #조식다이어리 624, 0도/대체로흐림, 11분/운동\n\n이탈리아나 우리나라나 어려운 시절에 옥수수죽을 끓여 먹었고 그게 폴렌타다. 한편, 이탈리아 남부에서 북부 사람들을 멸시하는 표현으로 폴렌따를 사용하기도 했다고,\n\n폴렌타와 물은 1:4 비율, 끓는 물에 소금, 올리브오일을 넣고 폴렌타를 조금씩 넣어가며 저어준다. 파마산치즈를 한 움큼 넣고 불을 끈다. \n올리브오일, 소금, 후추, 허브에 구운 느타리버섯을 올리고 파마산치즈를 갉갉갉, #폴렌타\n\n다음에는 파마산을 갈지 않고 얇게 잘라 올려볼 것, \n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #샐러드 #느타리버섯 #폴렌타\n#breakfast #salad #mushroom #polenta ",
   "image": "https://images.how-about-breakfast.com/images/624.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/624.jpg",
    "https://images.how-about-breakfast.com/images/624_2.jpg"
   ],
-  "_en": {
-   "hash": "95a6c611d2320c45af37a09f7a126432dc7350033e2671a9894a54c53a27f2cf",
-   "title": "Polenta with Oyster Mushrooms",
-   "intro": "20221213, #breakfastdiary 624, 0°C/mostly cloudy, 11min/exercise\nBoth in Italy and here in Korea, in hard times people boiled up corn porridge to eat — that's polenta. Interestingly, in southern Italy it was also used as a mocking term for northerners.\nThe ratio of polenta to water is 1:4. Add salt and olive oil to boiling water, then stir in the polenta little by little. Add a generous handful of parmesan and turn off the heat.\nTop with oyster mushrooms sautéed in olive oil, salt, pepper, and herbs, then finish with a generous grating of parmesan. #polenta\nNext time, I'll try slicing the parmesan thin instead of grating it.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "폴렌타-모닝루틴-느타리버섯"
  },
  {
