@@ -85678,7 +85678,7 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "보노보노 관자 키조개관자버터구이",
+  "title": "관자버터구이",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -85694,8 +85694,8 @@
    "키조개관자버터구이"
   ],
   "intro": "20201214, 무언가를 찾고 있다면 길을 헷갈려선 안돼. 한번이라도 헷갈리면 더이상 찾을 수 없게되니까. 그치만 헷갈려도 괜찮아. 다른 것이 찾아질 테니까. #보노보노 \n연말, 마무리해야 할 일들이 많다. 그래서 유독 마음이 더 무거운 월요일. 게다가 확진자는 하루 천 명을 넘어 사회적 거리두기 3단계가 목전이다. 하지만 보노보노의 말처럼 ‘다른 것(대안)이 찾아질 것’이다. 고마운 위로와 깨달음을 준 보노보노에게 그가 늘 들고 있는 최애템 키조개 (관자) 조식을 선사한다. 아, 그건 가리비였나? ㅎ\n-관자는 칼집을 낸 후, 소금, 후추 (맛술은 없어서 생략)로 밑간을 해서 잠시 둔다. \n-팬에 버터를 두르고 약한 불에 앞뒤로 살짝 관자와 세상에서 제일 예쁜 그린빈, 취향에 따라 버섯, 마늘을 굽는다. \n-접시에 올린 뒤 파르미지아노를 갈아준다. 순간, 조식의 품격이 폭발한다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 관자 5개 (약 100g)\n- 그린빈 50g (10~12개)\n- 양송이 2개\n- 마늘 2쪽\n- 버터 10g\n- 소금 한 꼬집\n- 후추 약간\n- 파르미지아노 레지아노 10g",
+  "steps": "1. 관자는 칼집을 낸 뒤 소금, 후추로 밑간을 해서 잠시 둔다.\n2. 팬에 버터를 두르고 약불에서 관자, 그린빈, 버섯, 마늘을 앞뒤로 살짝 굽는다.\n3. 접시에 올리고 파르미지아노를 갈아 올린다.",
   "raw": "20201214, 무언가를 찾고 있다면 길을 헷갈려선 안돼. 한번이라도 헷갈리면 더이상 찾을 수 없게되니까. 그치만 헷갈려도 괜찮아. 다른 것이 찾아질 테니까. #보노보노 \n\n연말, 마무리해야 할 일들이 많다. 그래서 유독 마음이 더 무거운 월요일. 게다가 확진자는 하루 천 명을 넘어 사회적 거리두기 3단계가 목전이다. 하지만 보노보노의 말처럼 ‘다른 것(대안)이 찾아질 것’이다. 고마운 위로와 깨달음을 준 보노보노에게 그가 늘 들고 있는 최애템 키조개 (관자) 조식을 선사한다. 아, 그건 가리비였나? ㅎ\n\n-관자는 칼집을 낸 후, 소금, 후추 (맛술은 없어서 생략)로 밑간을 해서 잠시 둔다. \n-팬에 버터를 두르고 약한 불에 앞뒤로 살짝 관자와 세상에서 제일 예쁜 그린빈, 취향에 따라 버섯, 마늘을 굽는다. \n-접시에 올린 뒤 파르미지아노를 갈아준다. 순간, 조식의 품격이 폭발한다. \n\n#직장인 #조식 #아침밥 #아침밥상 #샐러드 #관자 #키조개관자버터구이 #breakfast #capesante #greenbean",
   "pre_label": "D-60",
   "image": "https://images.how-about-breakfast.com/images/pre-60.jpg",
@@ -85703,13 +85703,6 @@
    "https://images.how-about-breakfast.com/images/pre-60.jpg",
    "https://images.how-about-breakfast.com/images/pre-60_2.jpg"
   ],
-  "_en": {
-   "hash": "928b3c425ba2d6783911ce37613650a1e0686e274ab2931ed5339f5ded4ee154",
-   "title": "Bono Bono: Butter-Seared Scallops",
-   "intro": "20201214, If you're looking for something, you can't afford to lose your way — get confused even once, and you may never find it again. But it's okay to get confused, too, because something else will turn up. #BonoBono \nYear-end, so many things left to wrap up. Which makes for an especially heavy Monday. On top of that, daily confirmed cases have topped a thousand, and Level 3 social distancing looms. But like Bono Bono says, 'something else will turn up.' As thanks to Bono Bono for the comfort and small wisdom he's given me, I offer him a breakfast of his favorite item — the razor clam (scallop) he's always clutching. Or wait, was that actually a scallop? Ha.\n-Score the scallops, season lightly with salt and pepper (skipping the mirin, since I'm out), and let sit briefly. \n-Melt butter in a pan and sear the scallops on low heat, briefly on each side, along with the world's prettiest green beans, and mushrooms and garlic if you like. \n-Plate and grate parmigiano over the top. In an instant, the breakfast's whole standing shoots up.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "보노보노-관자-키조개관자버터구이"
  },
  {
