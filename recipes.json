@@ -25635,7 +25635,7 @@
   "weather": "-3도/흐림, 20분/운동(M)",
   "failed": false,
   "calories": null,
-  "title": "가자미구이 가자미",
+  "title": "가자미 구이",
   "credit": "#나의프랑스식오븐요리",
   "hashtags": [
    "가자미",
@@ -25647,8 +25647,8 @@
    "조식다이어리"
   ],
   "intro": "20241213 #조식다이어리 1257, -3도/흐림, 20분/운동(M)\n \n한강 작가의 노벨 문학상 연설문 중, \n언어가 우리를 잇는 실이라는 것을, 생명의 빛과 전류가 흐르는 그 실에 나의 질문들이 접속하고 있다는 사실을 실감하는 순간에. 그 실에 연결되어 주었고, 연결되어줄 모든 분들에게 마음 깊은 감사의 인사를 드린다.\n전문은 검색하면 쉽게 찾을 수 있다. 먹먹하면서 동시에 가슴이 한껏 부풀어 오르는 걸 경험할 수 있을 것이다. \n요샌 먹기 좋게 손질된 생선을 쉽게 구할 수 있어서 참 좋다. #가자미구이",
-  "ingredients": "손질된 가자미 1~2마리, 레몬 1개, 올리브오일, 소금, 후추, 핑크페퍼, 허브(타임, 딜 등)\n\n👉이렇게\n1. 가자미, 해동한 뒤 흐르는 물에 헹군 후 몸통에 칼집을 넣는다. 올리브오일, 소금, 후추로 간을 한 뒤 180도 오븐에 30분 굽는다. 상태를 점검하고 온도를 조금 올려서 10분 정도 더 굽는다. \n2. 레몬 1/2개 슬라이스해서 넣고 딜과 타임, 핑크 페퍼 얹고 남은 레몬 1/2개 짜서 마무리~\n\nInspired by #나의프랑스식오븐요리\n\n#조식 #레시피 #미라클모닝 #가자미",
-  "steps": null,
+  "ingredients": "- 손질된 가자미 1마리 \n- 레몬 1개 \n- 올리브오일 1t\n- 소금과 후추 한 꼬집 \n- 핑크페퍼 한 꼬집\n- 허브(타임, 딜 등) 1t\n",
+  "steps": "1. 가자미, 해동한 뒤 흐르는 물에 헹군 후 몸통에 칼집을 넣는다. 올리브오일, 소금, 후추로 간을 한 뒤 180도 오븐에 30분 굽는다. 상태를 점검하고 온도를 조금 올려서 10분 정도 더 굽는다. \n2. 레몬 1/2개 슬라이스해서 넣고 딜과 타임, 핑크 페퍼 얹고 남은 레몬 1/2개 짜서 마무리 한다. ",
   "raw": "20241213 #조식다이어리 1257, -3도/흐림, 20분/운동(M)\n \n한강 작가의 노벨 문학상 연설문 중, \n\n언어가 우리를 잇는 실이라는 것을, 생명의 빛과 전류가 흐르는 그 실에 나의 질문들이 접속하고 있다는 사실을 실감하는 순간에. 그 실에 연결되어 주었고, 연결되어줄 모든 분들에게 마음 깊은 감사의 인사를 드린다.\n\n전문은 검색하면 쉽게 찾을 수 있다. 먹먹하면서 동시에 가슴이 한껏 부풀어 오르는 걸 경험할 수 있을 것이다. \n\n요샌 먹기 좋게 손질된 생선을 쉽게 구할 수 있어서 참 좋다. #가자미구이\n\n👉재료는\n손질된 가자미 1~2마리, 레몬 1개, 올리브오일, 소금, 후추, 핑크페퍼, 허브(타임, 딜 등)\n\n👉이렇게\n1. 가자미, 해동한 뒤 흐르는 물에 헹군 후 몸통에 칼집을 넣는다. 올리브오일, 소금, 후추로 간을 한 뒤 180도 오븐에 30분 굽는다. 상태를 점검하고 온도를 조금 올려서 10분 정도 더 굽는다. \n2. 레몬 1/2개 슬라이스해서 넣고 딜과 타임, 핑크 페퍼 얹고 남은 레몬 1/2개 짜서 마무리~\n\nInspired by #나의프랑스식오븐요리\n\n#조식 #레시피 #미라클모닝 #가자미",
   "image": "https://images.how-about-breakfast.com/images/1257.jpg",
   "gallery": [
@@ -25658,13 +25658,6 @@
    "https://images.how-about-breakfast.com/images/1257_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1257.mp4",
-  "_en": {
-   "hash": "09116d7a629942fb6fad89082f816405b9db601f84022f02c7d94a2c98821513",
-   "title": "Grilled Flounder, Flounder",
-   "intro": "20241213 #breakfastdiary 1257, -3°C/cloudy, 20min/exercise(M)\n \nFrom Han Kang's Nobel Prize in Literature lecture: \nIn the moment I felt language was the thread connecting us, that my questions were plugging into that thread through which the light and current of life flows. I offer my deepest thanks to everyone who has been connected, and who will be connected, through that thread.\nYou can easily find the full text by searching. You'll feel both a lump in your throat and your chest swelling at the same time. \nThese days it's so nice that you can easily get fish already cleaned and prepped for cooking. #grilledflounder",
-   "ingredients": "1-2 pre-cleaned flounder, 1 lemon, olive oil, salt, pepper, pink peppercorns, herbs (thyme, dill, etc.)\n\n👉Like this\n1. Thaw the flounder, rinse under running water, and score the body. Season with olive oil, salt and pepper, then roast in a 180°C oven for 30 minutes. Check on it, bump up the temperature a bit, and roast another 10 minutes.\n2. Slice 1/2 lemon and add it in, top with dill, thyme and pink peppercorns, squeeze the remaining 1/2 lemon over it to finish~\n\nInspired by #myfrenchovencooking\n\n#breakfast #recipe #miraclemorning #flounder",
-   "steps": ""
-  },
   "page_id": "가자미구이-가자미"
  },
  {
