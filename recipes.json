@@ -38569,7 +38569,7 @@
   "weather": "-5도/바람",
   "failed": false,
   "calories": null,
-  "title": "핫도그",
+  "title": "1달러 핫도그",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38579,8 +38579,8 @@
    "핫도그"
   ],
   "intro": "20231216, #조식다이어리 923, -5도/바람\n우리는 이 질병을 권태, 삶이 무의미하다는 느낌, 풍요롭지만 아무 기쁨도 없는 삶이 모래처럼 손가락 사이로 빠져나간다는 느낌, 어디로 가야 할지 몰라 당황스럽고 어찌할 바를 모른다는 느낌이라 부른다. 프랑스인들은 그것에 이름을 지어주었지만 우리는 그러지 못했다. 우리가 그 이름을 갖게 된 것은 불과 얼마 전이다. 우리는 이 질병을 ‘신경증’이라 부른다.\n@longblack.co 나는 왜 무기력을 되풀이하는가\n무기력하게 느껴질 때, 많이 생각하지 않고 그냥 한다. 하다 보면 알게된다. \n코로나 이전, 뉴욕 브롱스 쌩로렌스 에비뉴 인근 푸드트럭의 1달러 핫도그\n팬에 버터 한 덩어리, 번을 앞뒤로 데운다. \n(무심한 듯) 번에 토마토 케첩, 머스타드, 스리라차 소스 얹고 다진 토마토양파를 얹는다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 번 1개 (60g)\n- 버터 10g (한 덩어리)\n- 토마토 케첩 1T\n- 머스타드 1t\n- 스리라차 1t\n- 다진 토마토 2T\n- 다진 양파 1T",
+  "steps": "1. 팬에 버터를 녹이고 번을 앞뒤로 데운다.\n2. 번 사이에 구운 소시지 얹고 토마토 케첩, 머스타드, 스리라차를 얹는다.\n3. 다진 토마토와 양파를 얹는다.",
   "raw": "20231216, #조식다이어리 923, -5도/바람\n\n우리는 이 질병을 권태, 삶이 무의미하다는 느낌, 풍요롭지만 아무 기쁨도 없는 삶이 모래처럼 손가락 사이로 빠져나간다는 느낌, 어디로 가야 할지 몰라 당황스럽고 어찌할 바를 모른다는 느낌이라 부른다. 프랑스인들은 그것에 이름을 지어주었지만 우리는 그러지 못했다. 우리가 그 이름을 갖게 된 것은 불과 얼마 전이다. 우리는 이 질병을 ‘신경증’이라 부른다.\n@longblack.co 나는 왜 무기력을 되풀이하는가\n\n무기력하게 느껴질 때, 많이 생각하지 않고 그냥 한다. 하다 보면 알게된다. \n\n코로나 이전, 뉴욕 브롱스 쌩로렌스 에비뉴 인근 푸드트럭의 1달러 핫도그\n\n팬에 버터 한 덩어리, 번을 앞뒤로 데운다. \n(무심한 듯) 번에 토마토 케첩, 머스타드, 스리라차 소스 얹고 다진 토마토양파를 얹는다. \n\n#조식 #레시피 #미라클모닝 #핫도그",
   "image": "https://images.how-about-breakfast.com/images/923.jpg",
   "gallery": [
@@ -38588,13 +38588,6 @@
    "https://images.how-about-breakfast.com/images/923_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/923.mp4",
-  "_en": {
-   "hash": "9aa16b06c530a997628aae686c707bbd69bf28e60a30b3a7eb3ea9e2ce0c94b6",
-   "title": "Hot Dog",
-   "intro": "20231216, #breakfastdiary 923, -5°C/windy\nWe call this affliction boredom, the feeling that life is meaningless, the sense that an abundant yet joyless life is slipping through your fingers like sand, the bewildered feeling of not knowing where to go or what to do. The French gave it a name, but we never did. We only got our own name for it fairly recently. We call this affliction 'neurosis.'\n@longblack.co Why do I keep falling back into this listlessness\nWhen I feel listless, I don't overthink it — I just do something. Doing it is how you figure it out. \nA pre-pandemic, one-dollar hot dog from a food truck near St. Lawrence Avenue in the Bronx, New York \nMelt a knob of butter in a pan and warm the bun on both sides. \n(Casually, as if it's nothing) Top the bun with ketchup, mustard, and sriracha, then add chopped tomato and onion.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "핫도그-2"
  },
  {
