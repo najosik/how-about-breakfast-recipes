@@ -67472,7 +67472,7 @@
   "weather": "2도/안개, 10분/운동",
   "failed": false,
   "calories": null,
-  "title": "오이샐러드 나의로컬푸드샐러드 모닝리추얼",
+  "title": "오이 모짜렐라 샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -67498,21 +67498,14 @@
    "홈쿡"
   ],
   "intro": "20211216, #조식다이어리 297, 2도/안개, 10분/운동\n오이는 필러로 얇게 저민다. 모짜렐라 치즈에 소금소금, 후추후추후추, 핑크 후추후추후추후추 #오이샐러드\n#나의로컬푸드샐러드 레시피입니다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 오이 1개 (200g)\n- 모짜렐라치즈 60g\n- 소금 한 꼬집\n- 후추 넉넉히\n- 핑크 후추 넉넉히",
+  "steps": "1. 오이를 필러로 얇게 저민다.\n2. 접시에 오이를 담고 모짜렐라치즈를 올린다.\n3. 소금, 후추, 핑크 후추를 뿌린다.",
   "raw": "20211216, #조식다이어리 297, 2도/안개, 10분/운동\n\n오이는 필러로 얇게 저민다. 모짜렐라 치즈에 소금소금, 후추후추후추, 핑크 후추후추후추후추 #오이샐러드\n#나의로컬푸드샐러드 레시피입니다. \n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #오이 #핑크페퍼 #모짜렐라치즈   \n#breakfast #salad #mozzarella #cucumber ",
   "image": "https://images.how-about-breakfast.com/images/297.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/297.jpg",
    "https://images.how-about-breakfast.com/images/297_2.jpg"
   ],
-  "_en": {
-   "hash": "7017ac13f6fa78bbe93f969787d4d9652ba56addaa8370ea30d379d8905912f0",
-   "title": "Cucumber Salad",
-   "intro": "20211216 #breakfastdiary 297, 2°C/foggy, 10min/workout\nSlice the cucumber thin with a peeler. Add mozzarella cheese, salt, salt, pepper, pepper, pepper, and pink pepper, pepper, pepper, pepper. #cucumbersalad\nA #mylocalfoodsalad recipe.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "오이샐러드-나의로컬푸드샐러드-모닝리추얼"
  },
  {
