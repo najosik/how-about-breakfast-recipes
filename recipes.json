@@ -25602,7 +25602,7 @@
   "weather": "-5도/부분적으로 흐림, 20분/운동(M)",
   "failed": false,
   "calories": null,
-  "title": "엔다이브사과샐러드 엔다이브",
+  "title": "엔다이브 사과 샐러드",
   "credit": "@leplat_pmj",
   "hashtags": [
    "레시피",
@@ -25613,8 +25613,8 @@
    "조식다이어리"
   ],
   "intro": "20241216 #조식다이어리 1260, -5도/부분적으로 흐림, 20분/운동(M)\n지난 몇 년간 매일 아침 조식을 만들어 먹으면서 크고 작은 상처를 경험했다. 칼과 불이라는 세상에서 가장 위험한 도구와 물질을 다루면서 게다가 늘 출근 시간에 쫓기다 보니 상처가 나지 않는 게 이상할 일이다. 오늘도 채칼에 손가락을 베이고 피가 멈추지 않아서 잠시 당황했다. \n전 세계가 우리나라의 민주적 회복력에 주목하고 있다. 물론 그건 한강의 노벨상 연설에 등장했던 그 질문, 현재가 과거를 도울 수 있는가? 산 자가 죽은 자를 구할 수 있는가?와는 반대로 과거가 현재를 돕고 죽은 자가 산 자를 구원한 덕이었다고 생각한다. \n출근길, 우리나라의 울버린급 회복력처럼 손가락의 상처는 이제 흔적만 남았다. \n피를 흘리며 #엔다이브사과샐러드",
-  "ingredients": "엔다이브 1개, 사과 1/2개, 민트, 에멘탈 치즈, 호두, 핑크페퍼, (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 엔다이브는 흐르는 물에 씻은 후 한 잎씩 떼어낸다. \n2. 사과는 껍질째 채칼로 썰고 \n3. 접시에 엔다이브, 사과, 치즈, 민트와 호두, 핑크페퍼 담은 후 드레싱 얹는다. \n\nInspired by @leplat_pmj\n\n#조식 #레시피 #미라클모닝 #엔다이브",
-  "steps": null,
+  "ingredients": "- 엔다이브 1개 \n- 사과 1/2개 \n- 민트 \n- 에멘탈 치즈 \n- 호두 \n- 핑크페퍼 \n- 드레싱(올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t)",
+  "steps": "1. 엔다이브는 흐르는 물에 씻은 후 한 잎씩 떼어낸다. \n2. 사과는 껍질째 채칼로 썰고 \n3. 접시에 엔다이브, 사과, 치즈, 민트와 호두, 핑크페퍼 담은 후 드레싱 얹는다. ",
   "raw": "20241216 #조식다이어리 1260, -5도/부분적으로 흐림, 20분/운동(M)\n\n지난 몇 년간 매일 아침 조식을 만들어 먹으면서 크고 작은 상처를 경험했다. 칼과 불이라는 세상에서 가장 위험한 도구와 물질을 다루면서 게다가 늘 출근 시간에 쫓기다 보니 상처가 나지 않는 게 이상할 일이다. 오늘도 채칼에 손가락을 베이고 피가 멈추지 않아서 잠시 당황했다. \n전 세계가 우리나라의 민주적 회복력에 주목하고 있다. 물론 그건 한강의 노벨상 연설에 등장했던 그 질문, 현재가 과거를 도울 수 있는가? 산 자가 죽은 자를 구할 수 있는가?와는 반대로 과거가 현재를 돕고 죽은 자가 산 자를 구원한 덕이었다고 생각한다. \n출근길, 우리나라의 울버린급 회복력처럼 손가락의 상처는 이제 흔적만 남았다. \n\n피를 흘리며 #엔다이브사과샐러드\n\n👉재료는\n엔다이브 1개, 사과 1/2개, 민트, 에멘탈 치즈, 호두, 핑크페퍼, (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 엔다이브는 흐르는 물에 씻은 후 한 잎씩 떼어낸다. \n2. 사과는 껍질째 채칼로 썰고 \n3. 접시에 엔다이브, 사과, 치즈, 민트와 호두, 핑크페퍼 담은 후 드레싱 얹는다. \n\nInspired by @leplat_pmj\n\n#조식 #레시피 #미라클모닝 #엔다이브",
   "image": "https://images.how-about-breakfast.com/images/1260.jpg",
   "gallery": [
@@ -25625,13 +25625,6 @@
    "https://images.how-about-breakfast.com/images/1260_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1260.mp4",
-  "_en": {
-   "hash": "10b11aef0cea7e5f7419ff34abb449892c2e41a1dc467575a47c7cd9d7ec43f2",
-   "title": "Endive Apple Salad Endive",
-   "intro": "20241216 #breakfastdiary 1260, -5°C/partly cloudy, 20min/exercise(M)\nOver the past several years, cooking breakfast every morning, I've picked up all sorts of cuts, big and small. Handling knives and fire, the two most dangerous tools and elements in the world, always while racing against my commute time — it would be strange NOT to get hurt. Today too, I sliced my finger on the mandoline and the bleeding wouldn't stop, which flustered me for a moment. \nThe whole world is watching our country's democratic resilience. Of course, I think that's the opposite of the question that came up in Han Kang's Nobel lecture — can the present help the past? Can the living save the dead? — I think it was thanks to the past helping the present, and the dead saving the living. \nOn my way to work, like our country's Wolverine-level healing factor, the cut on my finger is now just a faint trace. \nBleeding a little, here's #endiveapplesalad",
-   "ingredients": "1 endive, 1/2 apple, mint, Emmental cheese, walnuts, pink peppercorns, (dressing) 3T olive oil, 1T white wine vinegar, 1t whole grain mustard\n\n👉Like this\n1. Rinse the endive under running water and separate leaf by leaf.\n2. Slice the apple, skin on, with a mandoline.\n3. Arrange the endive, apple, cheese, mint, walnuts and pink peppercorns on a plate, then drizzle the dressing.\n\nInspired by @leplat_pmj\n\n#breakfast #recipe #miraclemorning #endive",
-   "steps": ""
-  },
   "page_id": "엔다이브사과샐러드-엔다이브"
  },
  {
