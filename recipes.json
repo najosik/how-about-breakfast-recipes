@@ -85653,7 +85653,7 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "어제의한장면 직장인 조식",
+  "title": "치커리 프로슈토 브루스케타",
   "credit": null,
   "hashtags": [
    "Bruschetta",
@@ -85667,8 +85667,8 @@
    "직장인"
   ],
   "intro": "20201216, 코로나 확진자 발생으로 급하게 전 직원이 자리를 비운 회사는 마치 재난 영화의 한 장면 같았다. 순식간에, 알지 못할 어떤 이유로 사람들만 증발한 그런 영화 있지 않은가. 어떤 자리엔 적다가 만 포스트잇과 볼펜이, 그 건너편 데스크탑 화면엔 수신자를 적지 못한 메일 화면이 떠있었다. 빈 자리엔 짧은 비명소리 같은 전화벨이 울리다가 멈추기를 반복했고, 환기를 위해 누군가 열어둔 창문에선 찬 바람이 들이치고 있었다. 아침 뉴스에 코로나19 확진자가 처음으로 천 명을 넘었다고 했고, 올 겨울 들어 가장 추운 날이라는 소식도 있었다. 창 밖으로 멀리, 찬 바람에 옷깃을 여미고 잔뜩 웅크린 채 삼삼오오 모여, 코로나19 검사가 무료라는 임시 선별진료소를 향하는 동료들이 보였다. #어제의한장면\n그래서, 아무튼 늦게 된 조식 포스팅이다. \n빵 위에 바질 페스토, 세상에서 제일 예쁜 치커리, 프로슈토를 얹은 브루스케타를 빛의 속도로 만들어 먹었다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 빵 2조각 (60g)\n- 바질 페스토 1T\n- 치커리 20g\n- 프로슈토 2장 (20g)",
+  "steps": "1. 빵 위에 바질 페스토를 바른다.\n2. 치커리를 올린다.\n3. 프로슈토를 얹는다.",
   "raw": "20201216, 코로나 확진자 발생으로 급하게 전 직원이 자리를 비운 회사는 마치 재난 영화의 한 장면 같았다. 순식간에, 알지 못할 어떤 이유로 사람들만 증발한 그런 영화 있지 않은가. 어떤 자리엔 적다가 만 포스트잇과 볼펜이, 그 건너편 데스크탑 화면엔 수신자를 적지 못한 메일 화면이 떠있었다. 빈 자리엔 짧은 비명소리 같은 전화벨이 울리다가 멈추기를 반복했고, 환기를 위해 누군가 열어둔 창문에선 찬 바람이 들이치고 있었다. 아침 뉴스에 코로나19 확진자가 처음으로 천 명을 넘었다고 했고, 올 겨울 들어 가장 추운 날이라는 소식도 있었다. 창 밖으로 멀리, 찬 바람에 옷깃을 여미고 잔뜩 웅크린 채 삼삼오오 모여, 코로나19 검사가 무료라는 임시 선별진료소를 향하는 동료들이 보였다. #어제의한장면\n\n그래서, 아무튼 늦게 된 조식 포스팅이다. \n\n빵 위에 바질 페스토, 세상에서 제일 예쁜 치커리, 프로슈토를 얹은 브루스케타를 빛의 속도로 만들어 먹었다. \n\n#직장인 #조식 #아침밥 #아침밥상 #샐러드 #브루스케타 #breakfast #Bruschetta",
   "pre_label": "D-58",
   "image": "https://images.how-about-breakfast.com/images/pre-58.jpg",
@@ -85676,13 +85676,6 @@
    "https://images.how-about-breakfast.com/images/pre-58.jpg",
    "https://images.how-about-breakfast.com/images/pre-58_2.jpg"
   ],
-  "_en": {
-   "hash": "10529f82672b28e2dd1636eab1efd7fcddbe0233b29b6da2c739ad51528c9fce",
-   "title": "A Scene from Yesterday: Prosciutto Bruschetta",
-   "intro": "20201216, With a confirmed COVID case forcing everyone out of the office in a hurry, the place looked just like a scene from a disaster film — you know the kind, where people vanish in an instant for some unknown reason. At one desk, a half-written Post-it and a pen sat abandoned; across from it, a computer screen still showed an email with no recipient filled in. In the empty seats, phones rang like short, startled screams, over and over, and cold air blew in through a window someone had left open for ventilation. The morning news said the daily COVID-19 case count had topped a thousand for the first time, and that it was the coldest day of the winter so far. Out the window, far off, I could see coworkers huddled together in small groups against the cold, collars turned up, heading toward the temporary screening clinic offering free COVID tests. #ASceneFromYesterday\nAnd so, this breakfast post ends up posted late, as it goes. \nI threw together — at the speed of light — a bruschetta of bread topped with basil pesto, the world's prettiest chicory, and prosciutto, and ate it.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "어제의한장면-직장인-조식"
  },
  {
