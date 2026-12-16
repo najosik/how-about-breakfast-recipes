@@ -27,7 +27,14 @@
    "https://images.how-about-breakfast.com/images/1953_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1953.mp4",
-  "page_id": "잠봉-부라타-블루베리-샌드위치"
+  "page_id": "잠봉-부라타-블루베리-샌드위치",
+  "_en": {
+   "hash": "dfd15048c25235fe38aeed6a7d5f274d966d7bcade285532357dea602abf16a3",
+   "title": "Jambon Burrata Blueberry Sandwich",
+   "intro": "20261215 #breakfastdiary 1924, 3°C/cloudy\nSalty\nSweet\nSavory — all in one bite\nAbout 600kcal jambon burrata blueberry sandwich",
+   "ingredients": "- 1 slice tartine slab\n- 1 tsp olive oil\n- 3 slices jambon\n- 1/2 ball burrata cheese\n- 1 tbsp blueberry compote\n- 1 tbsp basil pesto\n- 10g chopped pistachios",
+   "steps": "1. Preheat the oven to 180°C. Cut the tartine slab in half lengthwise to make 2 slices, and drizzle the cut sides with a little olive oil. Bake in the 180°C oven for 5-7 minutes until the surface is slightly crisp.\n2. Place the jambon on the bottom slice.\n3. Place the burrata on top of the jambon.\n4. Place the blueberry compote on top of the burrata.\n5. Place the basil pesto on top of the compote.\n6. Top with chopped pistachios and cover with the remaining slice."
+  }
  },
  {
   "date": "2026-12-14",
@@ -57,7 +64,14 @@
    "https://images.how-about-breakfast.com/images/1952_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1952.mp4",
-  "page_id": "적근대-오니기리"
+  "page_id": "적근대-오니기리",
+  "_en": {
+   "hash": "a460f6a30637c20ab972ea9a232216b74e636a165b893b2ba5df8445278f508a",
+   "title": "Red Chard Onigiri",
+   "intro": "20261214 #breakfastdiary 1923, 4°C/mostly cloudy\nRice balls are\nnot just about\nseaweed — breaking the stereotype\nThe red chard leaves were so small they made these adorable bite-sized red chard onigiri.\nAbout 350kcal red chard onigiri",
+   "ingredients": "- Several leaves red chard\n- A pinch of salt\n- Rice ball mix (250g brown rice, 1 tbsp dried baby shrimp, 1 tbsp furikake, 1 tsp shio kombu, 1 tsp sesame oil)",
+   "steps": "1. Wash the red chard, trim off the stems, and chop finely.\n2. Blanch the chard in boiling water with a pinch of salt for 1 minute.\n3. Drain the chard from the salted water and squeeze out the moisture.\n4. Mix the brown rice with the chopped chard stems, dried baby shrimp, tenkasu (tempura bits), furikake, shio kombu, and sesame oil.\n5. Shape into small rice balls and wrap each one with a red chard leaf."
+  }
  },
  {
   "date": "2026-12-13",
@@ -88,7 +102,14 @@
    "https://images.how-about-breakfast.com/images/1951_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1951.mp4",
-  "page_id": "참치-고구마-랩"
+  "page_id": "참치-고구마-랩",
+  "_en": {
+   "hash": "0b8cf3e771cce54f0e8c18e3622299fad0f48466491fc6c01eeeacb82d1d45b5",
+   "title": "Tuna Sweet Potato Wrap",
+   "intro": "20261213 #breakfastdiary 1922, 2°C/cloudy\nThe wrap: a failure\nThe taste: a success\nThe sweet potato was supposed to caramelize and hold together as one sheet, but it fell apart instead. Was it the variety, or should I have sliced it thinner with a mandoline? In the end I salvaged it by rolling everything up in foil like gimbap. The shape's a mess, but the crisply baked sweet potato is the highlight.\nServes 1, about 400kcal tuna sweet potato wrap",
+   "ingredients": "- 1 sweet potato (about 200g)\n- 1/2 can tuna\n- 20g thin brie cheese (2 slices)\n- 10g feta cheese\n- 1/2 tbsp Greek yogurt (drained)\n- A little pepper\n- 2 leaves red chard\n- 1/2 tomato\n- A little olive oil (for roasting the sweet potato)",
+   "steps": "1. Slice the sweet potato thinly (2-3mm).\n2. On a pan lined with parchment paper, overlap the sweet potato slices into two wide, round layers.\n3. Brush lightly with olive oil and bake in a 200°C oven for 20-25 minutes, until the edges are crisp and golden.\n4. If the red chard is young and tender, eat it raw.\n5. Mix the drained tuna, fork-mashed feta, Greek yogurt, and pepper.\n6. Slice the tomato.\n7. Top the baked sweet potato with the red chard, tuna mixture, brie, and tomato.\n8. Fold like a wrap and eat."
+  }
  },
  {
   "date": "2026-12-12",
@@ -117,7 +138,14 @@
    "https://images.how-about-breakfast.com/images/1950_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1950.mp4",
-  "page_id": "토마토-가지-우동"
+  "page_id": "토마토-가지-우동",
+  "_en": {
+   "hash": "5d150461e2d47139f2e5760f0a9e1fc9c886dc74a61ab562b469085503cf9cea",
+   "title": "Tomato Eggplant Udon",
+   "intro": "20261212 #breakfastdiary 1921, 0°C/mostly cloudy\nI made the broth from a cup of grated tomato. Tomato in udon — surprisingly, it works well.\nA thick, hearty about 580kcal tomato eggplant udon",
+   "ingredients": "- 1 pack udon noodles (200g)\n- 1 cup grated tomato (240ml)\n- 1 cup water (could probably use 2 cups)\n- 1 tbsp tsuyu\n- 1 tomato (150g)\n- 1/2 eggplant (80g)\n- 1 head bok choy\n- 1 tsp olive oil\n- A little pepper",
+   "steps": "1. Slice the eggplant into 1cm pieces and pan-fry in olive oil until golden on both sides.\n2. Dice the tomato and halve the bok choy.\n3. In a pot, bring the grated tomato, water, and tsuyu to a boil.\n4. Once boiling, add the diced tomato and simmer 3 more minutes.\n5. Add the udon noodles and simmer 2 minutes.\n6. Add the bok choy and simmer 1 more minute.\n7. Transfer to a bowl, top with the roasted eggplant, and sprinkle with pepper."
+  }
  },
  {
   "date": "2026-12-10",
@@ -149,7 +177,14 @@
    "https://images.how-about-breakfast.com/images/1949_6.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1949.mp4",
-  "page_id": "춘권피-버섯-오븐-구이"
+  "page_id": "춘권피-버섯-오븐-구이",
+  "_en": {
+   "hash": "cdcde5a1a2d34323cae52088c93108eb21e929aa1d82353bba9480e7ea9d7e6e",
+   "title": "Spring Roll Wrapper Mushroom Bake",
+   "intro": "20261210 #breakfastdiary 1920, 3°C/rain\nLooks like\na gratin,\nbut it's actually\nspring roll wrappers\nServes 1, about 400kcal spring roll wrapper mushroom bake",
+   "ingredients": "- 5-6 spring roll wrappers\n- 100g button mushrooms\n- 1 pack shimeji mushrooms\n- 70g mozzarella cheese\n- 10g butter\n- 1 clove garlic\n- A pinch of salt\n- Pepper, to taste\n- A little olive oil\n- A little parsley\n- (Egg mixture) 1 egg, 2 tbsp milk, 1 tbsp parmesan cheese, a little salt and pepper",
+   "steps": "1. Cut the mushrooms into bite-sized pieces, place in a heatproof container, and microwave for 2 minutes. Squeeze out the released liquid well. Mince the garlic.\n2. Heat olive oil and garlic in a pan over low heat. Once fragrant, spread the mushrooms out and sauté.\n3. Add 10g butter and salt and pepper, pressing the mushrooms into the pan to drive off plenty of moisture.\n4. Brush a heatproof dish with olive oil.\n5. Fold the spring roll wrappers accordion-style into the dish, filling the folds with mushrooms and mozzarella.\n6. Whisk together the egg, milk, cheese, salt, and pepper to make the egg mixture.\n7. Pour in the egg mixture until it reaches about 70-80% of the filling's height.\n8. Bake in a 180°C preheated oven for 20-25 minutes, then finish by raising the temperature to 200°C for 2-3 more minutes.\n9. Finish with olive oil, pepper, and parsley."
+  }
  },
  {
   "date": "2026-12-09",
@@ -179,7 +214,14 @@
    "https://images.how-about-breakfast.com/images/1948_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1948.mp4",
-  "page_id": "가지-표고-바질-페스토-파누쪼"
+  "page_id": "가지-표고-바질-페스토-파누쪼",
+  "_en": {
+   "hash": "7632d8240eedc771d3000001aa9ed344ae9e13c3ea84d6d23394b6f6811f549f",
+   "title": "Eggplant Shiitake Basil Pesto Panuozzo",
+   "intro": "20261209 #breakfastdiary 1919, 5°C/cloudy\nNot quite pizza,\nbut it feels like pizza\nPanuozzo is a sandwich that originated in the Campania region near Naples, Italy. Pizza dough is baked long like bread, split in half, and filled with cheese, vegetables, and meat. It sits somewhere between a pizza and a sandwich. Today's version, about 565kcal per serving, eggplant shiitake basil pesto panuozzo.",
+   "ingredients": "- 1 panuozzo (170g)\n- 1 eggplant (about 160g)\n- 5 shiitake mushrooms (about 100g)\n- 1.5 tbsp olive oil\n- A pinch of salt\n- A little pepper\n- 2 tbsp basil pesto\n- 85g mozzarella cheese\n- 15g parmigiano reggiano (grated)",
+   "steps": "1. Preheat the oven to 200°C. Slice the eggplant 1cm thick, salt it, let it sit for 5 minutes, then pat dry. Slice the shiitake thinly.\n2. Heat olive oil in a pan and sauté the eggplant and shiitake over medium heat, 3-4 minutes per side until golden. Sprinkle with pepper.\n3. Spread basil pesto on the flatbread, leaving a 1-2cm border. Top with the sautéed eggplant and shiitake, then the mozzarella.\n4. Bake in a 200°C oven for 7-9 minutes, until the cheese melts and the edges turn golden.\n5. Remove and grate parmigiano reggiano on top."
+  }
  },
  {
   "date": "2026-12-08",
@@ -209,7 +251,14 @@
    "https://images.how-about-breakfast.com/images/1947_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1947.mp4",
-  "page_id": "코코넛-대구-스튜"
+  "page_id": "코코넛-대구-스튜",
+  "_en": {
+   "hash": "eb7bbaf0493ad577dd10f7eeb196dd899c02096b99b1420a3f9f16bf76954ace",
+   "title": "Coconut Cod Stew",
+   "intro": "20261208 #breakfastdiary 1918, 6°C/rain\nFell for\ncoconut, this cod\nI thawed frozen cod overnight and poached it, but the flesh turned dry and crumbly. I guess that's unavoidable since moisture is lost during thawing. Even though I carefully controlled the heat while poaching, the flesh still dried out. Next time I'll try shortening the poaching time.\nServes 1, about 550kcal coconut cod stew",
+   "ingredients": "- 2 pieces cod fillet (about 170g each)\n- 1 tsp salt + pepper (for seasoning the fish)\n- 1 tsp cooking oil\n- 2 slices ginger\n- 1/8 onion (thinly sliced)\n- 1 tsp minced garlic\n- 1 can coconut milk (about 400ml)\n- 1 tbsp fish sauce\n- 1/4 tsp chili powder\n- 3/4 tsp brown sugar\n- 3 leaves bok choy\n- 1 lime (juiced)\n- 1 bowl brown rice\n- Parsley, scallion, chili flakes, chili oil (for topping)",
+   "steps": "1. Season both sides of the cod with salt and pepper.\n2. Heat oil in a pot over medium heat and sauté the ginger and onion for 3 minutes. Add the garlic and sauté 1 more minute.\n3. Add the coconut milk, fish sauce, brown sugar, chili powder, and lime juice. Cover and bring to a gentle boil.\n4. Add the cod, lower the heat, cover, and poach for 10 minutes.\n5. Add the bok choy and poach 5 more minutes.\n6. Serve the cod, bok choy, and seasoned coconut broth with jasmine rice, finishing with cilantro, thin scallion, chili flakes, and chili oil."
+  }
  },
  {
   "date": "2026-12-07",
@@ -13034,7 +13083,14 @@
   ],
   "video": "https://images.how-about-breakfast.com/images/1587.mp4",
   "page_id": "팽이버섯랩",
-  "permalink": "https://www.instagram.com/reel/DcCyAzrTFuv/"
+  "permalink": "https://www.instagram.com/reel/DcCyAzrTFuv/",
+  "_en": {
+   "hash": "242852b6cda368b4b0aa165b07a2ac4e1241212ce2f5d607ae87dfa47f642871",
+   "title": "Enoki Mushroom Wrap",
+   "intro": "20251213 #breakfastdiary 1587, 1°C/mostly clear\nUsually, a “wrap” is a light meal made by rolling a main protein and vegetables in a tortilla or rice paper. Depending on the main ingredient, it becomes a chicken wrap, an avocado wrap (“avo-wrap”), or a shrimp wrap. Low in carbs and calories but filling, it's an easy, guilt-free option. I used a slightly smaller pan, so this one ended up a bit chubbier than a typical wrap. 434kcal #enokimushroomwrap",
+   "ingredients": "- 150g enoki mushrooms\n- 1/2 scallion\n- 2 eggs\n- 2 cloves garlic\n- A pinch of salt\n- 1 tsp olive oil\n- 1 sheet rice paper\n- 1 tbsp shredded cheese\n- 1 tsp sriracha sauce",
+   "steps": "1. Cut the enoki mushrooms into 1cm pieces.\n2. Chop the scallion finely.\n3. Beat 2 eggs in a bowl and mix in the enoki, chopped scallion, 1 tsp minced garlic, and a pinch of salt.\n4. Heat olive oil in a pan, pour in the enoki-egg mixture, and cook. Once it's mostly set, lay the rice paper on top, flip it over, then add the shredded cheese and sriracha, fold in half, and plate."
+  }
  },
  {
   "date": "2025-12-12",
@@ -13064,7 +13120,14 @@
   ],
   "video": "https://images.how-about-breakfast.com/images/1586.mp4",
   "permalink": "https://www.instagram.com/reel/DbauDobT2yQ/",
-  "page_id": "당근샐러드"
+  "page_id": "당근샐러드",
+  "_en": {
+   "hash": "47b2a5fd1d81e0c7e7d312670e38829fb6ca90f1952697557ff46e88c2b15780",
+   "title": "Carrot Salad",
+   "intro": "20251212 #breakfastdiary 1586, -5°C/mostly clear\nIf you hate boiled carrots, you probably hate steamed carrots too, but the sweetness of the carrot and the saltiness of the halloumi cheese balance each other beautifully in this 690kcal #carrotsalad",
+   "ingredients": "- 2 carrots\n- 2 boiled eggs\n- 3 tbsp mayonnaise\n- 1 tsp tsuyu\n- 3 tbsp sesame seeds\n- 10g halloumi cheese\n- A little bonito flakes",
+   "steps": "1. Wash the carrots thoroughly, skin on (all the nutrients are in the skin). Wrap them in a wet paper towel, wrap again in plastic wrap, and microwave for 7 minutes.\n2. Meanwhile, boil the eggs in boiling water.\n3. Grind the sesame seeds finely in a mortar.\n4. Meanwhile, slice the halloumi cheese into bite-sized pieces and pan-fry, turning occasionally.\n5. In a mixing bowl, combine the carrot, eggs, 3 tbsp mayonnaise, 1 tsp tsuyu, and the halloumi cheese, and mix well.\n6. Plate and top with a little bonito flakes."
+  }
  },
  {
   "date": "2025-12-11",
@@ -13093,7 +13156,14 @@
   ],
   "video": "https://images.how-about-breakfast.com/images/1585.mp4",
   "permalink": "https://www.instagram.com/reel/DbVst-tTCYe/",
-  "page_id": "퀴노아-비스킷"
+  "page_id": "퀴노아-비스킷",
+  "_en": {
+   "hash": "048ff3befcf25509ccc2a0dc5900b20aa9e710892fe0d2e8bc17eb207b08d303",
+   "title": "Quinoa Biscuit",
+   "intro": "20251211 #breakfastdiary 1585, 6°C/cloudy\nBaked like a scone, total cooking time just 30 minutes — a quinoa biscuit with a fun texture, about 500kcal",
+   "ingredients": "- 1 tbsp flour\n- 1 tsp baking powder\n- A pinch of salt\n- 1/2 cup quinoa (cooked)\n- 1 stalk scallion (sautéed)\n- 1 tbsp Greek yogurt\n- 3 tbsp olive oil\n- Sun-dried tomatoes (3-4, chopped)\n- A pinch of basil powder\n- A pinch of salt",
+   "steps": "1. Cut the scallion and sauté briefly in a pan with olive oil.\n2. Boil 1/2 cup quinoa in boiling water for about 10 minutes, then let it steam for 5 more minutes.\n3. In a mixing bowl, combine 1 tbsp flour, 1 tsp baking powder, and a pinch of salt.\n4. Add the cooked quinoa, 1 tbsp Greek yogurt, 3 tbsp olive oil, the sautéed scallion, chopped sun-dried tomatoes (3-4), a pinch of basil powder, and a pinch of salt, and mix well.\n5. Drizzle olive oil on a baking sheet and bake in a 200°C oven for 20 minutes.\n\nEnjoy spread with basil pesto."
+  }
  },
  {
   "date": "2025-12-10",
@@ -13123,7 +13193,14 @@
   ],
   "video": "https://images.how-about-breakfast.com/images/1584.mp4",
   "permalink": "https://www.instagram.com/reel/DbQhGZOTq7j/",
-  "page_id": "필리핀-스타일-브로콜리-두부-볶음"
+  "page_id": "필리핀-스타일-브로콜리-두부-볶음",
+  "_en": {
+   "hash": "d2583e007a51c988d546f4173447972974045967001bd3ea5f7d9e232ef160b9",
+   "title": "Filipino-Style Broccoli Tofu Stir-Fry",
+   "intro": "20251210 #breakfastdiary 1584, 0°C/mostly clear, 20min/exercise(M)\n“Ginisang” is a Filipino (Tagalog) word meaning “sautéed” or “stir-fried in oil,” usually placed before the name of an ingredient. Ginisang Sitaw means sautéed string beans, and Ginisang Gulay means sautéed vegetables. I used broccoli in place of the string beans called for in the original recipe.\nAbout 400kcal Filipino-style broccoli tofu stir-fry",
+   "ingredients": "- 1/2 block tofu\n- 1/2 broccoli\n- 1/4 red onion\n- 2 cloves garlic\n- 2 tomatoes (egg-sized)\n- Sauce (1 tbsp soy sauce, 1 tbsp oyster sauce, 1/2 cup water)\n- Starch slurry (starch and water 1:1)\n- Sesame oil\n- A little toasted sesame seeds\n- A little pepper",
+   "steps": "1. Cut the tofu into bite-sized pieces, microwave for 2 minutes to remove moisture, then drizzle with oil and air-fry at 180°C for 10 minutes.\n2. Cut the broccoli into small florets, blanch in boiling water with a little salt for 30 seconds, then rinse in cold water and drain.\n3. Heat oil in a pan and sauté the minced garlic and julienned onion. Once the onion turns translucent, add the chopped tomato and sauté, mashing it down to form a sauce base.\n4. Add the prepared broccoli and sauté for about 2 minutes, then add the soy sauce and oyster sauce, pour in 70-80ml water, and bring to a boil once.\n5. Add the golden-fried tofu to the pan and simmer gently over low heat for 2-3 minutes, stirring gently. If you want a thicker sauce, add a little starch slurry to adjust the consistency.\n6. Just before turning off the heat, add sesame oil, toasted sesame seeds, and pepper, mix gently, and plate."
+  }
  },
  {
   "date": "2025-12-09",
@@ -13152,7 +13229,14 @@
    "https://images.how-about-breakfast.com/images/1583_2.jpg",
    "https://images.how-about-breakfast.com/images/1583_3.jpg"
   ],
-  "page_id": "토마토-두부-샐러드"
+  "page_id": "토마토-두부-샐러드",
+  "_en": {
+   "hash": "85abb46f962069faf11f5b180da4edc4c9287816ec3a2344f162345679ac6027",
+   "title": "Shio Kombu Tomato Tofu Salad",
+   "intro": "20251209 #breakfastdiary 1583, -1°C/partly cloudy\nOn my way home, I spotted a brand called #TomaJour and tried it — the balance of sweetness and tartness is excellent.\nA 260kcal tomato tofu salad seasoned with shio kombu (salted kelp) and sesame oil",
+   "ingredients": "- 1/2 block (firm) tofu\n- 5 tomatoes (egg-sized)\n- 3 leaves green leaf lettuce\n- 1 tbsp shio kombu\n- 1 tbsp sesame oil",
+   "steps": "1. Firm tofu works best. Cut into bite-sized pieces, cover with plastic wrap, and microwave for 2 minutes. Drain off the water and transfer to a mixing bowl.\n2. Cut the tomatoes to a similar size as the tofu and add to the bowl along with 3 leaves of green leaf lettuce, 1 tbsp shio kombu, and 1 tbsp sesame oil, and mix well."
+  }
  },
  {
   "date": "2025-12-08",
@@ -25625,7 +25709,14 @@
    "https://images.how-about-breakfast.com/images/1260_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1260.mp4",
-  "page_id": "엔다이브사과샐러드-엔다이브"
+  "page_id": "엔다이브사과샐러드-엔다이브",
+  "_en": {
+   "hash": "71083880c3a2beab5ab14dad71796cd3ab19fd2bab892e3145d205299c7600b7",
+   "title": "Endive Apple Salad",
+   "intro": "20241216 #breakfastdiary 1260, -5°C/partly cloudy, 20min/exercise(M)\nOver the past several years of making breakfast every morning, I've picked up plenty of small and large injuries along the way. Handling knives and fire — two of the most dangerous tools and elements in the world — while always racing against the clock to get to work, it would be strange not to get hurt. Today too, I sliced my finger on the mandoline and the bleeding wouldn't stop, which threw me off for a moment.\nThe whole world is watching Korea's democratic resilience. Of course, I think it owes something to the opposite of the question Han Kang raised in her Nobel lecture — can the present help the past? can the living save the dead? — I think it's that the past helped the present, and the dead saved the living.\nOn my way to work, like Korea's Wolverine-level recovery power, the cut on my finger has already faded to just a trace.\nBleeding a little, #endiveapplesalad",
+   "ingredients": "- 1 endive\n- 1/2 apple\n- Mint\n- Emmental cheese\n- Walnuts\n- Pink peppercorns\n- Dressing (3 tbsp olive oil, 1 tbsp white wine vinegar, 1 tsp whole grain mustard)",
+   "steps": "1. Rinse the endive under running water and separate the leaves one by one.\n2. Slice the apple, skin on, with a mandoline.\n3. On a plate, arrange the endive, apple, cheese, mint, walnuts, and pink peppercorns, then drizzle with the dressing."
+  }
  },
  {
   "date": "2024-12-15",
@@ -25656,7 +25747,14 @@
    "https://images.how-about-breakfast.com/images/1259_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1259.mp4",
-  "page_id": "다시만난세계-쪽파볶음면-쪽파"
+  "page_id": "다시만난세계-쪽파볶음면-쪽파",
+  "_en": {
+   "hash": "9f17a0f0e12a22abd253afabc3773ae99fc0188a61dbc1cc968dc4dd9425bef4",
+   "title": "Scallion Stir-Fried Noodles",
+   "intro": "20241215 #breakfastdiary 1259, 0°C/mostly clear, 20min/exercise(M)\nAt some point, without even noticing, S.E.S's “Dasi Mannan Segye” (I've Met the World Again) became the anthem of the times, hasn't it?\n#scallionstirfrynoodles made with capellini instead of somyeon",
+   "ingredients": "- Capellini\n- Scallion\n- 1 tbsp soy sauce\n- 1 tbsp oyster sauce\n- 1/2 tbsp sugar",
+   "steps": "1. Boil the capellini in salted water.\n2. Wash the scallions thoroughly, cutting half into 10cm lengths and chopping the other half finely.\n3. Heat oil in a pan, add the 10cm-cut scallions, pour in half of the sauce (1 tbsp soy sauce, 1 tbsp oyster sauce, 1/2 tbsp sugar), sauté, and set aside.\n4. In the pan, add the finely chopped scallions, the remaining sauce, and the capellini, and stir-fry.\n5. Plate the capellini and top with the reserved scallions."
+  }
  },
  {
   "date": "2024-12-14",
@@ -25689,7 +25787,14 @@
    "https://images.how-about-breakfast.com/images/1258_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1258.mp4",
-  "page_id": "양파엔다이브구이-양파"
+  "page_id": "양파엔다이브구이-양파",
+  "_en": {
+   "hash": "aad22e3f3a11f37a488309c6f5306f3ceb179ffda07478125dda47ea2f532e90",
+   "title": "Roasted Onion and Endive",
+   "intro": "20241214 #breakfastdiary 1258, -4°C/clear\nSeasoning the roasted onion and endive with coarse Maldon salt means the seasoning doesn't fully dissolve in, so the saltiness pops up here and there in bursts — which is utterly charming.",
+   "ingredients": "- 2 onions\n- 1 endive\n- 1 tsp olive oil\n- 3-4 slices soy-based sliced ham\n- 1/4 tsp Maldon salt\n- 1 tsp garlic powder\n- 1 tsp pepper",
+   "steps": "1. Wash the onion and endive thoroughly and pat dry. Cut the onion into wedges and the endive into quarters.\n2. Arrange the onion and endive on a pan, drizzle with olive oil, and roast in a 180°C oven for 30 minutes. Sprinkle with thyme, Maldon salt, and garlic powder. (Since they didn't brown enough, I touched them up lightly with a kitchen torch.)\n3. Blanch the sliced ham in boiling water.\n4. Plate the onion and endive with the blanched ham. Pepper, pepper, pepper, pepper~"
+  }
  },
  {
   "date": "2024-12-13",
@@ -25721,7 +25826,14 @@
    "https://images.how-about-breakfast.com/images/1257_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1257.mp4",
-  "page_id": "가자미구이-가자미"
+  "page_id": "가자미구이-가자미",
+  "_en": {
+   "hash": "4de134824431d475ee40f2e129bf7794246b62b458b10c9116f5d24e87039854",
+   "title": "Roasted Flounder",
+   "intro": "20241213 #breakfastdiary 1257, -3°C/cloudy, 20min/exercise(M)\n\nFrom Han Kang's Nobel lecture: “at the moment I truly feel that language is the thread that connects us, that my questions are reaching out along that thread, through which the light and current of life flow.” My deepest thanks to everyone who has connected, and will connect, to that thread.\nYou can easily find the full text with a search. It will leave you feeling both heavy-hearted and, at the same time, your chest swelling with something close to pride.\nThese days it's really nice that you can easily find fish already cleaned and prepped. #roastedflounder",
+   "ingredients": "- 1 cleaned flounder\n- 1 lemon\n- 1 tsp olive oil\n- A pinch of salt and pepper\n- A pinch of pink peppercorns\n- 1 tsp herbs (thyme, dill, etc.)\n",
+   "steps": "1. Thaw the flounder, rinse under running water, and score the body. Season with olive oil, salt, and pepper, then bake in a 180°C oven for 30 minutes. Check and raise the temperature slightly, baking 10 more minutes.\n2. Slice half a lemon and add it, top with dill, thyme, and pink peppercorns, then finish by squeezing the remaining half lemon over it."
+  }
  },
  {
   "date": "2024-12-12",
@@ -25753,7 +25865,14 @@
    "https://images.how-about-breakfast.com/images/1256_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1256.mp4",
-  "page_id": "양파구이-양파"
+  "page_id": "양파구이-양파",
+  "_en": {
+   "hash": "710a404171a32390cc211070713d0b5fbcbfe814360781002a54979158307599",
+   "title": "Butter-Roasted Onion",
+   "intro": "20241212 #breakfastdiary 1256, -4°C/clear\nThe year is coming to an end, but it's hard to settle into it calmly these days.\n#roastedonion topped with seared shrimp and tomato dip",
+   "ingredients": "- 1 onion\n- 1 shrimp\n- 5g butter\n- 1/4 tsp salt\n- 1/4 tsp pepper\n- Herbs (optional)",
+   "steps": "1. Peel the onion, trim off just the sprouting top and the rooted bottom, wrap in plastic wrap, and microwave for 2 minutes. (Leave the inner skin layers on to help it keep its shape.)\n2. In a heated pan with butter, cut the warmed onion in half and cook slowly over low heat.\n3. On the side, sear the shrimp too, seasoned with salt, pepper, and herbs.\n4. Plate the onion, top with tomato dip and the shrimp, and finish with pepper."
+  }
  },
  {
   "date": "2024-12-11",
@@ -25786,7 +25905,14 @@
    "https://images.how-about-breakfast.com/images/1255_6.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1255.mp4",
-  "page_id": "대파구이-대파"
+  "page_id": "대파구이-대파",
+  "_en": {
+   "hash": "2a9d5593c35251fdc245d00a381dfb24ca14314a5db647a7fc185c7835017171",
+   "title": "Basil Pesto Grilled Scallion",
+   "intro": "20241211 #breakfastdiary 1255, 2°C/cloudy, 20min/exercise(M)\n(I know, “Webster,” how old-school is that,) but apparently Webster's word of the year is “Polarization.” In short, it means a split into two sharply contrasting camps — especially a state where a society or group's opinions, beliefs, and interests cluster at opposite extremes. Turns out this isn't just our country's problem. I want to wrap up the year calmly, but the circumstances around me won't quite allow it.\n#grilledscallion with a soft-boiled egg and basil pesto",
+   "ingredients": "- 2-3 scallions (white sheaths only)\n- 1 egg\n- 1 tbsp basil pesto\n- 1 tsp olive oil\n- 1/4 tsp salt\n- 1/4 tsp pepper",
+   "steps": "1. Wash the green scallions thoroughly and cut off the white sheaths. (The green part is the leaf blade, the white part is the sheath.) Also cut a little of the green blade into thin strips to top the grilled scallion.\n2. Heat olive oil in a pan, sprinkle with salt and pepper, and grill the scallion slowly.\n3. Plate the scallion, top with the reserved scallion strips and a soft-boiled egg, and add the basil pesto."
+  }
  },
  {
   "date": "2024-12-10",
@@ -25817,7 +25943,14 @@
    "https://images.how-about-breakfast.com/images/1254_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1254.mp4",
-  "page_id": "나이몽호이텃-어쑤언"
+  "page_id": "나이몽호이텃-어쑤언",
+  "_en": {
+   "hash": "5f39f849eb501478f1aab55ec52e3ac40b2619e17944a0b9d3f945f1d0d65c2e",
+   "title": "Oh Suan (Thai-Style Oyster Omelet)",
+   "intro": "20241210 #breakfastdiary 1254, 0°C/partly cloudy, 20min/exercise(M)\nAt last, oyster season has finally arrived.\nI found a video of #NaiMongHoiTod, a Michelin-starred Thai-style oyster omelet restaurant in Bangkok, and after watching it over and over, I recreated their moist, juicy Thai-style oyster omelet, “Oh Suan.”",
+   "ingredients": "- 1 cup scallion\n- 1 cup oysters\n- 1/2 tbsp fish sauce\n- 2 eggs\n- Starch slurry (starch and water 1:1)",
+   "steps": "1. Blanch the oysters in boiling water, then soak in cold water to cool.\n2. Make a Thai-style scrambled egg: heat oil in a pan, mix 2 eggs with a ladle of starch slurry, pour into the pan, and fry crisp, adding more oil as needed while swirling it around.\n3. In the pan, add the scallion, oysters, and fish sauce in order, then add a ladle of starch slurry and stir-fry.\n4. Plate the scrambled egg and top with the oysters from step 3. (If you like, top with blanched bean sprouts.) Serve with white pepper or a sriracha-sweet chili dressing."
+  }
  },
  {
   "date": "2024-12-09",
@@ -25848,7 +25981,14 @@
    "https://images.how-about-breakfast.com/images/1253_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1253.mp4",
-  "page_id": "청경채표고버섯볶음-청경채"
+  "page_id": "청경채표고버섯볶음-청경채",
+  "_en": {
+   "hash": "8b1fc2d7f5bdbc18942e10cb776f0d4df99a3555daec50c6484646432368d6df",
+   "title": "Bok Choy and Shiitake Stir-Fry",
+   "intro": "20241209 #breakfastdiary 1253, -5°C/partly cloudy\nWith just bok choy and shiitake mushrooms, you can make this #bokchoyshiitakestirfry in 10 minutes flat",
+   "ingredients": "- 2 bok choy\n- 5 cloves garlic\n- 4 shiitake mushrooms\n- Sauce (2 tbsp soy sauce, 1 tbsp oyster sauce, a pinch of salt, starch slurry (1 tbsp starch, 1 tbsp water))",
+   "steps": "1. Cut the bok choy in half and blanch in boiling water with a pinch of salt.\n2. Dust off the shiitake mushrooms, cut into 1cm pieces, and blanch briefly in boiling water.\n3. Heat oil in a pan, sauté the minced garlic, then add the shiitake, sauce, and starch slurry, and stir-fry.\n4. Arrange the bok choy neatly on a plate and top with the cooked shiitake in the center."
+  }
  },
  {
   "date": "2024-12-08",
@@ -38581,7 +38721,14 @@
    "https://images.how-about-breakfast.com/images/923_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/923.mp4",
-  "page_id": "핫도그-2"
+  "page_id": "핫도그-2",
+  "_en": {
+   "hash": "2b1c2e7e781d242a4971d77710c0be8568e2695d11dd7509ca8c69cd001e1a25",
+   "title": "Dollar Hot Dog",
+   "intro": "20231216, #breakfastdiary 923, -5°C/windy\nWe call this illness ennui — the sense that life is meaningless, that an abundant yet joyless existence is slipping through our fingers like sand, the bewildering, helpless feeling of not knowing where to go. The French gave it a name, but we never did. We only recently got one of our own. We call this illness “neurosis.”\n@longblack.co Why Do I Keep Repeating This Listlessness\nWhen I feel listless, I don't think too much — I just do it. Doing it is how I figure it out.\nBefore the pandemic, a dollar hot dog from a food truck near St. Lawrence Avenue in the Bronx, New York.\nMelt a knob of butter in a pan and warm the bun on both sides.\n(As if it's nothing) Top the bun with ketchup, mustard, sriracha, and chopped tomato and onion.",
+   "ingredients": "- 1 bun (60g)\n- 10g butter (one knob)\n- 1 tbsp ketchup\n- 1 tsp mustard\n- 1 tsp sriracha\n- 2 tbsp chopped tomato\n- 1 tbsp chopped onion",
+   "steps": "1. Melt butter in a pan and warm the bun on both sides.\n2. Place a grilled sausage between the bun halves and top with ketchup, mustard, and sriracha.\n3. Top with the chopped tomato and onion."
+  }
  },
  {
   "date": "2023-12-14",
@@ -38611,7 +38758,14 @@
    "https://images.how-about-breakfast.com/images/922_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/922.mp4",
-  "page_id": "무조림을곁들인온메밀-온메밀"
+  "page_id": "무조림을곁들인온메밀-온메밀",
+  "_en": {
+   "hash": "0e7cfca68b059cad335b6c6e40b2b580e79fdab9fa65fd6e5246465af9310c25",
+   "title": "Warm Soba with Braised Radish",
+   "intro": "20231214, #breakfastdiary 922, 7°C/drizzle, 21min/exercise(Y)\nExpecting a chilly morning, I made a warm, brothy breakfast: #warmsobawithbraisedradish\nMy prediction was wrong, but 👍\nFill a pot with plenty of water, add kombu and shiitake, and bring to a boil. Once boiling, turn off the heat, remove the kombu and shiitake, and add bonito flakes. Let it sit quietly for a moment, then strain out the bonito flakes. (A dashi broth made because I had the time for it.)\nPour about 850ml of the dashi into a pot, add 1 tbsp each of soy sauce, tsuyu, and oligo syrup, and simmer the radish (it's done in about as long as one 20-minute yoga session).\nTo the dashi the radish simmered in, add 200ml more broth, 1 soy sauce, 1 oligo syrup, and bring to a warm boil.\nBoil the soba noodles, rinse in cold water, plate with the mushrooms and radish, and pour over the broth you just made.\nRecipe courtesy of @sogumgooi.",
+   "ingredients": "- 160g soba noodles (dried)\n- 300g radish\n- 1L water\n- 2 sheets kombu (10x10cm)\n- 3 shiitake mushrooms\n- 15g bonito flakes\n- 2 tbsp soy sauce (1 tbsp for braising, 1 tbsp for broth)\n- 1 tbsp tsuyu\n- 2 tbsp oligo syrup (1 tbsp for braising, 1 tbsp for broth)",
+   "steps": "1. Bring water, kombu, and shiitake to a boil in a pot.\n2. Once boiling, turn off the heat and remove the kombu and shiitake.\n3. Add the bonito flakes, let sit briefly, then strain them out.\n4. In another pot, add 850ml of the dashi, 1 tbsp soy sauce, 1 tbsp tsuyu, and 1 tbsp oligo syrup.\n5. Add the radish and simmer for about 20 minutes.\n6. To the simmered broth, add the remaining 200ml dashi, 1 tbsp soy sauce, and 1 tbsp oligo syrup, and bring to a warm boil.\n7. Boil the soba noodles and rinse in cold water.\n8. Plate the soba with the reserved shiitake and braised radish, and pour over the broth from step 6."
+  }
  },
  {
   "date": "2023-12-13",
@@ -38641,7 +38795,14 @@
    "https://images.how-about-breakfast.com/images/921_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/921.mp4",
-  "page_id": "표고버섯-표고버섯파스타-파스타"
+  "page_id": "표고버섯-표고버섯파스타-파스타",
+  "_en": {
+   "hash": "18f168635eb81f9969d427621fa650ea559c7284b737362e3673f5533f60d880",
+   "title": "Shiitake Pasta",
+   "intro": "20231213, #breakfastdiary 921, 1°C/mostly clear\nBefore the #shiitake mushrooms wilt any further, so I focused on nothing but shiitake: #shiitakepasta\nTake 5 shiitake mushrooms, trim off the stems, and wipe the caps clean with a paper towel. Cut 2 into large pieces and finely chop the other 3.\nHeat a pan with a generous amount of olive oil, add the mushrooms, and sauté. Once the mushrooms have soaked up enough oil and look ready, add the minced garlic and peperoncino (seeds removed).\nOnce the water is boiling, add the pasta, boil for 2-3 minutes, then drain and transfer to the mushroom pan along with pasta water, and simmer. Once the pasta water has reduced, add salt, mantecare (emulsify by tossing briskly), and plate.\n*Referenced a recipe from YouTube channel June's Bistro.",
+   "ingredients": "- 100g pasta\n- 5 shiitake mushrooms (about 100g)\n- 3 tbsp olive oil\n- 1 tbsp minced garlic (3 cloves)\n- 2 peperoncino (seeds removed)\n- About 100ml pasta water\n- A pinch of salt",
+   "steps": "1. Trim the stems off the shiitake mushrooms and wipe the caps clean with a paper towel.\n2. Cut 2 into large pieces and finely chop the other 3.\n3. Heat a pan with a generous amount of olive oil, add the shiitake, and sauté.\n4. Once the mushrooms have soaked up enough oil, add the minced garlic and peperoncino.\n5. Boil the pasta in boiling water for 2-3 minutes, then drain and add to the mushroom pan.\n6. Pour in pasta water and simmer.\n7. Once the water has reduced, add salt, emulsify by tossing briskly (mantecare), and plate."
+  }
  },
  {
   "date": "2023-12-12",
@@ -38672,7 +38833,14 @@
    "https://images.how-about-breakfast.com/images/920_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/920.mp4",
-  "page_id": "베러미트-쿠스쿠스샐러드-식물성대체육"
+  "page_id": "베러미트-쿠스쿠스샐러드-식물성대체육",
+  "_en": {
+   "hash": "d637e1ee8d76454526812c6cd7d07584c591b95160cdd5faf404c00ac24f1763",
+   "title": "Couscous Salad",
+   "intro": "20231212, #breakfastdiary 920, 4°C/cloudy, 21min/exercise(L)\nTo #BetterMeat — a bit controversial, perhaps, but since it's said to contain no sodium nitrite or animal fat and is 100% plant-based, why shouldn't it earn a spot standing shoulder to shoulder with the other vegetables in a salad? 🤔\nSoak 100g couscous in 100g water.\nAdd the Better Meat, cut up, along with tomato, apple, onion, olives, and cucumber, then mix in olive oil, salt, salt, pepper, pepper, and lemon juice, and toss well.\nPlate and top with a few mint leaves.\nRecipe referenced from @leplat_pmj.\n",
+   "ingredients": "- 100g couscous\n- 100g water\n- 1/2 tomato (100g)\n- 1/4 apple (60g)\n- 1/8 onion (25g)\n- 5 olives\n- 1/4 cucumber (50g)\n- 50g Better Meat\n- 1 tbsp olive oil\n- 1 tbsp lemon juice\n- Two pinches of salt\n- Plenty of pepper\n- A few mint leaves",
+   "steps": "1. Add water to the couscous, cover, and let it soak.\n2. Cut the tomato, apple, onion, olives, cucumber, and Better Meat into bite-sized pieces.\n3. Add the cut ingredients to the soaked couscous.\n4. Add olive oil, lemon juice, salt, and pepper, and mix well.\n5. Plate and top with mint leaves."
+  }
  },
  {
   "date": "2023-12-11",
@@ -38702,7 +38870,14 @@
    "https://images.how-about-breakfast.com/images/919_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/919.mp4",
-  "page_id": "길거리토스트-시애틀핫도그-핫도그"
+  "page_id": "길거리토스트-시애틀핫도그-핫도그",
+  "_en": {
+   "hash": "8427c737c42223165d213f174e03f0573c104f3db3b4ed92f94dba0bbafc74e4",
+   "title": "Seattle-Style Hot Dog",
+   "intro": "20231211, #breakfastdiary 919, 9°C/cloudy, 21min/exercise(Y)\nIt's already been a few years since #streettoast was featured in the New York Times as one of Korea's signature foods. Likewise (though this is a bit old news by now), Korean-style hot dogs have also become hugely popular overseas. The secret to that popularity is said to lie in the variety of ingredients and sauce combinations.\nActually, American hot dogs also vary widely by region, with different ingredients and sauces. And of course, within each region, personal taste can produce all kinds of combinations.\nSeattle-style hot dogs are unusual in that they include cream cheese — I looked around and even asked ChatGPT, but couldn't find the reason why.\nSauté the onion thoroughly with salt and pepper until it caramelizes (usually called caramelized onion) and set aside.\nSplit the sausage lengthwise and air-fry for 5 minutes.\nMeanwhile, split the hot dog bun in half and toast it in a buttered pan. (Burned it again, of course.)\nSpread the bun generously with cream cheese, top with the sausage, the thoroughly sautéed onion, and sauerkraut, then drizzle generously with sriracha.\nTastier than it looks — a proper Seattle-style hot dog.",
+   "ingredients": "- 1 hot dog bun\n- 1 sausage (about 70g)\n- 1/2 onion (100g)\n- 2 tbsp cream cheese (30g)\n- 2 tbsp sauerkraut (30g)\n- 1 tsp sriracha\n- 10g butter (for toasting the bun)\n- 1 tsp cooking oil or butter (for sautéing the onion)\n- A pinch of salt\n- A little pepper",
+   "steps": "1. Slice the onion, add salt and pepper, and sauté over low heat until deeply browned to make caramelized onion.\n2. Split the sausage lengthwise and air-fry for 5 minutes.\n3. Split the hot dog bun in half and toast in a buttered pan over medium-low heat so it doesn't burn.\n4. Spread the bun generously with cream cheese.\n5. Top with the grilled sausage, caramelized onion, and sauerkraut.\n6. Drizzle with sriracha."
+  }
  },
  {
   "date": "2023-12-10",
@@ -38736,7 +38911,14 @@
    "https://images.how-about-breakfast.com/images/918_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/918.mp4",
-  "page_id": "콩고기-대체육-비욘드미트"
+  "page_id": "콩고기-대체육-비욘드미트",
+  "_en": {
+   "hash": "0f79f7045733df5cf69fc0e606c7e4a691fcd6a5795a0d0c174fdfd16e902f5c",
+   "title": "Double Luncheon Kimchi Rice Bowl",
+   "intro": "20231210, #breakfastdiary 918, 5°C/cloudy, 21min/exercise(U)\n“Alternative meat? Oh, you mean #soymeat?”\nThat used to be the typical reaction to #alternativemeat. It mimicked the texture and aroma of real meat, but fell well short of expectations — though the field has made a lot of progress in recent years.\nOverseas, companies like #BeyondMeat and #ImpossibleFoods have already been supplying alternative meat to chains like KFC and Burger King for years, and domestically, companies like Shinsegae Food and Pulmuone are also expanding the market, from alternative meat itself to restaurants that use it.\nMicrowave Shinsegae Food's #LuncheonKimchiRiceBowl for 2 minutes 30 seconds. (It already includes a piece of real luncheon meat, but) I cut up a piece of #plantbasedluncheon, pan-fry it, and add it on top.\nIt's delicious as-is, of course, but after taking a bite with the chopped scallion and luncheon meat, I added the sesame oil I'd forgotten to put in.",
+   "ingredients": "- 1 Shinsegae Food Luncheon Kimchi Rice Bowl\n- 1 piece plant-based luncheon\n- 1 tbsp chopped scallion\n- 1 tsp sesame oil",
+   "steps": "1. Microwave the luncheon kimchi rice bowl for 2 minutes 30 seconds.\n2. Cut a piece of plant-based luncheon and pan-fry it.\n3. Top the rice bowl with the pan-fried plant-based luncheon.\n4. Top with the chopped scallion.\n5. Add the sesame oil. (If you realize you forgot it after the first bite, like I did, you can add it then too.)"
+  }
  },
  {
   "date": "2023-12-09",
@@ -38765,7 +38947,14 @@
    "https://images.how-about-breakfast.com/images/917_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/917.mp4",
-  "page_id": "만두"
+  "page_id": "만두",
+  "_en": {
+   "hash": "f44dc236e72d97af6f69d1e06f5a55539f1c48e3e6b09b1398b7ddc838c93468",
+   "title": "Snowflake Dumplings",
+   "intro": "20231209, #breakfastdiary 917, 10°C/mostly cloudy\nI zoned out for a moment and they burned. Good thing it wasn't my mind that burned.\nHeat oil in a pan and pan-fry the dumplings. Once they're cooked through enough, pour in a starch slurry (1 tbsp starch to half a cup of water), scatter in scallion, scallion, scallion, lower the heat, cover, and leave it for about 10 minutes until the starch slurry reduces down.",
+   "ingredients": "- 5 frozen dumplings\n- 1 tbsp cooking oil\n- 1 tbsp starch\n- 100ml water (half a cup)\n- 3 stalks thin scallion (thinly sliced)",
+   "steps": "1. Heat oil in a pan and pan-fry the dumplings over medium heat until the bottoms turn golden.\n2. Once the dumplings are mostly cooked, pour in the starch slurry made from 1 tbsp starch dissolved in 100ml water. The starch settles, so stir it again right before pouring.\n3. Top with the thinly sliced scallion, lower the heat, and cover.\n4. Leave for about 10 minutes until the starch slurry reduces down and forms lacy “wings.”"
+  }
  },
  {
   "date": "2023-12-08",
@@ -50519,7 +50708,14 @@
    "https://images.how-about-breakfast.com/images/626_2.jpg",
    "https://images.how-about-breakfast.com/images/626_3.jpg"
   ],
-  "page_id": "모닝루틴-딸기-모짜렐라치즈"
+  "page_id": "모닝루틴-딸기-모짜렐라치즈",
+  "_en": {
+   "hash": "232191ef28217d3e2ad99b0658f8b73b4053151819363e712f7f699c83e70da1",
+   "title": "Strawberry Mozzarella Salad",
+   "intro": "20221216, #breakfastdiary 626, -13°C/occasionally cloudy\nA name\nI had long forgotten\ncrosses the frozen void\nand wets the back of my dried-out hand\n(Kim Yong-taek, “First Snow”)\nStrawberries with mozzarella cheese, white balsamic, olive oil, pepper, pepper",
+   "ingredients": "- 10 strawberries (100g)\n- 60g mozzarella cheese\n- Dressing (1 tsp white balsamic, 1 tsp olive oil)\n- Plenty of pepper",
+   "steps": "1. Cut the strawberries into bite-sized pieces.\n2. Plate the strawberries and mozzarella.\n3. Drizzle with white balsamic and olive oil.\n4. Sprinkle generously with pepper."
+  }
  },
  {
   "date": "2022-12-14",
@@ -50564,7 +50760,14 @@
    "https://images.how-about-breakfast.com/images/625_2.jpg",
    "https://images.how-about-breakfast.com/images/625_3.jpg"
   ],
-  "page_id": "연말정산-올해의음료-무알콜"
+  "page_id": "연말정산-올해의음료-무알콜",
+  "_en": {
+   "hash": "0256837bdd4870e70dfac6701541358fd90122940a59aad5acd8548ccf6cb9ae",
+   "title": "Conchiglie Pesto Pasta",
+   "intro": "20221214, #breakfastdiary 625, -12°C/mostly clear, 11min/exercise\nDoing my #yearendreview — my #drinkoftheyear is non-alcoholic beer. I'm not much for soda, but when I craved a beer, got thirsty, or just needed something to sip on, non-alcoholic beers of all kinds made great companions.\nI once did a side-by-side tasting of a regular beer and its non-alcoholic version from the same brand, and the non-alcoholic one actually had a stronger aroma. Probably because the imposter needs to work harder to pass itself off as the real thing — that's how every fake in the world operates.\nHeat olive oil in a pan, add herbs, salt, and pepper, pepper, and sauté the oyster mushrooms.\nBoil the conchiglie in boiling water, reserve some pasta water, lower the heat, mix in a good amount of pesto, toss toss, transfer to a plate, top with the oyster mushrooms, grate over some pecorino cheese scrape scrape scrape, #conchigliepestopasta",
+   "ingredients": "- 100g conchiglie\n- 100g oyster mushrooms\n- 2 tsp olive oil\n- 1/2 tsp herbs\n- A pinch of salt\n- Plenty of pepper\n- 2 tbsp pesto (30g)\n- About 3 tbsp pasta water\n- 10g pecorino cheese",
+   "steps": "1. Heat olive oil in a pan, add herbs, salt, and pepper, and sauté the oyster mushrooms.\n2. Boil the conchiglie in boiling water.\n3. Reserve some pasta water and drain the pasta.\n4. Lower the heat and mix in a good amount of pesto along with the pasta water.\n5. Transfer to a plate and top with the sautéed oyster mushrooms.\n6. Grate pecorino cheese on top."
+  }
  },
  {
   "date": "2022-12-13",
@@ -50604,7 +50807,14 @@
    "https://images.how-about-breakfast.com/images/624.jpg",
    "https://images.how-about-breakfast.com/images/624_2.jpg"
   ],
-  "page_id": "폴렌타-모닝루틴-느타리버섯"
+  "page_id": "폴렌타-모닝루틴-느타리버섯",
+  "_en": {
+   "hash": "a9cb091dbf85ff80af7ccea791bd529a8bf282d0c68f7005851603ee0cadb1a1",
+   "title": "Mushroom Polenta",
+   "intro": "20221213, #breakfastdiary 624, 0°C/mostly cloudy, 11min/exercise\nIn both Italy and Korea, people got by on cornmeal porridge in hard times — that's polenta. Interestingly, in southern Italy it was even used as a term of contempt for northerners.\nThe ratio of polenta to water is 1:4 — add salt and olive oil to boiling water and stir in the polenta little by little. Add a handful of parmesan cheese and turn off the heat.\nTop with oyster mushrooms sautéed in olive oil, salt, pepper, and herbs, scrape scrape scrape some parmesan cheese on top, #polenta\nNext time, I'll try slicing the parmesan thin instead of grating it.",
+   "ingredients": "- 1/4 cup polenta (about 40g)\n- 1 cup water (1:4 with polenta)\n- A pinch of salt (for the water)\n- 2 tsp olive oil (1 tsp for the polenta, 1 tsp for the mushrooms)\n- A handful of parmesan cheese (15g, for the polenta)\n- 100g oyster mushrooms\n- A pinch of salt (for the mushrooms)\n- A little pepper\n- 1/2 tsp herbs\n- 10g parmesan cheese (for topping)",
+   "steps": "1. Bring water to a boil in a pot and add a pinch of salt.\n2. Add the polenta little by little, stirring continuously.\n3. Add a handful of parmesan cheese and turn off the heat.\n4. Sauté the oyster mushrooms in a pan with olive oil, seasoning with salt, pepper, and herbs.\n5. Top the polenta with the sautéed oyster mushrooms.\n6. Grate parmesan cheese on top."
+  }
  },
  {
   "date": "2022-12-12",
@@ -50651,7 +50861,14 @@
    "https://images.how-about-breakfast.com/images/623_3.jpg",
    "https://images.how-about-breakfast.com/images/623_4.jpg"
   ],
-  "page_id": "챗지피티-딸기오픈샌드위치-모닝루틴"
+  "page_id": "챗지피티-딸기오픈샌드위치-모닝루틴",
+  "_en": {
+   "hash": "93583f2c2263df6642829e4fc9b0e3568f7b2d22286134aff49026aa24700731",
+   "title": "Ricotta Strawberry Open Toast",
+   "intro": "20221212, #breakfastdiary 623, -4°C/cloudy, 11min/exercise\nFacing a machine that responds to human language and churns out text just like a person does, I feel more acutely than ever how hollow our education system is — one that wastes over a decade teaching us to acquire self-evident knowledge. Producing answers is increasingly becoming the machine's job. What matters more now is cultivating the ability to ask the right questions and frame problems well. Not as mere rhetoric, but quite literally, the ability to question is becoming the foundation of the human condition.\n(Kim Jin-hwa, “What the Chatbot Taught Us About the Human Condition”)\nI'm talking about #ChatGPT #ChatGPT. The Korean-language service still leaves something to be desired, but somehow it felt oddly human — one reason being, when you ask it again to confirm an answer, it gives feedback like “no, it's this” or “yes, that's right.”\nIt made me think that not just the ability to ask, but the ability to give proper feedback, might be a basic condition of being human — and that thought left me feeling a little embarrassed in front of ChatGPT.\nHeat a pan, brush sourdough with olive oil on both sides, and toast until crisp.\nSpread with ricotta cheese and arrange halved strawberries prettily on top. #strawberryopensandwich",
+   "ingredients": "- 1 slice sourdough (60g)\n- 1 tsp olive oil\n- 3 tbsp ricotta cheese (45g)\n- 4-5 strawberries (70g)",
+   "steps": "1. Heat a pan. Brush the sourdough with olive oil on both sides and toast until crisp.\n2. Spread ricotta cheese on the toasted bread.\n3. Halve the strawberries and arrange them prettily on top."
+  }
  },
  {
   "date": "2022-12-11",
@@ -50702,7 +50919,14 @@
    "https://images.how-about-breakfast.com/images/622_4.jpg",
    "https://images.how-about-breakfast.com/images/622_5.jpg"
   ],
-  "page_id": "연말정산-올해의노래-두사람"
+  "page_id": "연말정산-올해의노래-두사람",
+  "_en": {
+   "hash": "12ea1bb0d9c0e7c334f03fee450b3c904cd5697b7fd8c4daf94a0a8d85c81eb5",
+   "title": "Shrimp Avocado Open Toast",
+   "intro": "20221211, #breakfastdiary 622, -2°C/clear\nDoing my #yearendreview — YouTube Music tells me my #songoftheyear is “Two People” (quite literally the residue of practicing it as a wedding song, after a long while).\nBrush the bread with olive oil and toast until crisp. I was supposed to make soft, moist scrambled eggs, but with no milk on hand, that part didn't quite work out. Season the shrimp with olive oil, herbs, salt, and pepper and sear it nicely. Also have the prettiest avocado in the world standing by.\nOn a plate, layer the bread, then the scrambled eggs, a generous amount of mayonnaise, avocado, and shrimp, in that order. #shrimpavocadoopensandwich",
+   "ingredients": "- 1 slice sourdough (about 60g)\n- 2 eggs\n- 5 shrimp (80g)\n- 1/2 avocado\n- 1.5 tbsp mayonnaise\n- 3 tsp olive oil (1 tsp for the sourdough, 1 tsp for the eggs, 1 tsp for the shrimp)\n- 1/2 tsp herbs\n- Two pinches of salt\n- A little pepper",
+   "steps": "1. Brush the sourdough with olive oil and toast until crisp.\n2. Beat the eggs and cook into soft, moist scrambled eggs over low heat.\n3. Season the shrimp with olive oil, herbs, salt, and pepper, and sear.\n4. Slice the avocado.\n5. Layer the bread, scrambled eggs, mayonnaise, avocado, and shrimp on a plate, in that order."
+  }
  },
  {
   "date": "2022-12-11",
@@ -50752,7 +50976,14 @@
    "https://images.how-about-breakfast.com/images/621_2.jpg",
    "https://images.how-about-breakfast.com/images/621_3.jpg"
   ],
-  "page_id": "이것저것야채과일샐러드-모닝루틴-덮밥"
+  "page_id": "이것저것야채과일샐러드-모닝루틴-덮밥",
+  "_en": {
+   "hash": "85bf73426ec593265c944f9e3cb6f62939f0bcc9430c7858e9e636d23df6daed",
+   "title": "Spinach Avocado Strawberry Salad",
+   "intro": "20221211, #breakfastdiary 621, 3°C/mostly cloudy, 27min/exercise\nWe praise the power of positivity to a fault. We're ashamed to take sadness and longing seriously. We treat a cheerful, upbeat mood as the winner, and a wounded, depressed one as the loser. It's “the tyranny of positivity.”\n(Bittersweet: How Our Bittersweet Nature Is the Source of Creativity, @longblack.co)\nBut don't forget that it's compassion for others' sorrow and pain that has bound humanity together and driven our evolution.\nSpinach, avocado, the prettiest strawberries in the world, brie cheese, and pan-toasted walnuts with a vinaigrette dressing, #assortedvegetablefruitsalad",
+   "ingredients": "- 40g spinach (a handful)\n- 1/2 avocado\n- 5 strawberries\n- 30g brie cheese\n- 15g walnuts\n- Dressing (2 tsp olive oil, 1 tsp balsamic vinegar, 1/2 tsp honey, a pinch of salt, a little pepper)",
+   "steps": "1. Toast the walnuts in a dry pan until golden.\n2. Wash the spinach, shake off excess water, and arrange on a plate.\n3. Slice the avocado, strawberries, and brie into bite-sized pieces and arrange on top.\n4. Mix the olive oil, balsamic vinegar, honey, salt, and pepper to make a vinaigrette.\n5. Top with the toasted walnuts and drizzle with the dressing."
+  }
  },
  {
   "date": "2022-12-10",
@@ -50796,7 +51027,14 @@
    "https://images.how-about-breakfast.com/images/620_2.jpg",
    "https://images.how-about-breakfast.com/images/620_3.jpg"
   ],
-  "page_id": "연말정산-올해의웹툰-모죠의일지"
+  "page_id": "연말정산-올해의웹툰-모죠의일지",
+  "_en": {
+   "hash": "8d5545c164a2b97062dd30627277b644d18fabbb7deb81cd15d1e7e27cce9fed",
+   "title": "Bok Choy Salad",
+   "intro": "20221210, #breakfastdiary 620, 0°C/mostly cloudy\nDoing my #yearendreview — if I had to pick a #webtoonoftheyear, “Mojo's Diary” finished its run back in September 2021, but I still think it's the best absurdist slice-of-life comedy out there (though honestly, I should admit it's been a while since I've actually read a webtoon).\nLet's have some #bokchoysalad —\n- Halve the bok choy and blanch in boiling water.\n- Mince plenty of garlic.\n- 2 oyster sauce, 2 soy sauce, 1 honey, 1 wine vinegar, pepper pepper, and enough water to make it work as a salad.",
+   "ingredients": "- 150g bok choy (2-3 heads)\n- 1 tbsp minced garlic (about 3 cloves)\n- 2 tbsp oyster sauce\n- 2 tbsp soy sauce\n- 1 tbsp honey\n- 1 tbsp wine vinegar\n- Plenty of pepper\n- 2 tbsp water",
+   "steps": "1. Halve the bok choy and blanch in boiling water.\n2. Mince plenty of garlic.\n3. Mix the minced garlic with oyster sauce, soy sauce, honey, wine vinegar, pepper, and water to make the sauce.\n4. Drain the blanched bok choy and toss with the sauce."
+  }
  },
  {
   "date": "2022-12-08",
@@ -67485,7 +67723,14 @@
    "https://images.how-about-breakfast.com/images/297.jpg",
    "https://images.how-about-breakfast.com/images/297_2.jpg"
   ],
-  "page_id": "오이샐러드-나의로컬푸드샐러드-모닝리추얼"
+  "page_id": "오이샐러드-나의로컬푸드샐러드-모닝리추얼",
+  "_en": {
+   "hash": "a82d073242b0e4e74f0c0a96e6d245b222c8162e8d1718b281157406a955bc35",
+   "title": "Cucumber Mozzarella Salad",
+   "intro": "20211216, #breakfastdiary 297, 2°C/fog, 10min/exercise\nShave the cucumber thinly with a peeler. Top the mozzarella cheese with salt, salt, pepper, pepper, pepper, and plenty of pink pepper, pepper, pepper, pepper. #cucumbersalad\nA #mylocalfoodsalad recipe.",
+   "ingredients": "- 1 cucumber (200g)\n- 60g mozzarella cheese\n- A pinch of salt\n- Plenty of pepper\n- Plenty of pink pepper",
+   "steps": "1. Shave the cucumber thinly with a peeler.\n2. Plate the cucumber and top with mozzarella cheese.\n3. Sprinkle with salt, pepper, and pink pepper."
+  }
  },
  {
   "date": "2021-12-15",
@@ -67579,7 +67824,14 @@
    "https://images.how-about-breakfast.com/images/295_2.jpg",
    "https://images.how-about-breakfast.com/images/295_3.jpg"
   ],
-  "page_id": "연두부샐러드-모닝리추얼-모닝루틴"
+  "page_id": "연두부샐러드-모닝리추얼-모닝루틴",
+  "_en": {
+   "hash": "04d55068ef6a5f62edbbfa536983996a238d5a0dd3d2e31b28a4359782a99355",
+   "title": "Natto Soft Tofu Salad",
+   "intro": "20211214, #breakfastdiary 295, -1°C/cloudy, 27min/exercise\nSoft tofu, natto, the prettiest okra in the world, with tsuyu. #softtofusalad\nI heard somewhere that mixing peanut butter into natto gives it a distinctive flavor, which made me wonder how sweet, perilla-oil butter might taste in it instead.\nWill winter bring wisdom?",
+   "ingredients": "- 1/2 block soft tofu (150g)\n- 1 pack natto (45g)\n- 3 okra (30g)\n- 1 tbsp tsuyu",
+   "steps": "1. Blanch the okra in boiling water and slice into rounds.\n2. Place the soft tofu in a bowl.\n3. Top the soft tofu with the natto and okra.\n4. Drizzle with tsuyu."
+  }
  },
  {
   "date": "2021-12-13",
@@ -67627,7 +67879,14 @@
    "https://images.how-about-breakfast.com/images/294.jpg",
    "https://images.how-about-breakfast.com/images/294_2.jpg"
   ],
-  "page_id": "오이래디쉬샐러드-나의로컬푸드샐러드-모닝리추얼"
+  "page_id": "오이래디쉬샐러드-나의로컬푸드샐러드-모닝리추얼",
+  "_en": {
+   "hash": "8173065501241b8f3452843d7d9b7658769fe7370e97b9fe221531d4299d9844",
+   "title": "Cucumber Radish Salad",
+   "intro": "20211213, #breakfastdiary 294, -7°C/clear, 10min/exercise\nSlice the cucumber, radish, and red onion neatly, add dill and pecans, and finish with a vinaigrette dressing. #cucumberradishsalad\nA #mylocalfoodsalad recipe.\nThe stress of living through an era of rapid change keeps pulling our anxious gaze toward the future. That's why we're drawn, as if by magnets, to buzzwords that sound sexy. But remember just one thing: by the time you no longer hear the word “blockchain,” no one is touting the “metaverse,” and “artificial intelligence” has become invisible, that future will have become widespread. If you're going to invest, it would be wiser to bet your future not on companies touting things that don't yet exist, but on companies and technologies focused on making even the visible things invisible.\n(Kim Jin-hwa, “Do You Know the Way of the Metaverse”)\nI keep coming back to thinking about what value really is, what the essence of things is.",
+   "ingredients": "- 1/2 cucumber (100g)\n- 3-4 radishes (50g)\n- 1/8 red onion (20g)\n- A little dill\n- 15g pecans (6-7)\n- Dressing (2 tsp olive oil, 1 tsp white wine vinegar, a pinch of salt, a little pepper)",
+   "steps": "1. Slice the cucumber, radish, and red onion neatly.\n2. Chop the dill finely.\n3. Mix olive oil, white wine vinegar, salt, and pepper to make a vinaigrette.\n4. Plate the cucumber, radish, and red onion, and top with the dill and pecans.\n5. Drizzle with the vinaigrette."
+  }
  },
  {
   "date": "2021-12-12",
@@ -67675,7 +67934,14 @@
    "https://images.how-about-breakfast.com/images/293.jpg",
    "https://images.how-about-breakfast.com/images/293_2.jpg"
   ],
-  "page_id": "네바네바동-ネバネバ-오스카와일드"
+  "page_id": "네바네바동-ネバネバ-오스카와일드",
+  "_en": {
+   "hash": "259fa94e9fd6e76d10199bbdaa3dc6dad9fd4339f404efcc059a3c98ffa25f8a",
+   "title": "Nebaneba Don",
+   "intro": "20211212, #breakfastdiary 293, 3°C/light mist, 38min/exercise\nOver warm rice, drizzle a little tsuyu, grate the prettiest Japanese yam in the world over it, then top with okra, natto, and an egg yolk. #nebanebadon\nIn Japan, rice or noodle dishes made with okra, natto, and yam are called “nebaneba” (#ネバネバ, Japanese for “sticky-sticky”).\n“It is not our will, or our intentions, that rule our lives. Life is a question of nerves, of fibre, and slowly built-up cells in which thought hides itself and passion has its dreams. You may fancy yourself safe, and think yourself strong. But a chance tone of colour in a room or a morning sky, a particular perfume that you had once loved and that brings subtle memories with it, a line from a forgotten poem that you had come across again, a cadence from a piece of music that you had ceased to play — I tell you that it is on things like these that our lives depend. There are moments when the odour of lilas blanc passes suddenly across me, and I have to live the strangest month of my life again.”\nI bought a book of Oscar Wilde's collected lines. #Oscariana",
+   "ingredients": "- 200g warm rice\n- 1 tsp tsuyu\n- 80g Japanese yam\n- 3 okra (30g)\n- 1 pack natto (45g)\n- 1 egg yolk",
+   "steps": "1. Drizzle tsuyu over the warm rice.\n2. Grate the yam and add it on top.\n3. Top with the okra.\n4. Top with the natto.\n5. Top with the egg yolk."
+  }
  },
  {
   "date": "2021-12-11",
@@ -67716,7 +67982,14 @@
    "https://images.how-about-breakfast.com/images/292.jpg",
    "https://images.how-about-breakfast.com/images/292_2.jpg"
   ],
-  "page_id": "오크라토마토마리네이드-모닝리추얼-모닝루틴"
+  "page_id": "오크라토마토마리네이드-모닝리추얼-모닝루틴",
+  "_en": {
+   "hash": "decd7d27f62dba916dd3049e0ff708f1f6b9d04e5668db603bada048d015829f",
+   "title": "Okra Tomato Salad",
+   "intro": "20211211, #breakfastdiary 292, 5°C/fog, 10min/exercise\nBlanch the prettiest okra in the world in boiling water. Cut cherry tomatoes and toss with olive oil, lemon juice, honey, salt, salt, pepper, pepper, pepper, then refrigerate for 10 minutes. #okratomatomarinade\n“Let's grab a meal sometime,” “let's get together over food” — in life, that's one of the most primal needs, an essential greeting that says let's share this irreplaceable time together.",
+   "ingredients": "- 6-7 okra (60g)\n- 10 cherry tomatoes (150g)\n- 1 tbsp olive oil\n- 1 tsp lemon juice\n- 1 tsp honey\n- Two pinches of salt\n- Plenty of pepper",
+   "steps": "1. Blanch the okra in boiling water.\n2. Halve the cherry tomatoes.\n3. Toss the tomatoes with olive oil, lemon juice, honey, salt, and pepper.\n4. Refrigerate for 10 minutes.\n5. Plate the okra and top with the marinated tomatoes."
+  }
  },
  {
   "date": "2021-12-10",
@@ -67756,7 +68029,14 @@
    "https://images.how-about-breakfast.com/images/291.jpg",
    "https://images.how-about-breakfast.com/images/291_2.jpg"
   ],
-  "page_id": "트리아지-모닝리추얼-모닝루틴"
+  "page_id": "트리아지-모닝리추얼-모닝루틴",
+  "_en": {
+   "hash": "5c6182dff3ba74f7e9e62e5c600f60398b143f6fff634241d41595d8f1e5be22",
+   "title": "Hummus",
+   "intro": "20211210, #breakfastdiary 291, 5°C/light mist\nStore-bought hummus with olive oil, paprika powder, and parsley\n#Triage, originally a French word meaning “sorting,” refers to the system used in emergencies to prioritize treatment when medical resources are limited.\nFor instance: someone who can walk — green tag.\nSomeone with no breathing, and airway clearance still doesn't restore it — deceased, black tag.\n(omitted)\nNormal breathing, normal CRT, but unconscious — red tag, and so on.\nThis morning I read that, with COVID-19 cases rising, the ICU bed occupancy rate in Seoul has reached 88%. No doubt the wise medical staff out there are doing their best, applying their own form of triage. When triage was developed during the Napoleonic Wars in the 16th century, no one could have imagined it would still be in use centuries later in the fight against an infectious disease. Here's hoping for all the medical workers around the world still fighting COVID-19 at this very moment.",
+   "ingredients": "- 100g store-bought hummus\n- 1 tsp olive oil\n- 1/4 tsp paprika powder\n- 1 tsp chopped parsley",
+   "steps": "1. Plate the hummus and press a dip into the center with the back of a spoon.\n2. Drizzle olive oil into the dip.\n3. Sprinkle with paprika powder and top with chopped parsley."
+  }
  },
  {
   "date": "2021-12-09",
@@ -67795,7 +68075,14 @@
    "https://images.how-about-breakfast.com/images/290.jpg",
    "https://images.how-about-breakfast.com/images/290_2.jpg"
   ],
-  "page_id": "죽순-나의로컬푸드레시피-모닝리추얼"
+  "page_id": "죽순-나의로컬푸드레시피-모닝리추얼",
+  "_en": {
+   "hash": "78466b4557d22dacfadcd872565676373763b5ad7687845b687eb46f05ff0e9f",
+   "title": "Bamboo Shoot Salad",
+   "intro": "20211209, #breakfastdiary 290, -1°C/fog, 33min/exercise\nI still don't know.\nWhen, or how much, to sear it.\nSometimes I've undercooked it and it came out tough.\nSometimes I've overcooked it and it burned.\nSometimes I stopped halfway and ruined the texture.\nSometimes I cooked it so much I got tired of eating it.\nI still haven't figured out exactly how much to sear #bambooshoot.\n(feat. Sense and Sensibility)\nMade with my #mylocalfoodrecipe.",
+   "ingredients": "- 150g boiled bamboo shoot\n- 1 tsp olive oil (for searing)\n- A pinch of salt (for searing)\n- 1/2 tbsp olive oil (for the dressing)\n- 1 tsp white wine vinegar (for the dressing)\n- A pinch of salt (for the dressing)\n- A little pepper\n- A little dill",
+   "steps": "1. Pat the boiled bamboo shoot dry and slice thinly, about 0.5cm thick.\n2. Heat 1 tsp olive oil in a pan and sear the bamboo shoot over medium heat, 2-3 minutes per side until golden, then sprinkle with a pinch of salt.\n3. Mix 1/2 tbsp olive oil, white wine vinegar, salt, and pepper to make a vinaigrette.\n4. Plate the seared bamboo shoot, drizzle with the vinaigrette, and top with dill."
+  }
  },
  {
   "date": "2021-12-08",
@@ -79678,7 +79965,12 @@
    "ingredients": "",
    "steps": ""
   },
-  "page_id": "비트-바나나-파운드케이크"
+  "page_id": "비트-바나나-파운드케이크",
+  "image": "https://images.how-about-breakfast.com/images/68b.jpg",
+  "gallery": [
+   "https://images.how-about-breakfast.com/images/68b.jpg",
+   "https://images.how-about-breakfast.com/images/68b_2.jpg"
+  ]
  },
  {
   "date": "2021-04-20",
@@ -85648,7 +85940,14 @@
    "https://images.how-about-breakfast.com/images/pre-58.jpg",
    "https://images.how-about-breakfast.com/images/pre-58_2.jpg"
   ],
-  "page_id": "어제의한장면-직장인-조식"
+  "page_id": "어제의한장면-직장인-조식",
+  "_en": {
+   "hash": "50b17713623146a0fe742fe22e00d9c720c629ba72aca2aa3ae02ed84c6637c6",
+   "title": "Chicory Prosciutto Bruschetta",
+   "intro": "20201216, With a confirmed COVID case, the whole office emptied out in a rush, and it looked just like a scene from a disaster movie — you know the kind, where everyone suddenly vanishes without a trace. On one desk sat an unfinished sticky note and a pen; on the monitor across the way, an email was left open with no recipient entered. At an empty desk, a phone rang like a short scream, over and over, stopping and starting again, while cold air poured in through a window someone had left open to air the place out. The morning news said confirmed COVID-19 cases had topped a thousand for the first time, and that it was the coldest day of the winter so far. Out the window, in the distance, I could see coworkers bundled up against the cold wind, huddled together in small groups, heading toward a temporary screening clinic offering free COVID-19 tests. #yesterdaysscene\nSo, anyway, here's a belated breakfast post.\nI threw together a bruschetta at the speed of light — bread topped with basil pesto, the prettiest chicory in the world, and prosciutto.",
+   "ingredients": "- 2 slices bread (60g)\n- 1 tbsp basil pesto\n- 20g chicory\n- 2 slices prosciutto (20g)",
+   "steps": "1. Spread basil pesto on the bread.\n2. Top with chicory.\n3. Top with the prosciutto."
+  }
  },
  {
   "date": "2020-12-15",
@@ -85683,7 +85982,14 @@
    "https://images.how-about-breakfast.com/images/pre-59.jpg",
    "https://images.how-about-breakfast.com/images/pre-59_2.jpg"
   ],
-  "page_id": "크림티논쟁-괴식-당근수프"
+  "page_id": "크림티논쟁-괴식-당근수프",
+  "_en": {
+   "hash": "2f0879421989cdf38d7b482c6ddb994d68c5ccc51c3a5314c4aa4f67d0777980",
+   "title": "Carrot Soup",
+   "intro": "20201215, I meant to talk about the UK's version of the dip-it-or-dunk-it debate — the #creamteadebate between the Cornwall camp and the Devon camp — and dreamed of an elegant breakfast of clotted cream and carrot soup, but\nwhen I opened the jar, there was barely any clotted cream left. I improvised, trying butter-on-jam, then jam-on-butter, but concluded that counts as #weirdfood, so I'm disqualifying it from today's post. Above all, I'm reminded once again that during a hectic morning commute, more than one dish at a time is simply too much. And so, today's breakfast is #carrotsoup\n- Melt butter in a pan and sauté half an onion until translucent. Then cut the carrot into half-moons and sauté as well.\n- Add the chickpeas I boiled last night — the prettiest chickpeas in the world — pour in a little water and a good amount of milk, and simmer for 2-3 minutes.\n- Pour into a blender and blend.\n- Transfer back to the pot and, since I have no whipping cream, add a bit more milk and bring to a boil.\n*It has the color of a pumpkin soup, and that's overwhelmingly thanks to the chickpeas. #carrotisjustasupportingrole",
+   "ingredients": "- 150g boiled chickpeas\n- 1/2 onion\n- 1/2 carrot\n- 10g butter\n- 100ml water\n- 250ml milk (200ml for simmering, 50ml at the end)",
+   "steps": "1. Sauté the onion in a pan with melted butter until translucent.\n2. Cut the carrot into half-moons and sauté together.\n3. Add the boiled chickpeas, pour in the water and 200ml of milk, and simmer for 2-3 minutes.\n4. Pour into a blender and blend.\n5. Transfer back to the pot and add the remaining 50ml milk, bringing it to a boil."
+  }
  },
  {
   "date": "2020-12-14",
@@ -85717,7 +86023,14 @@
    "https://images.how-about-breakfast.com/images/pre-60.jpg",
    "https://images.how-about-breakfast.com/images/pre-60_2.jpg"
   ],
-  "page_id": "보노보노-관자-키조개관자버터구이"
+  "page_id": "보노보노-관자-키조개관자버터구이",
+  "_en": {
+   "hash": "8ef0472a064d5cc32e775370e991f5cbf4519272c4104a5f8a25533434537c73",
+   "title": "Butter-Seared Scallops",
+   "intro": "20201214, “If you're looking for something, you mustn't lose your way. If you lose your way even once, you can never find it again. But it's okay to lose your way — because something else will turn up instead.” #Bonobono\nYear-end is coming and there's a lot left to wrap up. That's why this Monday feels especially heavy. On top of that, confirmed cases have topped a thousand a day, and we're on the brink of social distancing level 3. But, like Bonobono says, “something else (an alternative) will turn up.” As a small thank-you for the comfort and insight Bonobono gave me, I'm treating him to a breakfast of his all-time favorite item, the pen shell scallop. Oh wait, was that actually a regular scallop? Haha.\n- Score the scallops, season lightly with salt and pepper (no cooking wine on hand, so I skipped it), and let them sit for a moment.\n- Heat butter in a pan and lightly sear the scallops along with the prettiest green beans in the world over low heat, adding mushrooms and garlic to taste.\n- Plate and grate parmigiano over the top. In that instant, the breakfast's dignity explodes.",
+   "ingredients": "- 5 scallops (about 100g)\n- 50g green beans (10-12)\n- 2 button mushrooms\n- 2 cloves garlic\n- 10g butter\n- A pinch of salt\n- A little pepper\n- 10g parmigiano reggiano",
+   "steps": "1. Score the scallops and season lightly with salt and pepper, then let them sit for a moment.\n2. Heat butter in a pan and lightly sear the scallops, green beans, mushrooms, and garlic over low heat.\n3. Plate and grate parmigiano reggiano on top."
+  }
  },
  {
   "date": "2020-12-13",
@@ -85756,7 +86069,14 @@
    "https://images.how-about-breakfast.com/images/pre-61.jpg",
    "https://images.how-about-breakfast.com/images/pre-61_2.jpg"
   ],
-  "page_id": "최승자-마흔-첫눈"
+  "page_id": "최승자-마흔-첫눈",
+  "_en": {
+   "hash": "48d56221ec040e142e657a407a93e9b364c75b334dc584e96dbb222cc44964a1",
+   "title": "Gnocchi Salad",
+   "intro": "20201213,\nTurning thirty felt like standing at the edge of a steep cliff —\nas if every step from here on\nwould be an endless plunge down a sheer slope.\n\nBut my forties turned out to be a vast, open plain like a great dome of sky,\nboundless, stretching on and on,\nwith no walls or downhill slopes in sight —\nexcept that here and there are invisible panes of glass,\nwhere, if you're unlucky, you knock your head against them with a thud.\n\nAnd yet there is one single thing I believe in,\nand in these forties, every single day, that very axe I trust\ncomes down and cuts my own foot.\n\nHuman memory is selfish. A long time ago, I read this poem and believed that once I became “forty,” I would shed all the big and small struggles I was going through and stand, having mastered everything, upon that vast plain. Turns out I only remembered half of it. Having lived through it, I've found that even at forty, those “invisible panes of glass” still get in the way, and I still live knocking my head — or sometimes my little toe — against them in pain. So what's the one thing I believe in that might soothe that pain? Does it even exist?\n\nBoil the gnocchi in salted water, drain, and toss in olive oil. Blanch the tomato and king oyster mushroom in a pan with olive oil. Arrange the prettiest chicory in the world, red onion, and prosciutto, top with the prepared gnocchi, tomato, and king oyster mushroom, add pepper, then grate parmigiano cheese over it quietly, like the #firstsnow, piling up softly. Finish with a light drizzle of whole grain mustard, white wine vinegar, and olive oil dressing.\nThinking it over, I realize that what I believe in these days might just be breakfast (with myself).",
+   "ingredients": "- 150g gnocchi\n- A pinch of salt (for the boiling water)\n- 1/2 tomato\n- 50g king oyster mushroom\n- 40g chicory\n- 1/8 red onion\n- 2 slices prosciutto (20g)\n- 10g parmigiano reggiano\n- 2 tsp olive oil (1 tsp for the gnocchi, 1 tsp for the pan)\n- A little pepper\n- Dressing (1 tsp whole grain mustard, 1 tsp white wine vinegar, 2 tsp olive oil)",
+   "steps": "1. Boil the gnocchi in lightly salted water. Once they float, drain and toss in olive oil.\n2. In a pan with olive oil, lightly cook the tomato and king oyster mushroom.\n3. Arrange the chicory and red onion on a plate.\n4. Top with the prosciutto, gnocchi, tomato, and king oyster mushroom.\n5. Sprinkle with pepper and grate parmigiano reggiano over the top like a soft, quiet first snow.\n6. Drizzle lightly with the dressing made from whole grain mustard, white wine vinegar, and olive oil."
+  }
  },
  {
   "date": "2020-12-12",
@@ -85777,7 +86097,14 @@
   "raw": "20201212, 전해 오는 신화에서는 숲을 파괴하는 인간들에게 엄중한 교훈과 경고를 빠뜨리지 않았다. 인류의 이야기 중 가장 오래 되었다는 수메르의 길가메시 서사시는 신의 숲을 파괴하니 홍수가 닥쳤다는 내용이 나오고, 성경 창세기에는 생명의 나무를 건드린 인간이 에덴동산에서 추방된다. 그런데 숲과 나무를 건드려 낙원에서 인간이 추방된 신화는 우리의 처지이기도 하다. (김민식, 나무의 시간)\n\n아직 그 원인이 밝혀지지 않았지만, 코로나19는 삼림파괴로 보금자리를 빼앗긴 박쥐가 인간들과 컨택트하게 되면서 발생했을 가능성이 있다고 했다. 다른 한편으론 삼림파괴가 일종의 연쇄반응을 통해 극지방의 만년설을 녹이고 그 안에 잠들어 있던 과거의 바이러스가 인류의 생존을 지속적으로 위협할 것이라는 전망도 있다. 나무를 건드린 인간이 이 지구에서 추방될 날이 성큼 성큼 다가오고 있는 것인지도. \n\n오늘은 조용히, 천천히, 각자 냉장고 깊은 곳에 잠들어 있는, 냉동된 먹을거리나 찾아보자. #들깨가래떡 #조식",
   "pre_label": "D-62",
   "image": "https://images.how-about-breakfast.com/images/pre-62.jpg",
-  "page_id": "들깨가래떡-조식"
+  "page_id": "들깨가래떡-조식",
+  "_en": {
+   "hash": "3b62a5f61acbe3e49f53f0edf27592cf9d5b218998114877918176d9c0e0c5c4",
+   "title": "Perilla Garaetteok",
+   "intro": "20201212, Handed-down myths never fail to deliver stern lessons and warnings to humans who destroy forests. In the Epic of Gilgamesh, said to be humanity's oldest story, destroying the forest of the gods brings down a flood; in the Book of Genesis, the human who touches the Tree of Life is cast out of the Garden of Eden. And the myth of humans being banished from paradise for disturbing the forest and its trees is, in fact, our own situation too. (Kim Min-sik, The Time of Trees)\nThough the cause hasn't been confirmed, there's a theory that COVID-19 may have emerged when bats, driven from their habitats by deforestation, came into contact with humans. On the other hand, there's also a forecast that deforestation could trigger a kind of chain reaction, melting the polar ice caps and releasing ancient viruses that have slept within them, which could threaten humanity's survival for a long time to come. Perhaps the day when humans who've disturbed the trees get banished from this planet is drawing steadily closer.\nToday, let's quietly, slowly, dig through the depths of our own freezer for whatever frozen food is still lying there. #perillagaraetteok #breakfast",
+   "ingredients": "- 1 perilla garaetteok (rice cake)\n- 1 tbsp honey",
+   "steps": "1. Let the frozen perilla garaetteok thaw naturally by placing it in a rice cooker for about 10 minutes.\n2. Dip in honey and eat."
+  }
  },
  {
   "date": "2020-12-11",
@@ -85811,7 +86138,14 @@
    "https://images.how-about-breakfast.com/images/pre-63.jpg",
    "https://images.how-about-breakfast.com/images/pre-63_2.jpg"
   ],
-  "page_id": "가는날이장날-얌운센"
+  "page_id": "가는날이장날-얌운센",
+  "_en": {
+   "hash": "d22c620d5269f2e95226525003afdf354c80abca14b83689fecbbfba1f60c4a8",
+   "title": "Yum Woon Sen",
+   "intro": "20201211, I rushed to the store, breathless, arriving right before closing time to buy breakfast ingredients, only to find the one thing I actually needed was the one thing missing. At a large outdoor company event I'd put real effort into organizing, attended by hundreds of people, a fine-dust warning (not even just an advisory) went off out of nowhere on the very day, absurdly banning all outdoor activity.\nThe expression “the day you go is market day” (가는 날이 장날) describes an unexpected letdown — it comes from a story about someone who makes a big effort to visit a faraway friend, only to find that, as luck would have it, the village happens to be holding its market that very day, so the friend is out and about, and in the end the visitor can't meet the friend they came to see and has to turn back empty-handed. These days, though, people also use the phrase when things work out unexpectedly well, by sheer coincidence.\nHaving failed to buy the breakfast ingredients I'd planned and hastily throwing together yum woon sen instead turned out to be a case of “the day you go is market day” in its lucky-coincidence sense. At the very least, judging the mettle of a Thai restaurant by its yum woon sen is the precise palate of this breakfast diarist, who's eaten roughly a thousand bowls of yum woon sen.\nIn a bowl, add chopped celery, onion, and tomato, along with lightly blanched squid and shrimp. (I wanted to add scallion and ground pork too, but didn't have any, so I skipped them.)\nBlanch the glass noodles briefly in boiling water, drain, add to the bowl, then mix in fish sauce, lime juice, a little minced garlic, and peperoncino dressing and toss. Add a little peanuts and top with cilantro.\n*“Yam” (yam) means to toss or mix, and “woon sen” (unsen) means vermicelli, i.e., glass noodles made from mung bean starch. Substituting shirataki noodles for the vermicelli makes almost no difference in texture.",
+   "ingredients": "- 1 pack shirataki noodles (about 200g)\n- 1/2 squid body (80g)\n- 5 shrimp (80g)\n- 1/2 stalk celery\n- 1/4 onion\n- 1/2 tomato\n- 1 tbsp peanuts\n- A little cilantro\n- (Dressing) 1 tbsp fish sauce, 1 tbsp lime juice, 1/2 tsp minced garlic, a little peperoncino",
+   "steps": "1. Cut the celery, onion, and tomato and place in a bowl.\n2. Blanch the squid and shrimp briefly in boiling water, drain, and add to the bowl.\n3. Blanch the shirataki noodles briefly in boiling water, drain, and add to the bowl.\n4. Mix the fish sauce, lime juice, minced garlic, and peperoncino to make the dressing.\n5. Add the dressing and toss.\n6. Top with peanuts and cilantro."
+  }
  },
  {
   "date": "2020-12-10",
@@ -85844,7 +86178,14 @@
    "https://images.how-about-breakfast.com/images/pre-64.jpg",
    "https://images.how-about-breakfast.com/images/pre-64_2.jpg"
   ],
-  "page_id": "직장인뫼비우스의띠-새우메밀국수샐러드-메밀국수"
+  "page_id": "직장인뫼비우스의띠-새우메밀국수샐러드-메밀국수",
+  "_en": {
+   "hash": "b21316e5813e671bebdd210cf8979b3b44f069b5f846156e12c97cffca9c62e9",
+   "title": "Shrimp Soba Noodle Salad",
+   "intro": "20201210, 1) “Just ask if you don't know” → 2) you ask → 3) “You still don't know that?” → 4) you stop asking → back to 1\n1) “Why do you always need to be told what to do?” → 2) you act on your own → 3) “Why would you just decide that on your own?” → 4) you go back to doing only what you're told → back to 1\nThis is a story that circulates under the name “the office worker's Möbius strip” (#officeworkermobiusstrip) — a thought I had after seeing eager new hires at work the other day. Fellow seniors, life is a string of trial and error — let's not do this to them.\nThe world of breakfast is the same — it usually takes at least three rounds of trial and error before the taste and presentation come together satisfactorily. Today marks round two, shrimp soba noodle salad, and I think it'll come together better next time. Boil the soba noodles, drain, rinse in cold water, and toss with a little olive oil and salt to prep them. Heat olive oil in a pan, blanch the shrimp seasoned with salt and pepper, then shave the cucumber thinly with a peeler and wrap it snugly around the shrimp before placing it on top of the soba noodles. Drizzle with an olive oil, white wine vinegar, and whole grain mustard dressing before eating.",
+   "ingredients": "- 80g soba noodles (dried)\n- 1 tsp olive oil (for tossing the noodles)\n- A pinch of salt (for the noodles)\n- 6 cleaned shrimp (about 100g)\n- 1 tsp olive oil (for searing the shrimp)\n- A pinch of salt, a little pepper (for the shrimp)\n- 1/2 cucumber (about 100g)\n- 1/2 tbsp olive oil (for the dressing)\n- 1 tsp white wine vinegar (for the dressing)\n- 1 tsp whole grain mustard (for the dressing)",
+   "steps": "1. Boil the soba noodles in boiling water, drain, rinse in cold water, and drain again. Toss with 1 tsp olive oil and a pinch of salt to prep.\n2. Heat 1 tsp olive oil in a pan and cook the salt-and-pepper-seasoned shrimp over medium heat, 1-2 minutes per side.\n3. Shave the cucumber into long, thin strips with a peeler.\n4. Plate the soba noodles, wrap the shrimp snugly in the cucumber strips, and place on top of the noodles.\n5. Mix the olive oil, white wine vinegar, and whole grain mustard and drizzle over before eating."
+  }
  },
  {
   "date": "2020-12-09",
@@ -85881,7 +86222,14 @@
    "https://images.how-about-breakfast.com/images/pre-65.jpg",
    "https://images.how-about-breakfast.com/images/pre-65_2.jpg"
   ],
-  "page_id": "호불호-호불호조식-직장인"
+  "page_id": "호불호-호불호조식-직장인",
+  "_en": {
+   "hash": "8d3f22292907335a04aca5e68186bd945bfc50d92deadfde6f9d29191a8a11b3",
+   "title": "Celery Cucumber Salad",
+   "intro": "20201209, Level 1: what do the following drinks have in common? Maccol, Dejawa, Sool's Nun (Pine Needle Soda), Dr Pepper, Danish Milk's Mint Latte, Mint Chocolate Milk\nLevel 2: what do the following vegetables have in common? Cucumber, cilantro, eggplant, celery\nLevel 3: what do the following foods have in common? Ox blood soup (seonjitguk), lamb, silkworm pupae, oysters, skate\nAnswer: foods where #lovehateextremes split people into fiercely opposing camps\nWithout really meaning to, today ended up being a #lovehatebreakfast. Slice the celery with a knife and the cucumber with a mandoline, both thin. Top with mayonnaise and sprouts. Finish with a dressing of white wine vinegar, pepper, and a little salt.\nIt would have been perfect if I'd topped it with chopped cilantro instead of the sprouts",
+   "ingredients": "- 1 stalk celery (about 60g)\n- 1/2 cucumber (about 100g)\n- 1 tbsp mayonnaise\n- A handful of sprouts (about 20g)\n- 1 tsp white wine vinegar\n- A little pepper\n- A little salt",
+   "steps": "1. Slice the celery with a knife and the cucumber with a mandoline, both thin.\n2. Plate, top with mayonnaise, then add the sprouts.\n3. Finish with a drizzle of white wine vinegar, pepper, and a little salt."
+  }
  },
  {
   "date": "2020-12-08",
