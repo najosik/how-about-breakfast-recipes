@@ -38650,7 +38650,7 @@
   "weather": "0도/대체로 맑음, 20분/운동(T)",
   "failed": false,
   "calories": null,
-  "title": "넷플릭스 나디야의초간단레시피 라즈베리크림치즈크로와상",
+  "title": "라즈베리 크림치즈 크로와상",
   "credit": null,
   "hashtags": [
    "나디야의초간단레시피",
@@ -38662,8 +38662,8 @@
    "조식다이어리"
   ],
   "intro": "20231218, #조식다이어리 925, 0도/대체로 맑음, 20분/운동(T) \n신선한(?) 냉동 라즈베리와 리코타 치즈를 섞어 속을 채우고 오븐에 구워 아주 바삭바삭한 크로와상🥐\n라즈베리, 우리나라에 있는 산딸기의 멀지 않은 친척이다. 이 필링은 먹어보니 생각보다 달지 않아서 설탕을 더 넣어야 했나 싶었는데 라즈베리는 원래 단맛보다 신맛이 많이 나는 과일이라고 한다. 새콤>달콤 한 맛이다. \n리코타 치즈 150g(한 통), 설탕 1, 바닐라 에센스 살짝, 라즈베리 한 컵 넣고 골고루 섞는다. 컬러가 정말 매력적이다. 중력분 1T, 계란 1/2개 넣고 좀 더 섞어서 필링을 만든다. \n시판 크로와상 반으로 갈라 머핀틀에 (밀어)넣고 만들어 놓은 필링으로 속을 채운다. 180도 오븐에 10분 굽는다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 시판 크로와상 3개\n- 리코타치즈 150g\n- 라즈베리 1컵\n- 설탕 1T\n- 바닐라 에센스 살짝\n- 중력분 1T\n- 계란 1/2개",
+  "steps": "1. 오븐을 180도로 예열한다.\n2. 리코타치즈, 설탕, 바닐라 에센스, 라즈베리를 골고루 섞는다.\n3. 중력분과 계란 1/2개를 넣고 좀 더 섞어 필링을 만든다.\n4. 크로와상을 반으로 갈라 머핀틀에 밀어 넣는다.\n5. 필링을 크로와상 속에 채운다.\n6. 180도 오븐에서 10분 굽는다.",
   "raw": "20231218, #조식다이어리 925, 0도/대체로 맑음, 20분/운동(T) \n\n신선한(?) 냉동 라즈베리와 리코타 치즈를 섞어 속을 채우고 오븐에 구워 아주 바삭바삭한 크로와상🥐\n\n라즈베리, 우리나라에 있는 산딸기의 멀지 않은 친척이다. 이 필링은 먹어보니 생각보다 달지 않아서 설탕을 더 넣어야 했나 싶었는데 라즈베리는 원래 단맛보다 신맛이 많이 나는 과일이라고 한다. 새콤>달콤 한 맛이다. \n\n리코타 치즈 150g(한 통), 설탕 1, 바닐라 에센스 살짝, 라즈베리 한 컵 넣고 골고루 섞는다. 컬러가 정말 매력적이다. 중력분 1T, 계란 1/2개 넣고 좀 더 섞어서 필링을 만든다. \n시판 크로와상 반으로 갈라 머핀틀에 (밀어)넣고 만들어 놓은 필링으로 속을 채운다. 180도 오븐에 10분 굽는다. \n\n#넷플릭스 #나디야의초간단레시피\n\n#조식 #레시피 #미라클모닝 #라즈베리크림치즈크로와상",
   "image": "https://images.how-about-breakfast.com/images/925.jpg",
   "gallery": [
@@ -38672,13 +38672,6 @@
    "https://images.how-about-breakfast.com/images/925_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/925.mp4",
-  "_en": {
-   "hash": "27dea5c95c430aa1230773df8ed895393652beafe41a809297621a166da31086",
-   "title": "Raspberry Cream Cheese Croissant (Nadiya's Quick Recipes, Netflix)",
-   "intro": "20231218, #breakfastdiary 925, 0°C/mostly clear, 20 min/workout (T) \nCroissants filled with fresh(?) frozen raspberries mixed with ricotta and baked until wonderfully crisp 🥐\nRaspberries are a not-too-distant cousin of our native wild raspberries. This filling turned out less sweet than I expected — I almost wondered if I should've added more sugar — but apparently raspberries are naturally more tart than sweet to begin with. It's a tart-more-than-sweet kind of flavor. \nMix 150g ricotta cheese (one whole tub), 1 sugar, a splash of vanilla extract, and a cup of raspberries until evenly combined. The color is genuinely gorgeous. Add 1T all-purpose flour and half an egg, mix a bit more, and the filling is done. \nSplit store-bought croissants in half, press them into a muffin tin, and fill with the prepared filling. Bake for 10 minutes in a 180°C oven.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "넷플릭스-나디야의초간단레시피-라즈베리크림치즈크로와상"
  },
  {
