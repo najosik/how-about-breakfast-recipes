@@ -25678,7 +25678,7 @@
   "weather": "-6도/대체로 흐림, 20분/운동(M)",
   "failed": false,
   "calories": null,
-  "title": "연근버섯샐러드 연근",
+  "title": "연근버섯샐러드",
   "credit": "@hakkousyokudaigaku",
   "hashtags": [
    "레시피",
@@ -25689,8 +25689,8 @@
    "조식다이어리"
   ],
   "intro": "20241217 #조식다이어리 1261, -6도/대체로 흐림, 20분/운동(M)\n껍질에 영양소가 많기 때문에 고구마, 당근 등의 뿌리채소는 가능하다면 껍질째 먹는 게 좋다. 연근도 껍질째 먹으면 풍부한 폴리페놀과 비타민C를 섭취할 수 있다. 게다가 연근은 팬에 살짝 구우면 아삭아삭한 식감이 아주 일품이다. \n온라인에서 타임이나 딜, 민트 같은 허브를 1천 원~2천 원 정도 주면 살 수 있는데 샐러드나 구이에 살짝 곁들이면 일단 풍미도 28,000퍼센트 올라갈 뿐더러 매우 있어빌리티해 진다. \n타임을 결들여서 풍미가 배가된 #연근버섯샐러드",
-  "ingredients": "연근, 표고버섯 적당히 (드레싱) 소금 1t, 간장 2t, 화이트와인 비니거 2t, 올리브오일 2T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 흐르는 물에 연근 씻어서 반달 모양으로 썬다.\n2. 표고버섯은 먼지 털어낸 후 대는 잘라내고 갓은 길게 썬다.\n3. 달군 팬에 오일 두르고 연근 볶다가 약불로 줄이고 버섯 넣은 후 뒤섞뒤섞 잠시 뚜껑 닫고 그대로 둔다. \n4. 접시에 연근과 버섯 담고 드레싱을 얹은 후 다진 타임 얹는다. \n\nInspired by @hakkousyokudaigaku\n\n#조식 #레시피 #미라클모닝 #연근",
-  "steps": null,
+  "ingredients": "- 연근과 표고버섯 적당히 \n- 드레싱(소금 1t, 간장 2t, 화이트와인 비니거 2t, 올리브오일 2T, 홀그레인 머스타드 1t)\n",
+  "steps": "1. 흐르는 물에 연근 씻어서 반달 모양으로 썬다.\n2. 표고버섯은 먼지 털어낸 후 대는 잘라내고 갓은 길게 썬다.\n3. 달군 팬에 오일 두르고 연근 볶다가 약불로 줄이고 버섯 넣은 후 뒤섞뒤섞 잠시 뚜껑 닫고 그대로 둔다. \n4. 접시에 연근과 버섯 담고 드레싱을 얹은 후 다진 타임 얹는다. ",
   "raw": "20241217 #조식다이어리 1261, -6도/대체로 흐림, 20분/운동(M)\n\n껍질에 영양소가 많기 때문에 고구마, 당근 등의 뿌리채소는 가능하다면 껍질째 먹는 게 좋다. 연근도 껍질째 먹으면 풍부한 폴리페놀과 비타민C를 섭취할 수 있다. 게다가 연근은 팬에 살짝 구우면 아삭아삭한 식감이 아주 일품이다. \n온라인에서 타임이나 딜, 민트 같은 허브를 1천 원~2천 원 정도 주면 살 수 있는데 샐러드나 구이에 살짝 곁들이면 일단 풍미도 28,000퍼센트 올라갈 뿐더러 매우 있어빌리티해 진다. \n\n타임을 결들여서 풍미가 배가된 #연근버섯샐러드\n\n👉재료는\n연근, 표고버섯 적당히 (드레싱) 소금 1t, 간장 2t, 화이트와인 비니거 2t, 올리브오일 2T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 흐르는 물에 연근 씻어서 반달 모양으로 썬다.\n2. 표고버섯은 먼지 털어낸 후 대는 잘라내고 갓은 길게 썬다.\n3. 달군 팬에 오일 두르고 연근 볶다가 약불로 줄이고 버섯 넣은 후 뒤섞뒤섞 잠시 뚜껑 닫고 그대로 둔다. \n4. 접시에 연근과 버섯 담고 드레싱을 얹은 후 다진 타임 얹는다. \n\nInspired by @hakkousyokudaigaku\n\n#조식 #레시피 #미라클모닝 #연근",
   "image": "https://images.how-about-breakfast.com/images/1261.jpg",
   "gallery": [
@@ -25700,13 +25700,6 @@
    "https://images.how-about-breakfast.com/images/1261_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1261.mp4",
-  "_en": {
-   "hash": "a762d950eb4d64bbb3a4c9a682dc9572b70a480ff00995dc4a25156c096d127f",
-   "title": "Lotus Root and Mushroom Salad, Lotus Root",
-   "intro": "20241217 #breakfastdiary 1261, -6°C/mostly cloudy, 20min/exercise(M)\nRoot vegetables like sweet potato and carrot have a lot of nutrients in the skin, so it's best to eat them unpeeled whenever possible. Lotus root is the same — eating it with the skin on gives you plenty of polyphenols and vitamin C. Plus, when you lightly pan-sear lotus root, the crunchy texture is just fantastic. \nYou can buy herbs like thyme, dill, or mint online for around 1,000-2,000 won, and a little sprinkled on a salad or roast bumps up the flavor by like 28,000 percent, and makes the dish look way more put-together. \n#lotusrootandmushroomsalad with double the flavor thanks to thyme",
-   "ingredients": "Lotus root, shiitake mushrooms, as much as you like (dressing) 1t salt, 2t soy sauce, 2t white wine vinegar, 2T olive oil, 1t whole grain mustard\n\n👉Like this\n1. Rinse the lotus root under running water and cut into half-moon shapes.\n2. Dust off the shiitake mushrooms, cut off the stems, and slice the caps into long strips.\n3. Heat a pan with oil, sauté the lotus root, lower to a simmer, add the mushrooms, toss toss, close the lid and leave it be for a moment.\n4. Plate the lotus root and mushrooms, drizzle the dressing on top, then sprinkle minced thyme.\n\nInspired by @hakkousyokudaigaku\n\n#breakfast #recipe #miraclemorning #lotusroot",
-   "steps": ""
-  },
   "page_id": "연근버섯샐러드-연근"
  },
  {
