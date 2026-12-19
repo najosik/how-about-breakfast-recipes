@@ -67532,7 +67532,7 @@
   "weather": "-2도/맑음, 39분/운동",
   "failed": false,
   "calories": null,
-  "title": "미트볼스파게티 모닝리추얼 모닝루틴",
+  "title": "미트볼 스파게티",
   "credit": null,
   "hashtags": [
    "Bonjour",
@@ -67561,21 +67561,14 @@
    "홈쿡"
   ],
   "intro": "20211219, #조식다이어리 300, -2도/맑음, 39분/운동\n끓는 물에 파스타를 삶는다.\n어제 만들어 둔 비욘드미트 미트볼을 토마토 소스에 넣어 데운다. \n플레이팅하고 파마산 치즈, 파슬리 #미트볼스파게티",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 스파게티 100g\n- 어제 만든 비욘드미트 미트볼 약 100g(4~5개)\n- 토마토소스 120g\n- 파마산치즈 10g\n- 다진 파슬리 약간\n- 소금 약간 (면 삶는 물용)",
+  "steps": "1. 소금을 약하게 넣은 끓는 물에 스파게티를 포장지 시간대로 삶는다. 면수 2T는 남긴다.\n2. 팬이나 냄비에 토마토소스와 미트볼을 넣고 약불에서 5분 데운다. 속까지 따뜻해져야 한다.\n3. 삶은 면을 접시에 담고 미트볼과 소스를 올린다.\n4. 파마산치즈와 파슬리를 뿌린다.",
   "raw": "20211219, #조식다이어리 300, -2도/맑음, 39분/운동\n\n끓는 물에 파스타를 삶는다.\n어제 만들어 둔 비욘드미트 미트볼을 토마토 소스에 넣어 데운다. \n플레이팅하고 파마산 치즈, 파슬리 #미트볼스파게티\n\n#Bonjour\n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #파스타 #스파게티 #미트볼 ##파마산치즈 #파슬리 \n#breakfast #pasta #spaghetti #meatball #beyondmeat #parmigianoreggiano ",
   "image": "https://images.how-about-breakfast.com/images/300.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/300.jpg",
    "https://images.how-about-breakfast.com/images/300_2.jpg"
   ],
-  "_en": {
-   "hash": "20670a7ba16a4973dc4297f69aec5165c59d69f927a12fab0348385cc17c1e1f",
-   "title": "Meatball Spaghetti Morning Ritual Morning Routine",
-   "intro": "20211219, #breakfastdiary 300, -2°C/clear, 39 min/exercise\nBoil pasta in water.\nWarm up yesterday's Beyond Meat meatballs in tomato sauce.\nPlate it up and finish with parmesan cheese and parsley. #meatballspaghetti",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "미트볼스파게티-모닝리추얼-모닝루틴"
  },
  {
