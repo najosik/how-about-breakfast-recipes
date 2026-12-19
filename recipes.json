@@ -25557,7 +25557,7 @@
   "weather": "-1도/흐림, 20분/운동(M)",
   "failed": false,
   "calories": null,
-  "title": "배샐러드 배",
+  "title": "렌틸콩을 곁들인 배 샐러드",
   "credit": "@raymcvinnie",
   "hashtags": [
    "레시피",
@@ -25568,8 +25568,8 @@
    "조식다이어리"
   ],
   "intro": "20241220 #조식다이어리 1264, -1도/흐림, 20분/운동(M) \n오리지널 레시피는 우리 배보다 무르고 단맛이 덜한 서양배를 사용하는데 이 과정을 통해서 서양배의 (시고 떫고 기타 등등) 맛이 보완된다. \n반면 우리 배를 와인에 졸이면 단맛은 줄어들고 신맛이 늘어나며 특유의 아삭함은 종적을 감춘다. \n아마 배를 와인에 졸이지 않고 넣었더라면 다른 채소들과 어울리지 못하고, 먹는 내내 독야청청 단맛과 아삭함을 뽐내고 있었을 것이다. \n조식에도 인생에도 밸런스가 필요하다는 생각을 한다. \n카이피라, 렌틸콩과 호두를 곁들인 #배샐러드",
-  "ingredients": "배 1개, 렌틸콩 1컵, 카이피라, 호두 (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 소금, 후추\n\n👉이렇게\n1. 껍질 벗긴 배는 길쭉하게 썰어 화이트 와인 2컵 붓고 와인이 증발될 때까지 10분 정도 졸이고 식힌다. \n2. 렌틸콩과 물은 1:3, 물이 끓으면 약불에서 15분 정도 더 삶는다. \n3. 접시에 카이피라 담고 렌틸, 조리한 배와 호두 담고 드레싱 골고루 얹는다. \n\nInspired by @raymcvinnie\n\n#조식 #레시피 #미라클모닝 #배",
-  "steps": null,
+  "ingredients": "- 배 1개 \n- 렌틸콩 1컵 \n- 카이피라 조금\n- 호두 조금\n- 드레싱(올리브오일 3T, 화이트와인 비니거 1T, 소금과 후추 한 꼬집)",
+  "steps": "1. 껍질 벗긴 배는 길쭉하게 썰어 화이트 와인 2컵 붓고 와인이 증발될 때까지 10분 정도 졸이고 식힌다. \n2. 렌틸콩과 물은 1:3, 물이 끓으면 약불에서 15분 정도 더 삶는다. \n3. 접시에 카이피라 담고 렌틸, 조리한 배와 호두 담고 드레싱 골고루 얹는다. ",
   "raw": "20241220 #조식다이어리 1264, -1도/흐림, 20분/운동(M) \n\n오리지널 레시피는 우리 배보다 무르고 단맛이 덜한 서양배를 사용하는데 이 과정을 통해서 서양배의 (시고 떫고 기타 등등) 맛이 보완된다. \n반면 우리 배를 와인에 졸이면 단맛은 줄어들고 신맛이 늘어나며 특유의 아삭함은 종적을 감춘다. \n아마 배를 와인에 졸이지 않고 넣었더라면 다른 채소들과 어울리지 못하고, 먹는 내내 독야청청 단맛과 아삭함을 뽐내고 있었을 것이다. \n조식에도 인생에도 밸런스가 필요하다는 생각을 한다. \n\n카이피라, 렌틸콩과 호두를 곁들인 #배샐러드\n\n👉재료는\n배 1개, 렌틸콩 1컵, 카이피라, 호두 (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 소금, 후추\n\n👉이렇게\n1. 껍질 벗긴 배는 길쭉하게 썰어 화이트 와인 2컵 붓고 와인이 증발될 때까지 10분 정도 졸이고 식힌다. \n2. 렌틸콩과 물은 1:3, 물이 끓으면 약불에서 15분 정도 더 삶는다. \n3. 접시에 카이피라 담고 렌틸, 조리한 배와 호두 담고 드레싱 골고루 얹는다. \n\nInspired by @raymcvinnie\n\n#조식 #레시피 #미라클모닝 #배",
   "image": "https://images.how-about-breakfast.com/images/1264.jpg",
   "gallery": [
@@ -25579,13 +25579,6 @@
    "https://images.how-about-breakfast.com/images/1264_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1264.mp4",
-  "_en": {
-   "hash": "29f65d357a538abc5e88530f79cd53475ccc2722c1d38f3da956665313196ed0",
-   "title": "Pear Salad Pear",
-   "intro": "20241220 #breakfastdiary 1264, -1°C/cloudy, 20min/exercise(M)\nThe original recipe uses European pears, which are softer and less sweet than our Korean pears, and through the poaching process the (sour, astringent, etc.) flavors of the European pear get rounded out. \nOn the other hand, when you poach a Korean pear in wine, the sweetness decreases, the sourness increases, and its signature crispness disappears entirely. \nIf the pear hadn't been poached in wine, it probably wouldn't have blended with the other vegetables, and would have gone on flaunting its own sweetness and crunch the whole time you ate it, standing apart from everything else. \nI think both breakfast and life need balance. \n#pearsalad with caipira lettuce, lentils and walnuts",
-   "ingredients": "1 pear, 1 cup lentils, caipira lettuce, walnuts (dressing) 3T olive oil, 1T white wine vinegar, salt, pepper\n\n👉Like this\n1. Peel the pear and cut into long strips, pour in 2 cups white wine and poach for about 10 minutes until the wine evaporates, then cool.\n2. Lentils to water ratio 1:3 — once the water boils, simmer another 15 minutes on low heat.\n3. Lay caipira lettuce on a plate, add the lentils, cooked pear and walnuts, and drizzle the dressing evenly.\n\nInspired by @raymcvinnie\n\n#breakfast #recipe #miraclemorning #pear",
-   "steps": ""
-  },
   "page_id": "배샐러드-배"
  },
  {
