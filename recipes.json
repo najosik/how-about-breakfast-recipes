@@ -67606,7 +67606,7 @@
   "weather": "-3도/한때흐림",
   "failed": false,
   "calories": null,
-  "title": "셀러리액구이 모닝리추얼 모닝루틴",
+  "title": "셀러리액 구이",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -67635,21 +67635,14 @@
    "홈쿡"
   ],
   "intro": "20211218, #조식다이어리 299, -3도/한때흐림\n세상에서 제일 예쁜 셀러리액의 윗부분을 자르고 전자렌지에 3분 정도 돌린 후 속을 파낸다. \n비욘드미트에 토마토, 파프리카, 소금소금, 후추후추후추후추 쒜낏, 셀러리액의 속을 채운다. \n올리브오일을 두르고 180도 오븐에 30분, 파마산 치즈로 마무리 #셀러리액구이\n셀러리액, 기원전 800년 호메로스의 오디세이에서 ‘셀리논Selinon’이란 이름으로 언급된, 오랜 역사를 지닌 식재료",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 셀러리액 1개(약 300g)\n- 비욘드미트 100g\n- 토마토 1개\n- 파프리카 1/2개\n- 올리브오일 1T\n- 파마산치즈 10g\n- 소금 1/4t\n- 후추 넉넉히",
+  "steps": "1. 셀러리액을 솔로 문질러 씻고 윗부분을 1~2cm 잘라 뚜껑으로 둔다.\n2. 전자레인지에 3분 돌린다.\n3. 살짝 식으면 숟가락으로 속을 파낸다. 벽은 1.5cm 정도 남긴다.\n4. 파낸 속, 토마토, 파프리카는 잘게 다진다.\n5. 볼에 비욘드미트, 다진 재료, 소금, 후추를 넣고 섞는다.\n6. 셀러리액 속에 채운다.\n7. 올리브오일을 두르고 180도 오븐에서 30분 굽는다.\n8. 파마산치즈를 올려 마무리한다.",
   "raw": "20211218, #조식다이어리 299, -3도/한때흐림\n\n세상에서 제일 예쁜 셀러리액의 윗부분을 자르고 전자렌지에 3분 정도 돌린 후 속을 파낸다. \n비욘드미트에 토마토, 파프리카, 소금소금, 후추후추후추후추 쒜낏, 셀러리액의 속을 채운다. \n올리브오일을 두르고 180도 오븐에 30분, 파마산 치즈로 마무리 #셀러리액구이\n\n셀러리액, 기원전 800년 호메로스의 오디세이에서 ‘셀리논Selinon’이란 이름으로 언급된, 오랜 역사를 지닌 식재료\n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #셀러리액 #비욘드미트 #토마토 #자색양파 #파프리카\n#breakfast #salad #tomato #paprika #celeriac #parmigianoreggiano ",
   "image": "https://images.how-about-breakfast.com/images/299.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/299.jpg",
    "https://images.how-about-breakfast.com/images/299_2.jpg"
   ],
-  "_en": {
-   "hash": "3f6bb19f87b5c0f6bd97ccab0dac4f05d47a574d4188c4f4617f8314bde9a0de",
-   "title": "Stuffed Roasted Celeriac",
-   "intro": "20211218 #breakfastdiary 299, -3°C/partly cloudy\nSlice off the top of the prettiest celery root in the world and microwave it for about 3 minutes, then scoop out the inside.\nMix Beyond Meat with tomato, paprika, salt, salt, and pepper, pepper, pepper, pepper, give it a good toss, and stuff it into the celery root.\nDrizzle with olive oil, bake at 180°C for 30 minutes, and finish with parmesan cheese. #roastedceleryroot\nCelery root — a food with a long history, mentioned as far back as 800 BC in Homer's Odyssey under the name 'Selinon.'",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "셀러리액구이-모닝리추얼-모닝루틴"
  },
  {
