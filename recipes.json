@@ -38607,7 +38607,7 @@
   "weather": "-7도/부분적으로 흐림",
   "failed": false,
   "calories": null,
-  "title": "양파수프 양파",
+  "title": "양파수프",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38618,8 +38618,8 @@
    "조식다이어리"
   ],
   "intro": "20231219, #조식다이어리 926, -7도/부분적으로 흐림\n고객충성도로 KPI를 잡던 시대는 끝났다. 정말? \n양파 2개 썰어 버터 두른 팬에 볶는다. 소금 조금 넣고 볶는다. 볶는다. 잠깐 한눈 팔면 탄다. \n냄비로 옮겨서 와인 붓고 살짝 데쳐서 알콜만 날린다. \n물 붓고 치킨스톡 1T 넣고 팔팔 끓인다. \n팟에 담고 빵 두 조각, 파마산 치즈 잔뜩 올리고 (에프, 오븐 잠깐 망설이다가) 토치로 🔥",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 양파 2개\n- 버터 20g\n- 소금 1/4t\n- 화이트와인 100ml\n- 물 500ml\n- 치킨스톡 1T\n- 사워도우 2조각\n- 파마산치즈 30g",
+  "steps": "1. 양파 2개를 채 썬다.\n2. 버터를 녹인 팬에 양파와 소금을 넣고 중약불에서 갈색이 될 때까지 20~30분 볶는다. 잠깐 한눈팔면 타니 계속 저어 준다.\n3. 냄비로 옮겨 와인을 붓고 살짝 끓여 알코올을 날린다.\n4. 물과 치킨스톡을 넣고 팔팔 끓인다.\n5. 팟에 담고 빵 두 조각을 올린 뒤 파마산치즈를 잔뜩 올린다.\n6. 토치로 치즈가 노릇해질 때까지 그을린다.",
   "raw": "20231219, #조식다이어리 926, -7도/부분적으로 흐림\n\n고객충성도로 KPI를 잡던 시대는 끝났다. 정말? \n\n#양파수프\n\n양파 2개 썰어 버터 두른 팬에 볶는다. 소금 조금 넣고 볶는다. 볶는다. 잠깐 한눈 팔면 탄다. \n냄비로 옮겨서 와인 붓고 살짝 데쳐서 알콜만 날린다. \n물 붓고 치킨스톡 1T 넣고 팔팔 끓인다. \n팟에 담고 빵 두 조각, 파마산 치즈 잔뜩 올리고 (에프, 오븐 잠깐 망설이다가) 토치로 🔥\n\n#조식 #레시피 #미라클모닝 #양파",
   "image": "https://images.how-about-breakfast.com/images/926.jpg",
   "gallery": [
@@ -38627,13 +38627,6 @@
    "https://images.how-about-breakfast.com/images/926_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/926.mp4",
-  "_en": {
-   "hash": "7e78b3c26a2d3301b7699535862101ee6806991ffb292b90cdd1c780c087d167",
-   "title": "Onion Soup",
-   "intro": "20231219, #breakfastdiary 926, -7°C/partly cloudy\nThe days of setting KPIs around customer loyalty are over. Are they, really? \nSlice 2 onions and sauté in a buttered pan. Add a little salt and keep sautéing. And sautéing. Look away for a second and it burns. \nTransfer to a pot, pour in wine, and simmer briefly just to cook off the alcohol. \nAdd water and 1T chicken stock, and bring to a rolling boil. \nLadle into a pot, top with two slices of bread and a generous heap of parmesan, and (after a moment's hesitation between the air fryer and the oven) torch it 🔥",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "양파수프-양파-2"
  },
  {
