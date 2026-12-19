@@ -38695,7 +38695,7 @@
   "weather": "-9도/대체로 맑음, 20분/운동(Y)",
   "failed": false,
   "calories": null,
-  "title": "구포간장국수 간장국수",
+  "title": "간장비빔국수",
   "credit": null,
   "hashtags": [
    "간장국수",
@@ -38706,8 +38706,8 @@
    "조식다이어리"
   ],
   "intro": "20231217, #조식다이어리 924, -9도/대체로 맑음, 20분/운동(Y) \n부산의 구포 시장에서 유래한 구포 국수, 구포의 명물이므로 한 곳에서 독점할 수 없다는 법원의 판결 이후 부산에서 생산되는 거의 모든 국수엔 구포 국수라는 브랜드가 사용된다. 사례가 똑같진 않지만 김밥천국 같은 경우다. \n간장 4, 참기름 2, 설탕 2, 다진마늘 0.5 넣고 잘 섞어서 드레싱을 만든다. \n끓는 물에 국수 삶고 찬물에 잘 헹군다. 국수를 그릇에 담고 노른자, 다진 실파, 참깨, 드레싱 두른다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 소면 200g\n- 계란 노른자 2개\n- 다진 실파 2T\n- 참깨 1t\n- 드레싱(간장 4T, 참기름 2T, 설탕 2T, 다진마늘 0.5T)",
+  "steps": "1. 간장, 참기름, 설탕, 다진마늘을 설탕이 녹을 때까지 잘 섞어 드레싱을 만든다.\n2. 끓는 물에 소면을 삶는다.\n3. 찬물에 비벼 가며 헹궈 전분기를 빼고 물기를 꼼꼼히 뺀다.\n4. 국수를 그릇에 담고 노른자, 다진 실파, 참깨를 올린다.\n5. 드레싱을 두른다.",
   "raw": "20231217, #조식다이어리 924, -9도/대체로 맑음, 20분/운동(Y) \n\n부산의 구포 시장에서 유래한 구포 국수, 구포의 명물이므로 한 곳에서 독점할 수 없다는 법원의 판결 이후 부산에서 생산되는 거의 모든 국수엔 구포 국수라는 브랜드가 사용된다. 사례가 똑같진 않지만 김밥천국 같은 경우다. \n\n#구포간장국수\n\n간장 4, 참기름 2, 설탕 2, 다진마늘 0.5 넣고 잘 섞어서 드레싱을 만든다. \n끓는 물에 국수 삶고 찬물에 잘 헹군다. 국수를 그릇에 담고 노른자, 다진 실파, 참깨, 드레싱 두른다. \n\n#조식 #레시피 #미라클모닝 #간장국수",
   "image": "https://images.how-about-breakfast.com/images/924.jpg",
   "gallery": [
@@ -38716,13 +38716,6 @@
    "https://images.how-about-breakfast.com/images/924_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/924.mp4",
-  "_en": {
-   "hash": "82156bf793b11bda54258a7569cdaf872a2636876dc42329ed957b7299b87162",
-   "title": "Gupo Soy Sauce Noodles",
-   "intro": "20231217, #breakfastdiary 924, -9°C/mostly clear, 20 min/workout (Y) \nGupo noodles originated in Busan's Gupo Market, and after a court ruled that no single business could monopolize a name that's essentially a local specialty, almost every noodle maker in Busan started using the 'Gupo noodles' name. Not quite the same story, but it reminds me a bit of how 'Kimbap Heaven' became a generic name too. \nMix 4 soy sauce, 2 sesame oil, 2 sugar, and 0.5 minced garlic well to make a dressing. \nBoil the noodles and rinse thoroughly in cold water. Plate the noodles, top with an egg yolk, chopped chives, sesame seeds, and drizzle with the dressing.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "구포간장국수-간장국수"
  },
  {
