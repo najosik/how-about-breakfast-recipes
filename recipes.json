@@ -50499,7 +50499,7 @@
   "weather": "-3도/눈, 11분/운동",
   "failed": false,
   "calories": null,
-  "title": "당근라페 당근 셀러리",
+  "title": "당근라페",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50517,8 +50517,8 @@
    "조식다이어리"
   ],
   "intro": "20221221, #조식다이어리 630, -3도/눈, 11분/운동\n한참을 울고 체중계에 올라가도 몸무게는 그대로였다\n(신철규, 바벨) \n그래서 혹은 이런저런 이유로 체중계에 올라간지 꽤 됐다. \n당근을 채 썰고 셀러리 잎과 그린올리브를 곁들인다. 후추후추, 비네그레트 드레싱 #당근라페",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 당근 1개(약 150g)\n- 셀러리 잎 약간\n- 그린올리브 6알\n- 후추 넉넉히\n- 드레싱(올리브오일 1T, 화이트와인 비니거 1t, 꿀 1t, 소금 한 꼬집)",
+  "steps": "1. 당근은 껍질을 벗기고 가늘게 채 썬다.\n2. 올리브오일, 화이트와인 비니거, 꿀, 소금을 섞어 비네그레트 드레싱을 만든다.\n3. 당근에 드레싱을 넣고 버무려 10분 둔다.\n4. 그린올리브는 동그랗게 썰고 셀러리 잎은 한 입 크기로 뜯는다.\n5. 접시에 당근을 담고 셀러리 잎과 올리브를 곁들인다.\n6. 후추를 듬뿍 갈아 올린다.",
   "raw": "20221221, #조식다이어리 630, -3도/눈, 11분/운동\n\n한참을 울고 체중계에 올라가도 몸무게는 그대로였다\n(신철규, 바벨) \n\n그래서 혹은 이런저런 이유로 체중계에 올라간지 꽤 됐다. \n\n당근을 채 썰고 셀러리 잎과 그린올리브를 곁들인다. 후추후추, 비네그레트 드레싱 #당근라페\n\n#조식 #당근 #셀러리 #그린올리브 #라페\n#breakfast #carrot #celery #greenolive #carrotrapees #rapees",
   "image": "https://images.how-about-breakfast.com/images/630.jpg",
   "gallery": [
@@ -50526,13 +50526,6 @@
    "https://images.how-about-breakfast.com/images/630_2.jpg",
    "https://images.how-about-breakfast.com/images/630_3.jpg"
   ],
-  "_en": {
-   "hash": "03a21ac6352721ad6e71e99b06fd44a80dcf1712b0e826f490b99f9ac27dca4c",
-   "title": "Carrot and Celery Slaw",
-   "intro": "20221221, #breakfastdiary 630, -3°C/snow, 11min/exercise\nEven after crying for a long while and stepping on the scale, my weight hadn't changed at all\n(Shin Cheol-gyu, Barbell)\nFor that reason, or maybe for various others, it's been quite a while since I last stepped on a scale.\nJulienne the carrots and add celery leaves and green olives. A bit of pepper, a drizzle of vinaigrette — #carrotslaw",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "당근라페-당근-셀러리"
  },
  {
