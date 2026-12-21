@@ -38552,7 +38552,7 @@
   "weather": "-14도/맑음",
   "failed": false,
   "calories": null,
-  "title": "세비체",
+  "title": "쿠스쿠스를 곁들인 세비체",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38562,8 +38562,8 @@
    "조식다이어리"
   ],
   "intro": "20231222, #조식다이어리 929, -14도/맑음\n쿠스쿠스를 넣은 연어 세비체\n쿠스쿠스 반 컵에 물 끓여서 반 컵 붓고 다른 재료를 준비한다. \n연어 썰어서 비네그레트 드레싱에 절여둔다. \n래디시, 양파, 방울토마토, 올리브, 오이 썰어서 준비한다. (양파와 래디시는 물에 담가둔다.) \n올리브 오일, 와인 비니거, 파프리카 가루, 라임주스, 올리고당 섞어서 드레싱 준비한다. \n연어, 쿠스쿠스를 포함한 모든 재료를 넣고 드레싱 붓고 잘 섞는다. 접시에 담고 먹기 전에 후추후추후추\n-\n내가 혹은 우리가 하는 일과 그 가치가 무엇인지 잘 아는 것에 대해서, 가령 도브처럼, \n우린 아름다움을 불안감이 아니라, 자신감의 원천으로 승화해 왔습니다.\nWe’ve been working to make beauty a source of confidence, not anxiety.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 쿠스쿠스 1/2컵(약 80g)\n- 끓인 물 1/2컵(100ml)\n- 연어 80g\n- 래디시 2개(약 30g)\n- 양파 1/4개(약 40g)\n- 방울토마토 5개\n- 올리브 5개\n- 오이 1/3개(약 70g)\n- 드레싱(올리브오일 1T, 와인 비니거 1T, 파프리카 가루 1/2t, 라임주스 1t, 올리고당 1t)\n- 후추 넉넉히",
+  "steps": "1. 쿠스쿠스에 끓인 물 100ml를 붓고 뚜껑을 덮어 5분 불린다. 포크로 풀어 식힌다.\n2. 올리브오일, 와인 비니거, 파프리카 가루, 라임주스, 올리고당을 섞어 드레싱을 만든다.\n3. 연어를 한입 크기로 썰어 드레싱 1/3에 10분 절여 둔다.\n4. 양파와 래디시는 얇게 썰어 찬물에 담가 둔다.\n5. 방울토마토는 반으로 자르고, 올리브는 얇게 썰고, 오이는 반달로 썬다.\n6. 양파와 래디시는 물기를 뺀다.\n7. 볼에 쿠스쿠스, 연어, 모든 채소를 넣고 남은 드레싱을 부어 잘 섞는다.\n8. 접시에 담고 먹기 전에 후추를 넉넉히 뿌린다.",
   "raw": "20231222, #조식다이어리 929, -14도/맑음\n\n쿠스쿠스를 넣은 연어 세비체\n\n쿠스쿠스 반 컵에 물 끓여서 반 컵 붓고 다른 재료를 준비한다. \n연어 썰어서 비네그레트 드레싱에 절여둔다. \n래디시, 양파, 방울토마토, 올리브, 오이 썰어서 준비한다. (양파와 래디시는 물에 담가둔다.) \n올리브 오일, 와인 비니거, 파프리카 가루, 라임주스, 올리고당 섞어서 드레싱 준비한다. \n\n연어, 쿠스쿠스를 포함한 모든 재료를 넣고 드레싱 붓고 잘 섞는다. 접시에 담고 먹기 전에 후추후추후추\n\n#조식 #레시피 #미라클모닝 #세비체\n\n-\n\n내가 혹은 우리가 하는 일과 그 가치가 무엇인지 잘 아는 것에 대해서, 가령 도브처럼, \n\n우린 아름다움을 불안감이 아니라, 자신감의 원천으로 승화해 왔습니다.\nWe’ve been working to make beauty a source of confidence, not anxiety.",
   "image": "https://images.how-about-breakfast.com/images/929.jpg",
   "gallery": [
@@ -38572,13 +38572,6 @@
    "https://images.how-about-breakfast.com/images/929_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/929.mp4",
-  "_en": {
-   "hash": "4bb71066cd4bae9ad131b57ab0f50dfc21f777031ae14f045c7ea57bd2fa052c",
-   "title": "Ceviche",
-   "intro": "20231222, #breakfastdiary 929, -14°C/clear\nSalmon ceviche with couscous\nPour boiling water over half a cup of couscous and prep the rest of the ingredients while it sits. \nSlice the salmon and let it cure in vinaigrette dressing. \nSlice radish, onion, cherry tomatoes, olives, and cucumber and set aside. (Soak the onion and radish in water.) \nMix olive oil, wine vinegar, paprika powder, lime juice, and oligo syrup to make the dressing. \nCombine the salmon, couscous, and all the other ingredients, pour over the dressing, and mix well. Plate it and finish with pepper, pepper, pepper before eating\n-\nOn knowing exactly what our work is and what value it holds — like Dove, for instance, \nwe've been working to make beauty a source of confidence, not anxiety.\nWe've been working to make beauty a source of confidence, not anxiety.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "세비체"
  },
  {
