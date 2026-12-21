@@ -50472,7 +50472,7 @@
   "weather": "-9도/대체로청명함",
   "failed": false,
   "calories": null,
-  "title": "팔라펠샐러드 팔라펠 브로콜리",
+  "title": "팔라펠 샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50487,8 +50487,8 @@
    "팔라펠샐러드"
   ],
   "intro": "20221222, #조식다이어리 631, -9도/대체로청명함\n체험이란 키워드에 몰입했던 시절에 떠올렸던 상상을 실현하는 사람들이 나타나고 있다. 도시, 동네의 이름을 단 꿀이라니 여행자의 입장에서 이 얼마나 매력적인 이야기인가? \n동네마다 꿀맛이 다르냐고요. 그럼요. 주로 피는 꽃이 다르잖아요. 서울 은평구에는 팥배나무 군락지가 있어요. 이곳 꿀에선 팥배나무꽃 향이 납니다. 여의도에선 벚꽃 향 나는 꿀이 나죠.\n이렇게 도시에서 난 꿀은 그 자체로 이야기입니다. 프랑스에서 가장 비싼 꿀도 파리에서 난 꿀이라고 하더라고요. 그 얘기를 듣고 ‘우리도 되겠다’고 생각했어요. 실제로 이야기를 좋아하는 분들은 각 동네 꿀들을 수집하기도 해요.\n박진, 어반비즈 : 도심의 옥상에서 벌을 키우며, 달콤한 생태계를 키우다 @longblack.co \n냉동 팔라펠 해동, 브로콜리, 어린잎채소에 레몬마요소스 듬뿍 #팔라펠샐러드",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 냉동 팔라펠 4개(약 80g)\n- 브로콜리 80g\n- 어린잎채소 40g\n- 레몬마요소스(마요네즈 1.5T, 레몬즙 2t, 후추 약간)",
+  "steps": "1. 냉동 팔라펠을 해동한다.\n2. 브로콜리는 한입 크기로 썰어 끓는 물에 1분 30초 데쳐 찬물에 헹구고 물기를 뺀다.\n3. 어린잎채소는 씻어 물기를 턴다.\n4. 마요네즈, 레몬즙, 후추를 섞어 레몬마요소스를 만든다.\n5. 접시에 어린잎채소, 브로콜리, 팔라펠을 담는다.\n6. 레몬마요소스를 듬뿍 올린다.",
   "raw": "20221222, #조식다이어리 631, -9도/대체로청명함\n\n체험이란 키워드에 몰입했던 시절에 떠올렸던 상상을 실현하는 사람들이 나타나고 있다. 도시, 동네의 이름을 단 꿀이라니 여행자의 입장에서 이 얼마나 매력적인 이야기인가? \n\n동네마다 꿀맛이 다르냐고요. 그럼요. 주로 피는 꽃이 다르잖아요. 서울 은평구에는 팥배나무 군락지가 있어요. 이곳 꿀에선 팥배나무꽃 향이 납니다. 여의도에선 벚꽃 향 나는 꿀이 나죠.\n이렇게 도시에서 난 꿀은 그 자체로 이야기입니다. 프랑스에서 가장 비싼 꿀도 파리에서 난 꿀이라고 하더라고요. 그 얘기를 듣고 ‘우리도 되겠다’고 생각했어요. 실제로 이야기를 좋아하는 분들은 각 동네 꿀들을 수집하기도 해요.\n박진, 어반비즈 : 도심의 옥상에서 벌을 키우며, 달콤한 생태계를 키우다 @longblack.co \n\n냉동 팔라펠 해동, 브로콜리, 어린잎채소에 레몬마요소스 듬뿍 #팔라펠샐러드\n\n#조식 #팔라펠 #브로콜리 \n#breakfast #salad #falafel #فلافل #broccoli ",
   "image": "https://images.how-about-breakfast.com/images/631.jpg",
   "gallery": [
@@ -50498,13 +50498,6 @@
    "https://images.how-about-breakfast.com/images/631_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/631.mp4",
-  "_en": {
-   "hash": "a02fbe03319aedc9acb818bf3649eaa21b954b03c0f640b8f2ff10ebfab0959b",
-   "title": "Falafel Salad",
-   "intro": "20221222, #breakfastdiary 631, -9°C/mostly clear\nPeople who once immersed themselves in the idea of \"experience\" are now bringing their old imaginings to life. Honey named after a city, a neighborhood — how appealing is that to a traveler?\nDoes the honey taste different from neighborhood to neighborhood, you ask? Absolutely — because the flowers blooming there differ too. Eunpyeong-gu in Seoul has a grove of Korean mountain ash trees, so the honey there carries the scent of their blossoms. Over in Yeouido, the honey smells of cherry blossoms.\nHoney made in the city is, in itself, a story. Even the most expensive honey in France, they say, comes from Paris. Hearing that, I thought, \"we could do that too.\" People who love a good story really do collect honey from each different neighborhood.\nPark Jin, Urban Bees: Raising Bees on City Rooftops, Growing a Sweet Ecosystem @longblack.co\nThaw some frozen falafel, and toss with broccoli and baby greens under a generous drizzle of lemon-mayo sauce. #falafelsalad",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "팔라펠샐러드-팔라펠-브로콜리"
  },
  {
