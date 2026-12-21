@@ -67397,7 +67397,7 @@
   "weather": "-3도/맑음, 14분/운동",
   "failed": false,
   "calories": null,
-  "title": "마덮밥 동지 모닝리추얼",
+  "title": "동지에 먹는 마덮밥",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -67420,21 +67420,14 @@
    "홈쿡"
   ],
   "intro": "20211222, #조식다이어리 303, -3도/맑음, 14분/운동\n따뜻한 밥 위에 마를 가지런히 올리고 참기름, 쯔유 그리고 가쓰오부시 조금 #마덮밥\n24절기 중 22번째 절기인 #동지 , 연중 가장 낮이 짧은 날, 어둠의 정점을 찍는 날이다. 오늘을 기점으로 하지까지는 낮이 길어지고 밤이 짧아진다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 따뜻한 밥 150g\n- 마 100g(약 1/3개)\n- 참기름 1t\n- 쯔유 1T\n- 가쓰오부시 한 줌(약 2g)",
+  "steps": "1. 마는 껍질을 벗겨 5cm 길이, 5mm 굵기의 막대로 썬다.\n2. 그릇에 따뜻한 밥을 담는다.\n3. 밥 위에 마를 가지런히 올린다.\n4. 참기름을 두르고 쯔유를 뿌린다.\n5. 가쓰오부시를 올린다.",
   "raw": "20211222, #조식다이어리 303, -3도/맑음, 14분/운동\n\n따뜻한 밥 위에 마를 가지런히 올리고 참기름, 쯔유 그리고 가쓰오부시 조금 #마덮밥\n\n24절기 중 22번째 절기인 #동지 , 연중 가장 낮이 짧은 날, 어둠의 정점을 찍는 날이다. 오늘을 기점으로 하지까지는 낮이 길어지고 밤이 짧아진다. \n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #참마 #마 \n#breakfast #yam #katsuobushi",
   "image": "https://images.how-about-breakfast.com/images/303.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/303.jpg",
    "https://images.how-about-breakfast.com/images/303_2.jpg"
   ],
-  "_en": {
-   "hash": "d9e410b05ab5fe6426b563afd75392687ef8aab3a01862cd6d1c3c4bf05d0a86",
-   "title": "Yam Rice Bowl, Dongji (Winter Solstice), Morning Ritual",
-   "intro": "20211222, #breakfastdiary 303, -3°C/clear, 14 min/exercise\nLay grated yam neatly over warm rice, then finish with sesame oil, a splash of tsuyu, and a little bonito flakes. #yamricebowl\nToday is #Dongji (winter solstice), the 22nd of the 24 traditional solar terms — the shortest day of the year, the very peak of darkness. From today until the summer solstice, the days will keep growing longer and the nights shorter.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "마덮밥-동지-모닝리추얼"
  },
  {
