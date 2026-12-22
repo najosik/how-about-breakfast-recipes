@@ -50446,7 +50446,7 @@
   "weather": "-14도/대체로맑음, 11분/운동",
   "failed": false,
   "calories": null,
-  "title": "시금치갈레뜨 갈레뜨 시금치",
+  "title": "시금치 갈레뜨",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50462,8 +50462,8 @@
    "조식다이어리"
   ],
   "intro": "20221223, #조식다이어리 632, -14도/대체로맑음, 11분/운동\n올 겨울 들어 가장 추운 날씨, \n끓는 물에 시금치를 데친 후 물기를 짜내고 잘게 다진다. 달군 팬에 올리브오일을 두르고 다진 마늘을 살짝 데치다가 다진 시금치, 우유, 후추후추, 슬라이스 치즈 한 장 넣어 속재료를 만든다. \n팬 위에 시판 갈레뜨를 데우고 계란, 시금치로 만든 속재료를 올린다. 후추후추 #시금치갈레뜨",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 시판 갈레트 1장(약 50g)\n- 시금치 80g(한 줌)\n- 올리브오일 1t\n- 다진 마늘 1/2t\n- 우유 2T\n- 슬라이스 치즈 1장\n- 계란 1개\n- 후추 약간",
+  "steps": "1. 끓는 물에 시금치를 30초 데쳐 찬물에 헹구고 물기를 꼭 짠다. 잘게 다진다.\n2. 달군 팬에 올리브오일을 두르고 다진 마늘을 약불에서 30초 살짝 데운다.\n3. 다진 시금치, 우유, 후추를 넣고 1~2분 볶는다.\n4. 슬라이스 치즈를 넣어 녹이며 섞어 속재료를 만든다.\n5. 다른 팬에 시판 갈레트를 약불에서 데운다.\n6. 갈레트 가운데에 속재료를 올리고 계란을 깨 얹는다. 뚜껑을 덮어 3~4분 익힌다.\n7. 후추를 뿌린다.",
   "raw": "20221223, #조식다이어리 632, -14도/대체로맑음, 11분/운동\n\n올 겨울 들어 가장 추운 날씨, \n\n끓는 물에 시금치를 데친 후 물기를 짜내고 잘게 다진다. 달군 팬에 올리브오일을 두르고 다진 마늘을 살짝 데치다가 다진 시금치, 우유, 후추후추, 슬라이스 치즈 한 장 넣어 속재료를 만든다. \n팬 위에 시판 갈레뜨를 데우고 계란, 시금치로 만든 속재료를 올린다. 후추후추 #시금치갈레뜨\n\n#조식 #갈레뜨 #시금치 #비건\n#breakfast #salad #spinach #galette #vegan",
   "image": "https://images.how-about-breakfast.com/images/632.jpg",
   "gallery": [
@@ -50472,13 +50472,6 @@
    "https://images.how-about-breakfast.com/images/632_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/632.mp4",
-  "_en": {
-   "hash": "24479d6ae65cfd9f8479f20ed1092b6811c434b7c8b1e3a9eb1bdc60a132f175",
-   "title": "Spinach Galette",
-   "intro": "20221223, #breakfastdiary 632, -14°C/mostly clear, 11min/exercise\nThe coldest day of this winter so far.\nBlanch the spinach in boiling water, squeeze out the water, and chop it finely. Heat olive oil in a pan, briefly sauté minced garlic, then add the chopped spinach, milk, pepper, and a slice of cheese to make the filling.\nWarm a store-bought galette in the pan and top it with an egg and the spinach filling. Finish with pepper. #spinachgalette",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "시금치갈레뜨-갈레뜨-시금치"
  },
  {
