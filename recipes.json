@@ -85576,7 +85576,7 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "나무위키 채식주의자 동물권",
+  "title": "검은콩 템페 스리라차 구이",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -85594,8 +85594,8 @@
    "템페"
   ],
   "intro": "20201223, 영혜는 과거의 기억과 꿈을 통해 자신이 '목구멍에 생명들이 걸려 남아있어 답답한' 존재임을 자각하게 되고, 육식에 대한 혐오로 시작해 생명에 대한 폭력 자체를 거부하게 되며, 마지막엔 다른 생명을 죽여야 살아갈 수 있는 동물로서의 자신을 초월하려 발악한다. #나무위키 #채식주의자\n나조식씨는 비건은 아니나, 육류보단 야채류를 선호하는 편이다. 종교, 윤리, 환경, 개인적 트라우마 등 비건의 길을 걷는 이유는 꽤 다양한데, 언젠가 비건의 삶을 택한다면 아마도 그건 채식주의자의 영혜처럼 생명의 문제 #동물권 보다는 환경적 이유가 아닐까 싶다. \n아주 간단한 비건 아침밥상이다. 지난 주 #마르쉐 에서 산 검은콩 #템페 잠시 물에 넣어 해동한 뒤 팬에 올리브 오일을 살짝 두르고 굽는다. 다양한 소스가 어울린다고 하는데, 오늘은 #스리라차소스\n*템페는 콩을 발효시켜 만든 인도네시아 음식으로 두부보다는 청국장에 가깝다. 콩을 불려 껍질을 벗긴 뒤 살짝 익히고, 라이조프스Rhizopus라는 곰팡이균을 넣어 며칠 발효시킨다. 콩 사이에 균사체가 들어차며 단단한 상태가 되는데, 고단백일뿐더러 사포닌과 이소플라빈, 아미노산, 비타민, 식이섬유 등의 영양소가 풍부하게 함유되어 있다. (출처: 메종코리아)",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 검은콩 템페 100g\n- 올리브오일 1t\n- 스리라차 소스 1T",
+  "steps": "1. 냉동 템페를 비닐째 물에 담가 15~20분 해동한다.\n2. 템페의 물기를 키친타월로 닦고 1cm 두께로 썬다.\n3. 팬에 올리브오일을 살짝 두르고 중불로 달군다.\n4. 템페를 올려 앞뒤로 3분씩 노릇하게 굽는다.\n5. 접시에 담고 스리라차 소스를 곁들인다.",
   "raw": "20201223, 영혜는 과거의 기억과 꿈을 통해 자신이 '목구멍에 생명들이 걸려 남아있어 답답한' 존재임을 자각하게 되고, 육식에 대한 혐오로 시작해 생명에 대한 폭력 자체를 거부하게 되며, 마지막엔 다른 생명을 죽여야 살아갈 수 있는 동물로서의 자신을 초월하려 발악한다. #나무위키 #채식주의자\n\n나조식씨는 비건은 아니나, 육류보단 야채류를 선호하는 편이다. 종교, 윤리, 환경, 개인적 트라우마 등 비건의 길을 걷는 이유는 꽤 다양한데, 언젠가 비건의 삶을 택한다면 아마도 그건 채식주의자의 영혜처럼 생명의 문제 #동물권 보다는 환경적 이유가 아닐까 싶다. \n\n아주 간단한 비건 아침밥상이다. 지난 주 #마르쉐 에서 산 검은콩 #템페 잠시 물에 넣어 해동한 뒤 팬에 올리브 오일을 살짝 두르고 굽는다. 다양한 소스가 어울린다고 하는데, 오늘은 #스리라차소스\n\n*템페는 콩을 발효시켜 만든 인도네시아 음식으로 두부보다는 청국장에 가깝다. 콩을 불려 껍질을 벗긴 뒤 살짝 익히고, 라이조프스Rhizopus라는 곰팡이균을 넣어 며칠 발효시킨다. 콩 사이에 균사체가 들어차며 단단한 상태가 되는데, 고단백일뿐더러 사포닌과 이소플라빈, 아미노산, 비타민, 식이섬유 등의 영양소가 풍부하게 함유되어 있다. (출처: 메종코리아) \n\n#직장인 #조식 #아침밥 #아침밥상 #샐러드 #템페 #breakfast #tempeh",
   "pre_label": "D-51",
   "image": "https://images.how-about-breakfast.com/images/pre-51.jpg",
@@ -85603,13 +85603,6 @@
    "https://images.how-about-breakfast.com/images/pre-51.jpg",
    "https://images.how-about-breakfast.com/images/pre-51_2.jpg"
   ],
-  "_en": {
-   "hash": "58ce611b2e32bb216a5ea4013c5e2239a8e81cebdfcbd7bc3440a011e6ffd36a",
-   "title": "The Vegetarian & Animal Rights: Tempeh Breakfast",
-   "intro": "20201223, Through fragments of memory and dreams, Yeong-hye comes to realize she is someone with 'living things stuck in her throat, choking her.' What starts as a revulsion toward meat grows into a rejection of violence against life itself, and in the end she struggles to transcend her own existence as an animal that can only survive by killing other living things. #NamuWiki #TheVegetarian\nI'm no vegan myself, but I do lean toward vegetables over meat. People come to veganism for all kinds of reasons — religion, ethics, the environment, personal trauma — and if I ever did choose that path, I suspect it would be for environmental reasons rather than the question of life itself that haunts Yeong-hye in The Vegetarian. #AnimalRights\nA very simple vegan breakfast today. I thaw some black bean #tempeh I bought last week at #Marche in water for a bit, then sear it in a pan with a little olive oil. They say all kinds of sauces go well with it, but today it's #srirachasauce\n*Tempeh is an Indonesian food made by fermenting beans — closer to cheonggukjang than to tofu. The beans are soaked, hulled, lightly cooked, then fermented for several days with a mold called Rhizopus. As the mycelium grows in between the beans it binds them into a firm block that's not only high in protein but rich in saponins, isoflavones, amino acids, vitamins, and dietary fiber. (Source: Maison Korea)",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "나무위키-채식주의자-동물권"
  },
  {
