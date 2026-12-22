@@ -38537,7 +38537,7 @@
   "weather": "-7도/부분적으로 흐림",
   "failed": false,
   "calories": null,
-  "title": "에그롤 나디야 계란",
+  "title": "토마토 계란 또띠야 롤",
   "credit": null,
   "hashtags": [
    "계란",
@@ -38550,8 +38550,8 @@
    "초간단레시피"
   ],
   "intro": "20231223, #조식다이어리 930, -7도/부분적으로 흐림\n계란 3개 풀고 마늘가루, 허브, 소금, 후추 넣고 잘 섞는다. 달군 팬에 올리브 오일 두르고 계란 붓고 다진 대파, 올리브 잘라서 넣는다. \n또띠야에 토마토 소스 바르고 계란에 덮은 후 뒤집어서 노릇하게 굽는다. 동그랗게 말아서 반으로 자른다. \n-\n내가 혹은 우리가 하는 일과 그 가치가 무엇인지 잘 아는 것에 대해서, 가령 도브처럼, \n우린 아름다움을 불안감이 아니라, 자신감의 원천으로 승화해 왔습니다.\nWe’ve been working to make beauty a source of confidence, not anxiety.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 계란 3개\n- 또띠야 1장(8인치)\n- 토마토 소스 2T\n- 올리브오일 1t\n- 다진 대파 2T\n- 올리브 5개(약 15g)\n- 마늘가루 1/4t\n- 건조 허브 1/2t\n- 소금 1/4t\n- 후추 약간",
+  "steps": "1. 볼에 계란 3개를 풀고 마늘가루, 허브, 소금, 후추를 넣어 잘 섞는다.\n2. 달군 팬에 올리브오일을 두르고 계란물을 붓는다.\n3. 다진 대파를 뿌리고 올리브를 잘라 넣는다.\n4. 또띠야 한쪽 면에 토마토 소스를 바른다.\n5. 계란이 반쯤 익으면 소스 바른 면이 계란에 닿게 또띠야를 덮는다.\n6. 뒤집어서 또띠야 쪽이 노릇해질 때까지 1~2분 굽는다.\n7. 도마에 옮겨 동그랗게 말아 반으로 자른다.",
   "raw": "20231223, #조식다이어리 930, -7도/부분적으로 흐림\n\n#에그롤\n\n계란 3개 풀고 마늘가루, 허브, 소금, 후추 넣고 잘 섞는다. 달군 팬에 올리브 오일 두르고 계란 붓고 다진 대파, 올리브 잘라서 넣는다. \n또띠야에 토마토 소스 바르고 계란에 덮은 후 뒤집어서 노릇하게 굽는다. 동그랗게 말아서 반으로 자른다. \n\n#나디야 #초간단레시피\n\n#조식 #레시피 #미라클모닝 #계란\n\n-\n\n내가 혹은 우리가 하는 일과 그 가치가 무엇인지 잘 아는 것에 대해서, 가령 도브처럼, \n\n우린 아름다움을 불안감이 아니라, 자신감의 원천으로 승화해 왔습니다.\nWe’ve been working to make beauty a source of confidence, not anxiety.",
   "image": "https://images.how-about-breakfast.com/images/930.jpg",
   "gallery": [
@@ -38559,13 +38559,6 @@
    "https://images.how-about-breakfast.com/images/930_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/930.mp4",
-  "_en": {
-   "hash": "55d1ccd3461ac0cfc0a8cb617645eb87fa1c384f1056cf0cb944c493b29da872",
-   "title": "Egg Roll (Nadiya-Style)",
-   "intro": "20231223, #breakfastdiary 930, -7°C/partly cloudy\nBeat 3 eggs and mix well with garlic powder, herbs, salt, and pepper. Heat olive oil in a pan, pour in the eggs, and add chopped scallion and sliced olives. \nSpread tomato sauce on a tortilla, lay it over the eggs, flip, and cook until golden. Roll it up and cut in half. \n-\nOn knowing exactly what our work is and what value it holds — like Dove, for instance, \nwe've been working to make beauty a source of confidence, not anxiety.\nWe've been working to make beauty a source of confidence, not anxiety.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "에그롤-나디야-계란"
  },
  {
