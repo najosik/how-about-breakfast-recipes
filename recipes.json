@@ -67354,7 +67354,7 @@
   "weather": "-3도/대체로맑음, 10분/운동",
   "failed": false,
   "calories": null,
-  "title": "토마토모짜렐라샐러드 무민 모닝리추얼",
+  "title": "토마토 모짜렐라 샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -67380,8 +67380,8 @@
    "홈쿡"
   ],
   "intro": "20211223, #조식다이어리 304, -3도/대체로맑음, 10분/운동\n모짜렐라에 방울토마토, 파슬리, 핑크 후추후추후추후추, 비네그레트 드레싱 #토마토모짜렐라샐러드 \n모짜렐라가 #무민 고기 라는 게 학계의 정설이다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 생모짜렐라 100g\n- 방울토마토 8개(약 120g)\n- 다진 파슬리 약간\n- 핑크 후추 넉넉히\n- 비네그레트 드레싱(올리브오일 1T, 화이트와인 비니거 1t, 소금 한 꼬집)",
+  "steps": "1. 방울토마토는 반으로 자른다.\n2. 모짜렐라는 물기를 키친타월로 닦는다. \n3. 올리브오일, 화이트와인 비니거, 소금을 섞어 비네그레트 드레싱을 만든다.\n4. 접시에 모짜렐라와 방울토마토를 담는다.\n5. 비네그레트 드레싱을 두른다.\n6. 파슬리를 뿌리고 핑크 후추를 넉넉히 간다.",
   "raw": "20211223, #조식다이어리 304, -3도/대체로맑음, 10분/운동\n\n모짜렐라에 방울토마토, 파슬리, 핑크 후추후추후추후추, 비네그레트 드레싱 #토마토모짜렐라샐러드 \n\n모짜렐라가 #무민 고기 라는 게 학계의 정설이다. \n\n#직장인 #조식 #아침밥 #아침밥상 #홈쿡 #집밥 #혼밥 #모닝리추얼 #모닝루틴 #미라클모닝 #샐러드 #모짜렐라 #토마토 \n#breakfast #salad #mozzarella #tomato #moomin",
   "image": "https://images.how-about-breakfast.com/images/304.jpg",
   "gallery": [
@@ -67390,13 +67390,6 @@
    "https://images.how-about-breakfast.com/images/304_3.jpg",
    "https://images.how-about-breakfast.com/images/304_4.jpg"
   ],
-  "_en": {
-   "hash": "9ea8583d0a1411e736d227aa4087fbd684aea67879cb95350506c293a88e9157",
-   "title": "Tomato Mozzarella Salad, Moomin, Morning Ritual",
-   "intro": "20211223, #breakfastdiary 304, -3°C/mostly clear, 10 min/exercise\nMozzarella with cherry tomatoes, parsley, pink pepper pepper pepper pepper, and vinaigrette dressing. #tomatomozzarellasalad\nIt's the settled scholarly consensus that mozzarella is #Moomin meat.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "토마토모짜렐라샐러드-무민-모닝리추얼"
  },
  {
