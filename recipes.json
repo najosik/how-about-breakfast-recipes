@@ -25631,7 +25631,7 @@
   "weather": "-7도/맑음",
   "failed": false,
   "calories": null,
-  "title": "호박수프 호박",
+  "title": "호박수프",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -25642,8 +25642,8 @@
    "호박수프"
   ],
   "intro": "20241224 #조식다이어리 1266, -7도/맑음\n명치 부위가 답답했다. 손발도 차갑다. 체한 게 틀림 없다. 무엇이 문제였을까? 겨우 집에 와서 약을 먹고 평소보다 이른 시간에 잠자리에 들었다. 아침에 일어나니 조금 나아진 것 같다. \n누군가, 늙는다는 건 이렇게 체한 느낌으로 365일을 사는 것이라고 했다. 가끔 발목을 접질렀을 때의, 그런 통증을 안고 일상생활을 하는 느낌이겠지 싶다. 아주 오래전, 외할머니께선 왜 소화제를 달고 사셨는지, 왜 외할머니에게선 늘 신신파스 냄새가 났는지 이 나이가 돼서야 어렴풋하게 알 것 같다. \n아직 속이 불편한데 그래도 약을 먹어야 하니 뭐라도 먹어야겠다 싶어서 끓인 #호박수프",
-  "ingredients": "늙은 호박(단호박 1개 정도 영), 양파 1/2개, 우유 100ml, 버터 10g, 소금 1t, 설탕 1t 그리고 후추\n\n👉이렇게\n1. 코팅팬을 사용하는 게 좋다. 올리브오일 두르고 양파 1/2개 다져서 볶는다. \n2. 늙은 호박 껍질 벗기고 숭덩숭덩 잘라서 넣고 볶는다.  \n3. 물 300ml 붓고 끓이다가 매셔로 으깬 후 핸드블랜더로 곱게 간 뒤 우유 100ml 붓고 좀 더 끓인다. \n4. 버터 10g, 소금 1t, 설탕 1t 넣고 좀 더 끓인다. (취향대로 간을 한다)\n5. 접시에 담고 마카다미아 갈아서 얹는다. 먹기 전에 후추후추후추후추~\n\n#조식 #레시피 #미라클모닝 #호박",
-  "steps": null,
+  "ingredients": "- 늙은 호박(단호박 1개) \n- 양파 1/2개 \n- 우유 100ml \n- 버터 10g \n- 소금 1t \n- 설탕 1t \n- 후추 1t",
+  "steps": "1. 코팅팬을 사용하는 게 좋다. 올리브오일 두르고 양파 1/2개 다져서 볶는다. \n2. 늙은 호박 껍질 벗기고 숭덩숭덩 잘라서 넣고 볶는다.  \n3. 물 300ml 붓고 끓이다가 매셔로 으깬 후 핸드블랜더로 곱게 간 뒤 우유 100ml 붓고 좀 더 끓인다. \n4. 버터 10g, 소금 1t, 설탕 1t 넣고 좀 더 끓인다. (취향대로 간을 한다)\n5. 접시에 담고 마카다미아 갈아서 얹는다. 먹기 전에 후추 뿌린다. ",
   "raw": "20241224 #조식다이어리 1266, -7도/맑음\n\n명치 부위가 답답했다. 손발도 차갑다. 체한 게 틀림 없다. 무엇이 문제였을까? 겨우 집에 와서 약을 먹고 평소보다 이른 시간에 잠자리에 들었다. 아침에 일어나니 조금 나아진 것 같다. \n누군가, 늙는다는 건 이렇게 체한 느낌으로 365일을 사는 것이라고 했다. 가끔 발목을 접질렀을 때의, 그런 통증을 안고 일상생활을 하는 느낌이겠지 싶다. 아주 오래전, 외할머니께선 왜 소화제를 달고 사셨는지, 왜 외할머니에게선 늘 신신파스 냄새가 났는지 이 나이가 돼서야 어렴풋하게 알 것 같다. \n\n아직 속이 불편한데 그래도 약을 먹어야 하니 뭐라도 먹어야겠다 싶어서 끓인 #호박수프\n\n👉재료는\n늙은 호박(단호박 1개 정도 영), 양파 1/2개, 우유 100ml, 버터 10g, 소금 1t, 설탕 1t 그리고 후추\n\n👉이렇게\n1. 코팅팬을 사용하는 게 좋다. 올리브오일 두르고 양파 1/2개 다져서 볶는다. \n2. 늙은 호박 껍질 벗기고 숭덩숭덩 잘라서 넣고 볶는다.  \n3. 물 300ml 붓고 끓이다가 매셔로 으깬 후 핸드블랜더로 곱게 간 뒤 우유 100ml 붓고 좀 더 끓인다. \n4. 버터 10g, 소금 1t, 설탕 1t 넣고 좀 더 끓인다. (취향대로 간을 한다)\n5. 접시에 담고 마카다미아 갈아서 얹는다. 먹기 전에 후추후추후추후추~\n\n#조식 #레시피 #미라클모닝 #호박",
   "image": "https://images.how-about-breakfast.com/images/1266.jpg",
   "gallery": [
@@ -25652,13 +25652,6 @@
    "https://images.how-about-breakfast.com/images/1266_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1266.mp4",
-  "_en": {
-   "hash": "a4c951ab00d02f674b6051910683417c618e36346b1e9e99d32ca8bd8db6c443",
-   "title": "Pumpkin Soup Pumpkin",
-   "intro": "20241224 #breakfastdiary 1266, -7°C/clear\nMy chest felt tight around the solar plexus area. My hands and feet were cold. I must have an upset stomach. What went wrong? I finally got home, took some medicine, and went to bed earlier than usual. Waking up this morning, I feel a bit better. \nSomeone once said that getting old is like living every one of 365 days with that same upset-stomach feeling. It's probably like going through daily life carrying the kind of ache you get from a sprained ankle. Only now, at this age, do I vaguely understand why my grandmother always had digestive medicine on hand, why she always smelled of Sinsin pain-relief patches. \nMy stomach's still uneasy, but since I have to take medicine I figured I should eat something, so I made this #pumpkinsoup",
-   "ingredients": "Old pumpkin (about 1 kabocha squash, roughly), 1/2 onion, 100ml milk, 10g butter, 1t salt, 1t sugar, and pepper\n\n👉Like this\n1. Best to use a non-stick pan. Drizzle olive oil, dice 1/2 onion and sauté.\n2. Peel the old pumpkin, cut into big chunks, add and sauté.\n3. Pour in 300ml water, simmer, mash with a masher, then purée finely with a hand blender, pour in 100ml milk and simmer a bit more.\n4. Add 10g butter, 1t salt, 1t sugar and simmer a bit more. (Season to taste)\n5. Plate it and top with grated macadamia. Pepper pepper pepper pepper before eating~\n\n#breakfast #recipe #miraclemorning #pumpkin",
-   "steps": ""
-  },
   "page_id": "호박수프-호박"
  },
  {
