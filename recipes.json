@@ -50445,7 +50445,7 @@
   "weather": "-12도/대체로맑음",
   "failed": false,
   "calories": null,
-  "title": "가지덮밥 덮밥",
+  "title": "가지덮밥",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50459,8 +50459,8 @@
    "조식다이어리"
   ],
   "intro": "20221224, #조식다이어리 633, -12도/대체로맑음\n차분하게 맞이하는 크리스마스 이브, \n세상에서 제일 예쁜 가지, 껍질을 벗기고 세로로 썰어 스팀에 찐다. \n달군 팬에 올리브오일, 가지를 앞뒤로 굽는다. \n굴소스1, 간장3, 꿀1, 물을 적당히 부어 드레싱을 만들어 팬에 붓고 졸인다. \n플레이팅하고 쪽파 송송, 계란 탁 #가지덮밥",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 따뜻한 밥 200g\n- 가지 2개(약 250g)\n- 올리브오일 1T\n- 계란 1개\n- 쪽파 1대\n- 양념(굴소스 1t, 간장 3t, 꿀 1t, 물 4T)",
+  "steps": "1. 가지는 껍질을 벗기고 세로로 반 가른다.\n2. 김이 오른 찜기에 가지를 넣고 5~6분, 젓가락이 쑥 들어갈 때까지 찐다.\n3. 찐 가지의 안쪽에 칼집을 넣어 납작하게 펼치고 물기를 닦는다.\n4. 굴소스, 간장, 꿀, 물을 섞어 양념을 만든다.\n5. 달군 팬에 올리브오일을 두르고 가지를 중불에서 앞뒤로 2분씩 노릇하게 굽는다.\n6. 양념을 붓고 끼얹어 가며 2~3분 졸인다.\n7. 밥 위에 가지를 올리고 남은 양념을 두른다.\n8. 쪽파를 송송 썰어 뿌리고 계란을 깨 올린다.",
   "raw": "20221224, #조식다이어리 633, -12도/대체로맑음\n\n차분하게 맞이하는 크리스마스 이브, \n\n세상에서 제일 예쁜 가지, 껍질을 벗기고 세로로 썰어 스팀에 찐다. \n달군 팬에 올리브오일, 가지를 앞뒤로 굽는다. \n굴소스1, 간장3, 꿀1, 물을 적당히 부어 드레싱을 만들어 팬에 붓고 졸인다. \n플레이팅하고 쪽파 송송, 계란 탁 #가지덮밥\n\n#조식 #덮밥 #가지덮밥 #가지\n#breakfast #eggplant #scallion #eggs",
   "image": "https://images.how-about-breakfast.com/images/633.jpg",
   "gallery": [
@@ -50468,13 +50468,6 @@
    "https://images.how-about-breakfast.com/images/633_2.jpg",
    "https://images.how-about-breakfast.com/images/633_3.jpg"
   ],
-  "_en": {
-   "hash": "8b0e90fdd144f1e383c6dcf9de61d2cc4bdfada3532f49ead5eeeb3014db644c",
-   "title": "Eggplant Rice Bowl",
-   "intro": "20221224, #breakfastdiary 633, -12°C/mostly clear\nA quiet way to greet Christmas Eve.\nPeel the prettiest eggplant in the world, slice it lengthwise, and steam it.\nSear it on both sides in a hot pan with olive oil.\nMake a sauce with 1 oyster sauce, 3 soy sauce, 1 honey, and a bit of water, pour it into the pan, and let it reduce.\nPlate it up, sprinkle over chopped scallions, and crack an egg on top — #eggplantricebowl",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "가지덮밥-덮밥"
  },
  {
