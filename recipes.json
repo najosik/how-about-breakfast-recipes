@@ -67274,28 +67274,21 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "샤블리 석화",
+  "title": "샤블리를 곁들인 석화",
   "credit": null,
   "hashtags": [
    "샤블리",
    "석화"
   ],
   "intro": "랜선 회식을 위한 오늘의 메뉴 #샤블리 에 청양고추 페스토(너무 매워서 시금치 조금 추가)를 얹은 #석화 페어링\n@superpeach.h 님 레시피 입니다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 석화 6개\n- 레몬 1/4개\n- 청양고추 페스토(청양고추 3개, 시금치 30g, 잣 10g, 마늘 1/2쪽, 파르미지아노 치즈 10g, 올리브오일 2T, 레몬즙 1t, 소금 한 꼬집) 중 절반",
+  "steps": "1. 시금치는 끓는 물에 20초 데쳐 찬물에 헹구고 물기를 꼭 짠다.\n2. 청양고추는 반으로 갈라 씨를 뺀다.\n3. 믹서에 페스토 재료를 모두 넣고 짧게 끊어 가며 굵게 간다.\n4. 석화는 솔로 껍질을 문질러 씻고, 살은 소금물에 가볍게 헹궈 껍데기 조각을 없앤다.\n5. 김이 오른 찜기에 석화를 올려 8~10분, 살이 오그라들고 중심까지 뜨거워질 때까지 찐다.\n6. 한 김 식혀 페스토를 1/2t씩 얹고 레몬즙을 짠다.",
   "raw": "랜선 회식을 위한 오늘의 메뉴 #샤블리 에 청양고추 페스토(너무 매워서 시금치 조금 추가)를 얹은 #석화 페어링\n\n@superpeach.h 님 레시피 입니다.",
   "image": "https://images.how-about-breakfast.com/images/311.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/311.jpg",
    "https://images.how-about-breakfast.com/images/311_2.jpg"
   ],
-  "_en": {
-   "hash": "a412a9f1f6772af3012f7ad368b099c96b9f23c402f4e6a7ad82547c484b912f",
-   "title": "Chablis and Oysters",
-   "intro": "Today's menu for an online get-together: #Chablis paired with #rockoysters topped with cheongyang chili pesto (a bit too spicy, so I added a little spinach).\nThis is @superpeach.h 's recipe.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "샤블리-석화"
  },
  {
