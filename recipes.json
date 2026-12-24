@@ -38493,7 +38493,7 @@
   "weather": "0도/부분적으로 흐림",
   "failed": false,
   "calories": null,
-  "title": "아보카도낫또덮밥 낫또 아보카도",
+  "title": "아보카도 낫또 덮밥 ",
   "credit": null,
   "hashtags": [
    "낫또",
@@ -38505,8 +38505,8 @@
    "조식다이어리"
   ],
   "intro": "20231225, #조식다이어리 932, 0도/부분적으로 흐림\n양파 잘라서 달군 팬에 올리브 오일 두른 후 소금, 후추 넣고 볶는다. 캬라멜라이즈 할 필요는 없으니 적당히 단맛이 올라올 때까지만, \n어제 산 아보카도가 익지 않아서, 오늘은 냉동 아보카도 다져서 준비한다. (양파 볶음이 싱겁다면 소금 간을 조금 해도 좋겠다.) \n낫또 한 팩 뜯어 동봉된 간장과 겨자 넣고 잘 섞는다. \n볼에 (크리스마스 트리다 생각하고,) 밥, 양파, 아보카도, 낫또 그리고 조미김을 올린다. Merry Christmas! 🎄🎵⛄️\n*싱거우면 먹기 전애 간장 1/2, 쯔유 1, 미림 1, 올리고당 1을 섞어 살짝 붓는다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 따뜻한 밥 150g\n- 양파 1/2개(약 100g)\n- 냉동 아보카도 70g\n- 낫또 1팩(동봉 간장, 겨자 포함)\n- 조미김 1봉(약 5g)\n- 올리브오일 2t\n- 소금, 후추 약간\n- 선택 양념(간장 1/2t, 쯔유 1t, 미림 1t, 올리고당 1t)",
+  "steps": "1. 냉동 아보카도는 실온에 10~15분 두었다가 반쯤 녹았을 때 다진다.\n2. 양파는 얇게 썬다.\n3. 달군 팬에 올리브오일을 두르고 양파, 소금, 후추를 넣어 중불에서 5~6분, 단맛이 올라올 때까지 볶는다.\n4. 낫또에 동봉된 간장과 겨자를 넣고 실이 생기도록 잘 섞는다.\n5. 볼에 밥을 담고 양파, 아보카도, 낫또를 올린다.\n6. 조미김을 부숴 올린다.\n7. 싱거우면 선택 양념을 섞어 살짝 두른다.",
   "raw": "20231225, #조식다이어리 932, 0도/부분적으로 흐림\n\n#아보카도낫또덮밥 \n\n양파 잘라서 달군 팬에 올리브 오일 두른 후 소금, 후추 넣고 볶는다. 캬라멜라이즈 할 필요는 없으니 적당히 단맛이 올라올 때까지만, \n어제 산 아보카도가 익지 않아서, 오늘은 냉동 아보카도 다져서 준비한다. (양파 볶음이 싱겁다면 소금 간을 조금 해도 좋겠다.) \n낫또 한 팩 뜯어 동봉된 간장과 겨자 넣고 잘 섞는다. \n볼에 (크리스마스 트리다 생각하고,) 밥, 양파, 아보카도, 낫또 그리고 조미김을 올린다. Merry Christmas! 🎄🎵⛄️\n\n*싱거우면 먹기 전애 간장 1/2, 쯔유 1, 미림 1, 올리고당 1을 섞어 살짝 붓는다. \n\n#조식 #레시피 #미라클모닝 #낫또 #아보카도",
   "image": "https://images.how-about-breakfast.com/images/932.jpg",
   "gallery": [
@@ -38514,13 +38514,6 @@
    "https://images.how-about-breakfast.com/images/932_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/932.mp4",
-  "_en": {
-   "hash": "fc70a90a2f113bfaf1d2994de4cf9fd79f6c4ef5f84c4f98aceba0691d41fd43",
-   "title": "Avocado Natto Rice Bowl",
-   "intro": "20231225, #breakfastdiary 932, 0°C/partly cloudy\nSlice the onion, heat olive oil in a pan, add salt and pepper, and sauté. No need to fully caramelize — just until a bit of sweetness comes through. \nSince the avocado I bought yesterday still wasn't ripe, today I use chopped frozen avocado instead. (If the sautéed onion tastes a little flat, a pinch more salt wouldn't hurt.) \nOpen a pack of natto and mix well with the soy sauce and mustard packets that come with it. \nIn a bowl (think of it as a Christmas tree), layer rice, onion, avocado, natto, and seasoned seaweed on top. Merry Christmas! 🎄🎵⛄️\n*If it tastes too plain, mix 1/2 soy sauce, 1 tsuyu, 1 mirin, and 1 oligo syrup and drizzle a little over before eating.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "아보카도낫또덮밥-낫또-아보카도"
  },
  {
