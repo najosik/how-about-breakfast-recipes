@@ -25586,7 +25586,7 @@
   "weather": "-2도/흐림, 20분/운동(M)",
   "failed": false,
   "calories": null,
-  "title": "울면 울면은안돼",
+  "title": "크리스마스엔 울면 안돼",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -25597,8 +25597,8 @@
    "조식다이어리"
   ],
   "intro": "20241225 #조식다이어리 1267, -2도/흐림, 20분/운동(M)\n‘울면 안돼, 울면 안돼, 산타 할아버지는 우는 애들에겐 선물을 안 주신대요’라는 노래가 있지만, 사실 비만과 당뇨로 밀가루를 줄여야 하는 산타 할아버진께서는 평소에 이렇게 말씀하셨다. ’울면은 안돼‘ \n그래서 오늘의 조식은 부담스러운 밀가루 면 없이 수프처럼 즐기는 #울면 그래서 #울면은안돼",
-  "ingredients": "각종 채소, 각종 해물, 계란 2개, 참기름, 전분 (국물 양념) 다진마늘 2개, 해물가루, 백후추, 소금\n\n👉이렇게\n1. 양파, 당근, 호박, 청경채 등 집에 있는 각종 채소 다듬는다.\n2. 오징어, 소라, 새우 등 해물 준비하고 끓는 물에 데친다. (요샌 모듬해물을 쉽게 구할 수 있어서 편리하다.)  \n3. 냄비에 물 500ml 붓고 다진마늘 2개, 해물가루 1T, 백후추, 1t, 소금 1t 넣고 끓이다가  준비한 해물과 채소 넣고 끓인다. \n4. 전분물(전분과 물의 비율은 언제나 1:1) 넣고 계란 2개 풀어서 부은 뒤 참기름 1t 넣고 뚜껑 닫고 잠시 두었다가 그릇에 담는다. \n\n#조식 #레시피 #미라클모닝 #울면",
-  "steps": null,
+  "ingredients": "- 모둠 해물 200g(오징어, 소라, 새우 등)\n- 양파 1/2개\n- 당근 1/4개\n- 호박 1/4개\n- 청경채 1포기\n- 계란 2개\n- 물 500ml\n- 다진 마늘 2쪽\n- 해물가루 1T\n- 백후추 1t\n- 소금 1t\n- 전분물(전분 2T, 물 2T)\n- 참기름 1t",
+  "steps": "1. 양파, 당근, 호박, 청경채 등 집에 있는 각종 채소 다듬는다.\n2. 오징어, 소라, 새우 등 해물 준비하고 끓는 물에 데친다. (요샌 모듬해물을 쉽게 구할 수 있어서 편리하다.)  \n3. 냄비에 물 500ml 붓고 다진마늘 2개, 해물가루 1T, 백후추, 1t, 소금 1t 넣고 끓이다가  준비한 해물과 채소 넣고 끓인다. \n4. 전분물(전분과 물의 비율은 언제나 1:1) 넣고 계란 2개 풀어서 부은 뒤 참기름 1t 넣고 뚜껑 닫고 잠시 두었다가 그릇에 담는다. ",
   "raw": "20241225 #조식다이어리 1267, -2도/흐림, 20분/운동(M)\n\n‘울면 안돼, 울면 안돼, 산타 할아버지는 우는 애들에겐 선물을 안 주신대요’라는 노래가 있지만, 사실 비만과 당뇨로 밀가루를 줄여야 하는 산타 할아버진께서는 평소에 이렇게 말씀하셨다. ’울면은 안돼‘ \n그래서 오늘의 조식은 부담스러운 밀가루 면 없이 수프처럼 즐기는 #울면 그래서 #울면은안돼\n\n👉재료는\n각종 채소, 각종 해물, 계란 2개, 참기름, 전분 (국물 양념) 다진마늘 2개, 해물가루, 백후추, 소금\n\n👉이렇게\n1. 양파, 당근, 호박, 청경채 등 집에 있는 각종 채소 다듬는다.\n2. 오징어, 소라, 새우 등 해물 준비하고 끓는 물에 데친다. (요샌 모듬해물을 쉽게 구할 수 있어서 편리하다.)  \n3. 냄비에 물 500ml 붓고 다진마늘 2개, 해물가루 1T, 백후추, 1t, 소금 1t 넣고 끓이다가  준비한 해물과 채소 넣고 끓인다. \n4. 전분물(전분과 물의 비율은 언제나 1:1) 넣고 계란 2개 풀어서 부은 뒤 참기름 1t 넣고 뚜껑 닫고 잠시 두었다가 그릇에 담는다. \n\n#조식 #레시피 #미라클모닝 #울면",
   "image": "https://images.how-about-breakfast.com/images/1267.jpg",
   "gallery": [
@@ -25608,13 +25608,6 @@
    "https://images.how-about-breakfast.com/images/1267_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1267.mp4",
-  "_en": {
-   "hash": "566c859307bd6756903b0f49aec4295cfebdb7d72c1546b1569af207f49cba70",
-   "title": "Ulmyeon, You Mustn't Cry",
-   "intro": "20241225 #breakfastdiary 1267, -2°C/cloudy, 20min/exercise(M)\nThere's a song that goes 'don't cry, don't cry, Santa won't give presents to kids who cry,' but the truth is Santa, who has to cut back on flour because of obesity and diabetes, usually says it a little differently: 'You mustn't cry-uh(ulmyeon).' \nSo today's breakfast is #ulmyeon, enjoyed like a soup without the heavy wheat noodles, hence #youmustntculmyeon",
-   "ingredients": "Assorted vegetables, assorted seafood, 2 eggs, sesame oil, starch (for the broth seasoning) 2 cloves minced garlic, seafood powder, white pepper, salt\n\n👉Like this\n1. Trim whatever vegetables you have at home — onion, carrot, zucchini, bok choy, etc.\n2. Prepare seafood like squid, conch, shrimp and blanch in boiling water. (These days you can easily get mixed seafood packs, which is convenient.)\n3. Pour 500ml water into a pot, add 2 cloves minced garlic, 1T seafood powder, 1t white pepper, 1t salt, bring to a boil, then add the prepared seafood and vegetables and simmer.\n4. Add starch water (starch to water ratio is always 1:1), pour in 2 beaten eggs, add 1t sesame oil, close the lid, let sit briefly, then serve in a bowl.\n\n#breakfast #recipe #miraclemorning #ulmyeon",
-   "steps": ""
-  },
   "page_id": "울면-울면은안돼"
  },
  {
