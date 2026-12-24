@@ -85501,12 +85501,12 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "20201225, 세상에서 제일 예쁜 녹색의 아스파라거스와 빨간색의 토마",
+  "title": "크리스마스 아스파라거스 토마토 구이",
   "credit": null,
   "hashtags": [],
   "intro": "20201225, 세상에서 제일 예쁜 녹색의 아스파라거스와 빨간색의 토마토는 크리스마스 트리 같다. 그 위에 파마산 치즈가 눈처럼 내렸다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 아스파라거스 8대(약 150g)\n- 방울토마토 10개(약 150g)\n- 마늘 1쪽\n- 올리브오일 2t\n- 파르미지아노 치즈 15g\n- 소금 한 꼬집\n- 후추 약간",
+  "steps": "1. 아스파라거스는 질긴 밑동을 3cm쯤 잘라 내고, 아래쪽 껍질을 필러로 얇게 벗긴다.\n2. 마늘은 얇게 썬다.\n3. 팬에 올리브오일을 두르고 중불에서 아스파라거스를 3~4분 굴려 가며 굽는다.\n4. 방울토마토와 마늘, 소금을 넣고 2~3분, 토마토 껍질이 살짝 터질 때까지 굽는다.\n5. 접시에 아스파라거스와 토마토를 얹는다. \n6. 파르미지아노 치즈를 눈처럼 곱게 갈아 올리고 후추를 뿌린다.",
   "raw": "20201225, 세상에서 제일 예쁜 녹색의 아스파라거스와 빨간색의 토마토는 크리스마스 트리 같다. 그 위에 파마산 치즈가 눈처럼 내렸다.",
   "pre_label": "D-49",
   "image": "https://images.how-about-breakfast.com/images/pre-49.jpg",
@@ -85514,13 +85514,6 @@
    "https://images.how-about-breakfast.com/images/pre-49.jpg",
    "https://images.how-about-breakfast.com/images/pre-49_2.jpg"
   ],
-  "_en": {
-   "hash": "0630700cbb71228c560f30b002db1f67c8fe294e0bd0bfa754bb307a4aac0731",
-   "title": "Christmas Tree Salad: Asparagus & Tomato",
-   "intro": "20201225, The world's prettiest green asparagus and red tomatoes look just like a Christmas tree. Parmesan cheese fell over them like snow.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "20201225-세상에서-제일-예쁜-녹색의-아스파라거스와-빨간색의-토마"
  },
  {
