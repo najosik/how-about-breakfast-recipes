@@ -50479,28 +50479,21 @@
   "weather": "-10도/맑음, 11분/운동",
   "failed": false,
   "calories": null,
-  "title": "20221227, #조식다이어리 636, -10도/맑음, 11분/운동",
+  "title": "구운 연어 샐러드",
   "credit": null,
   "hashtags": [
    "샐러드",
    "조식다이어리"
   ],
-  "intro": "20221227, #조식다이어리 636, -10도/맑음, 11분/운동\n.\n달군 팬에 올리브오일, 소금소금, 후추후추 연어를 굽는다. 양상추, 토마토, 양파, 구운 연어를 올리고 호두와 비네그레트 드레싱, #샐러드",
-  "ingredients": null,
-  "steps": null,
+  "intro": "20221227, #조식다이어리 636, -10도/맑음, 11분/운동\n\n달군 팬에 올리브오일, 소금소금, 후추후추 연어를 굽는다. 양상추, 토마토, 양파, 구운 연어를 올리고 호두와 비네그레트 드레싱, #샐러드",
+  "ingredients": "- 연어 120g\n- 양상추 80g\n- 토마토 1/2개\n- 양파 1/6개(약 30g)\n- 호두 10g(2~3알)\n- 올리브오일 1t\n- 소금 한 꼬집\n- 후추 약간\n- 비네그레트 드레싱(올리브오일 2t, 화이트와인 비니거 1t, 소금 약간)",
+  "steps": "1. 연어는 굽기 15분 전에 꺼내 물기를 닦고 소금, 후추를 뿌린다.\n2. 양파는 얇게 썰어 찬물에 10분 담갔다가 물기를 뺀다.\n3. 양상추는 한입 크기로 뜯고 토마토는 웨지로 썬다.\n4. 호두는 마른 팬에 약불로 2~3분 볶아 굵게 부순다.\n5. 달군 팬에 올리브오일을 두르고 연어를 껍질 쪽부터 중불에서 4분, 뒤집어 2~3분 굽는다.\n6. 접시에 양상추, 토마토, 양파를 담고 연어를 올린다.\n7. 호두를 뿌리고 비네그레트 드레싱을 두른다.",
   "raw": "20221227, #조식다이어리 636, -10도/맑음, 11분/운동\n\n.\n\n달군 팬에 올리브오일, 소금소금, 후추후추 연어를 굽는다. 양상추, 토마토, 양파, 구운 연어를 올리고 호두와 비네그레트 드레싱, #샐러드",
   "image": "https://images.how-about-breakfast.com/images/636.jpg",
   "gallery": [
    "https://images.how-about-breakfast.com/images/636.jpg",
    "https://images.how-about-breakfast.com/images/636_2.jpg"
   ],
-  "_en": {
-   "hash": "0f29e79cb2751f7260e38cfc0967d5563c552754e100cff18909d7d0555cde85",
-   "title": "Seared Salmon Salad",
-   "intro": "20221227, #breakfastdiary 636, -10°C/clear, 11min/exercise\n.\nSear the salmon in a hot pan with olive oil, salt, and pepper. Top lettuce, tomato, and onion with the seared salmon, then finish with walnuts and vinaigrette, #salad",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "20221227-조식다이어리-636-10도-맑음-11분-운동"
  },
  {
