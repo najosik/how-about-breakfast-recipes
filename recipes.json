@@ -38625,7 +38625,7 @@
   "weather": "-1도/부분적으로 흐림",
   "failed": false,
   "calories": null,
-  "title": "알배추샐러드 알배추",
+  "title": "알배추 샐러드",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38637,8 +38637,8 @@
    "조식다이어리"
   ],
   "intro": "20231226, #조식다이어리 933, -1도/부분적으로 흐림\n얼마 남지 않은 2023년, 몸과 마음이 더욱 바빠지는 이번 주 \n달군 팬에 올리브 오일 두르고 알배추 1/4잘라서 고루 굽는다. \n접시에 구운 알배추를 담고 다진 썬드라이드 토마토, 프라이드 샬롯, 실파, 파마산 치즈 뿌리고 비네그레트 드레싱으로 마무리,",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 알배추 1/4통(약 200g)\n- 올리브오일 2t\n- 썬드라이드 토마토 3쪽(약 15g)\n- 프라이드 샬롯 1T\n- 실파 1대\n- 파르미지아노 치즈 10g\n- 소금 한 꼬집\n- 후추 약간\n- 비네그레트 드레싱(올리브오일 2t, 화이트와인 비니거 1t, 소금 약간)",
+  "steps": "1. 알배추는 심을 남긴 채 세로로 4등분해 한 조각을 쓴다. 씻은 뒤 물기를 꼼꼼히 닦는다.\n2. 썬드라이드 토마토는 다지고 실파는 송송 썬다.\n3. 올리브오일, 비니거, 소금을 섞어 비네그레트 드레싱을 만든다.\n4. 달군 팬에 올리브오일을 두르고 알배추의 자른 면을 중불에서 3~4분씩 노릇하게 굽는다.\n5. 뒤집어 바깥 면도 2분 굽고 소금, 후추로 간한다.\n6. 접시에 담고 썬드라이드 토마토, 프라이드 샬롯, 실파를 뿌린다.\n7. 파르미지아노 치즈를 갈아 올리고 드레싱을 두른다.",
   "raw": "20231226, #조식다이어리 933, -1도/부분적으로 흐림\n\n얼마 남지 않은 2023년, 몸과 마음이 더욱 바빠지는 이번 주 \n\n#알배추샐러드\n\n달군 팬에 올리브 오일 두르고 알배추 1/4잘라서 고루 굽는다. \n접시에 구운 알배추를 담고 다진 썬드라이드 토마토, 프라이드 샬롯, 실파, 파마산 치즈 뿌리고 비네그레트 드레싱으로 마무리, \n\n#조식 #레시피 #미라클모닝 #샐러드 #알배추",
   "image": "https://images.how-about-breakfast.com/images/933.jpg",
   "gallery": [
@@ -38648,13 +38648,6 @@
    "https://images.how-about-breakfast.com/images/933_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/933.mp4",
-  "_en": {
-   "hash": "26e464edced300ef03cef14405b797ba636ca59cfb0dddc765004b50440bbcab",
-   "title": "Napa Cabbage Salad",
-   "intro": "20231226, #breakfastdiary 933, -1°C/partly cloudy\nWith 2023 almost over, this week has body and mind both running busier than ever \nHeat olive oil in a pan and sear a quarter head of napa cabbage evenly on all sides. \nPlate the seared cabbage and sprinkle with chopped sun-dried tomatoes, fried shallots, chives, and parmesan, then finish with vinaigrette dressing.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "알배추샐러드-알배추-2"
  },
  {
