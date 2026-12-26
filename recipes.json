@@ -25662,7 +25662,7 @@
   "weather": "-7도/부분적으로 흐림",
   "failed": false,
   "calories": null,
-  "title": "미옥서원 폴렌타",
+  "title": "주키니를 곁들인 폴렌타",
   "credit": "#나의프랑스식샐러드",
   "hashtags": [
    "나의프랑스식샐러드",
@@ -25674,8 +25674,8 @@
    "폴렌타"
   ],
   "intro": "20241227 #조식다이어리 1269, -7도/부분적으로 흐림\n보령 어디쯤, 산 중턱에, 데이터도 터지지 않는 서점이 있다고 하는데 가보고 싶구나. #미옥서원\n후다닥 #폴렌타 \n폴렌타는 거칠게 간 옥수수가루로 만든 이탈리아 북부 요리다. 멀리 한국까지 와서 고생이다.",
-  "ingredients": "폴렌타 1컵, 주키니 1/2개, 소금, 후추, 타임, 파마산치즈, 올리브오일, (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 냄비에 폴렌타와 물 1:4 비율로 붓고(1:2 비율로 넣었더니 너무 되직하게 나왔다) 소금소금, 끓이다가 되직해지면 올리브오일 1T, 파마산치즈 1T 넣고 섞어서 잠시 둔다. \n2. 주키니는 손톱만한 크기로 썰어서 달군 팬에 올리브오일 두르고 소금, 후추, 이런게 왜 집에 있는지 모르겠지만, 타임 뜯어서 넣고 볶는다. \n3. 그릇에 폴렌타 담고 주키니 얹은 다음 드레싱 두른다. \n\nInspired by #나의프랑스식샐러드\n\n#조식 #레시피 #미라클모닝 #폴렌타",
-  "steps": null,
+  "ingredients": "- 폴렌타 1컵 \n- 주키니 1/2개 \n- 소금 1/4t\n- 후추 1/4t\n- 타임 조금 \n- 파마산치즈 조금\n- 올리브오일 1t\n- 드레싱(올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t)",
+  "steps": "1. 냄비에 폴렌타와 물 1:4 비율로 붓고(1:2 비율로 넣었더니 너무 되직하게 나왔다) 소금소금, 끓이다가 되직해지면 올리브오일 1T, 파마산치즈 1T 넣고 섞어서 잠시 둔다. \n2. 주키니는 손톱만한 크기로 썰어서 달군 팬에 올리브오일 두르고 소금, 후추, 이런게 왜 집에 있는지 모르겠지만, 타임 뜯어서 넣고 볶는다. \n3. 그릇에 폴렌타 담고 주키니 얹은 다음 드레싱 두른다. ",
   "raw": "20241227 #조식다이어리 1269, -7도/부분적으로 흐림\n\n보령 어디쯤, 산 중턱에, 데이터도 터지지 않는 서점이 있다고 하는데 가보고 싶구나. #미옥서원\n\n후다닥 #폴렌타 \n폴렌타는 거칠게 간 옥수수가루로 만든 이탈리아 북부 요리다. 멀리 한국까지 와서 고생이다. \n\n👉재료는\n폴렌타 1컵, 주키니 1/2개, 소금, 후추, 타임, 파마산치즈, 올리브오일, (드레싱) 올리브오일 3T, 화이트와인 비니거 1T, 홀그레인 머스타드 1t\n\n👉이렇게\n1. 냄비에 폴렌타와 물 1:4 비율로 붓고(1:2 비율로 넣었더니 너무 되직하게 나왔다) 소금소금, 끓이다가 되직해지면 올리브오일 1T, 파마산치즈 1T 넣고 섞어서 잠시 둔다. \n2. 주키니는 손톱만한 크기로 썰어서 달군 팬에 올리브오일 두르고 소금, 후추, 이런게 왜 집에 있는지 모르겠지만, 타임 뜯어서 넣고 볶는다. \n3. 그릇에 폴렌타 담고 주키니 얹은 다음 드레싱 두른다. \n\nInspired by #나의프랑스식샐러드\n\n#조식 #레시피 #미라클모닝 #폴렌타",
   "image": "https://images.how-about-breakfast.com/images/1269.jpg",
   "gallery": [
@@ -25686,13 +25686,6 @@
    "https://images.how-about-breakfast.com/images/1269_5.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1269.mp4",
-  "_en": {
-   "hash": "0ecb10abef891db49634451819d753cde1e624c1758614baa51e9cc0d77b9d5b",
-   "title": "Miokseowon Polenta",
-   "intro": "20241227 #breakfastdiary 1269, -7°C/partly cloudy\nSomewhere in Boryeong, partway up a mountain, there's supposedly a bookstore with no cell signal — #miokseowon. I'd love to visit sometime.\nA quick #polenta\nPolenta is a northern Italian dish made from coarsely ground corn flour. It's come a long way to end up struggling here in Korea.",
-   "ingredients": "1 cup polenta, 1/2 zucchini, salt, pepper, thyme, parmesan cheese, olive oil, (dressing) 3T olive oil, 1T white wine vinegar, 1t whole grain mustard",
-   "steps": "1. Pour polenta and water into a pot at a 1:4 ratio (tried 1:2 once and it came out way too thick), salt it, bring to a boil, and once it thickens, stir in 1T olive oil and 1T parmesan cheese and let it sit for a moment.\n2. Cut the zucchini into small, nail-sized pieces, heat olive oil in a pan, add salt, pepper, and — not sure why I even have this at home, but — thyme, torn up, and sauté.\n3. Plate the polenta, top with the zucchini, and drizzle with the dressing.\n\nInspired by #myfrenchsalad\n\n#breakfast #recipe #miraclemorning #polenta"
-  },
   "page_id": "미옥서원-폴렌타"
  },
  {
