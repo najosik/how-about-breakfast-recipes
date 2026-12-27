@@ -38563,7 +38563,7 @@
   "weather": "-3/부분적으로 흐림",
   "failed": false,
   "calories": null,
-  "title": "방어세비체 세비체",
+  "title": "방어 세비체",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38574,8 +38574,8 @@
    "조식다이어리"
   ],
   "intro": "20231229, #조식다이어리 936, -3/부분적으로 흐림\n방어가 제철이다. 기름기 많은 생선이니 세비체처럼 급속 숙성시켜 먹는 게 좋을 것 같다. #방어세비체\n방어 썰어서 소금 조금 뿌린다. 레몬 1개 제스트, 주스를 짠다. 올리브 오일, 꿀, 딜 다져서 넣고 방어에 붓는다. (세비체의 핵심, 숙성의 시간이다.) \n방울 토마토, 아보카도, (미리 물에 담가 둔) 양파 넣고 골고루 섞는다. \n접시에 담고 케이퍼, 후추로 마무리,",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 횟감용 방어 200g\n- 레몬 1개(제스트와 즙)\n- 방울토마토 8개\n- 아보카도 1/2개\n- 양파 1/4개\n- 케이퍼 1T\n- 올리브오일 1T\n- 꿀 1t\n- 딜 3~4줄기\n- 소금 1/4t\n- 후추 약간",
+  "steps": "1. 양파는 얇게 썰어 찬물에 10분 담갔다가 물기를 뺀다.\n2. 방어는 물기를 닦고 1.5cm로 깍둑 썰어 소금을 뿌린다.\n3. 레몬 제스트와 즙, 올리브오일, 꿀, 다진 딜을 섞어 방어에 붓는다.\n4. 냉장고에서 15~20분, 겉이 하얗게 변할 때까지 재운다.\n5. 방울토마토는 반으로, 아보카도는 깍둑 썰어 양파와 함께 넣고 살살 섞는다.\n6. 접시에 담고 케이퍼와 후추를 올린다.",
   "raw": "20231229, #조식다이어리 936, -3/부분적으로 흐림\n\n방어가 제철이다. 기름기 많은 생선이니 세비체처럼 급속 숙성시켜 먹는 게 좋을 것 같다. #방어세비체\n\n방어 썰어서 소금 조금 뿌린다. 레몬 1개 제스트, 주스를 짠다. 올리브 오일, 꿀, 딜 다져서 넣고 방어에 붓는다. (세비체의 핵심, 숙성의 시간이다.) \n방울 토마토, 아보카도, (미리 물에 담가 둔) 양파 넣고 골고루 섞는다. \n접시에 담고 케이퍼, 후추로 마무리, \n\n#조식 #레시피 #미라클모닝 #세비체",
   "image": "https://images.how-about-breakfast.com/images/936.jpg",
   "gallery": [
@@ -38584,13 +38584,6 @@
    "https://images.how-about-breakfast.com/images/936_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/936.mp4",
-  "_en": {
-   "hash": "602a572f2572187c10aef2f407e7521341e29e7c0bb564426fdc104f203b5514",
-   "title": "Yellowtail Ceviche",
-   "intro": "20231229, #breakfastdiary 936, -3°C/partly cloudy\nYellowtail is in season. Since it's such a fatty fish, it seems like a good idea to quick-cure it ceviche-style. #yellowtailceviche\nSlice the yellowtail and sprinkle with a little salt. Zest one lemon and squeeze its juice. Add olive oil, honey, and chopped dill, and pour over the fish. (The heart of ceviche — this curing time.) \nAdd cherry tomatoes, avocado, and onion (soaked in water beforehand), and mix well. \nPlate it and finish with capers and pepper.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "방어세비체-세비체"
  },
  {
