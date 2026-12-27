@@ -38614,7 +38614,7 @@
   "weather": "-2도/맑음",
   "failed": false,
   "calories": null,
-  "title": "중국식양상추샐러드 양상추",
+  "title": "중국식 양상추 샐러드",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38625,8 +38625,8 @@
    "중국식양상추샐러드"
   ],
   "intro": "20231228, #조식다이어리 935, -2도/맑음\n양상추, 늘 샐러드나 햄버거 속재료의 일부분, 조연급 재료로 생각했는데 이렇게 만들면 아주 근사한 주연이 된다. \n웍에 오일 두르고 얇게 게 썬 마늘을 바삭하게 튀긴다. 노릇해 지면 마늘만 건진다. \n(기름이 남아 있는) 마늘 구운 웍에 굴소스 2T, 간장 1T, 물 120ml, 설탕 1/2 t 넣고 섞어서 드레싱을 만든다. \n같은 웍에 물을 끓이고 손질한 양상추 한 통을 사등분해서 살짝 데친다. \n양상추 물기를 짜고 그릇에 눌러 담아 모양을 잡은 뒤 뒤집어 접시에 놓는다. 드레싱 붓고 튀긴 마늘을 얹는다. \n양상추는 영어로 Iceberg lettuce라는 사실을 알게됐다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 양상추 1통(약 400g)\n- 마늘 6쪽\n- 식용유 2T\n- 드레싱(굴소스 2T, 간장 1T, 설탕 1/2t, 물 120ml)",
+  "steps": "1. 마늘은 얇게 썰어 키친타월로 물기를 닦는다.\n2. 웍에 식용유와 마늘을 함께 넣고 약불에서 3~4분, 연한 노란빛이 되면 마늘만 건진다.\n3. 기름이 남은 웍에 드레싱 재료를 넣고 1~2분 끓여 그릇에 덜어 둔다.\n4. 같은 웍에 물을 끓이고, 사등분한 양상추를 20~30초 살짝 데친다.\n5. 양상추의 물기를 짜고 그릇에 눌러 담아 모양을 잡은 뒤 접시에 뒤집어 놓는다.\n6. 드레싱을 붓고 튀긴 마늘을 얹는다.",
   "raw": "20231228, #조식다이어리 935, -2도/맑음\n\n양상추, 늘 샐러드나 햄버거 속재료의 일부분, 조연급 재료로 생각했는데 이렇게 만들면 아주 근사한 주연이 된다. \n\n#중국식양상추샐러드\n\n웍에 오일 두르고 얇게 게 썬 마늘을 바삭하게 튀긴다. 노릇해 지면 마늘만 건진다. \n(기름이 남아 있는) 마늘 구운 웍에 굴소스 2T, 간장 1T, 물 120ml, 설탕 1/2 t 넣고 섞어서 드레싱을 만든다. \n같은 웍에 물을 끓이고 손질한 양상추 한 통을 사등분해서 살짝 데친다. \n양상추 물기를 짜고 그릇에 눌러 담아 모양을 잡은 뒤 뒤집어 접시에 놓는다. 드레싱 붓고 튀긴 마늘을 얹는다. \n\n#조식 #레시피 #미라클모닝 #양상추\n\n양상추는 영어로 Iceberg lettuce라는 사실을 알게됐다. ",
   "image": "https://images.how-about-breakfast.com/images/935.jpg",
   "gallery": [
@@ -38634,13 +38634,6 @@
    "https://images.how-about-breakfast.com/images/935_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/935.mp4",
-  "_en": {
-   "hash": "15d7fe53efe7fe9c108004d1dbdd6c920a96d23ec96cf3acf6d243e6c32ed5af",
-   "title": "Chinese-Style Lettuce Salad",
-   "intro": "20231228, #breakfastdiary 935, -2°C/clear\nI'd always thought of iceberg lettuce as a supporting player — a bit part in salads or burgers — but made this way, it becomes a proper leading role. \nHeat oil in a wok and fry thinly sliced garlic until crisp. Once golden, scoop out just the garlic. \nIn the same wok (with the garlic oil still in it), mix in 2T oyster sauce, 1T soy sauce, 120ml water, and 1/2t sugar to make a dressing. \nIn the same wok, bring water to a boil and briefly blanch a whole head of trimmed lettuce, cut into quarters. \nSqueeze the water out of the lettuce, press it into a bowl to shape it, then flip it out onto a plate. Pour over the dressing and top with the fried garlic. \nI just learned that 양상추 is called iceberg lettuce in English.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "중국식양상추샐러드-양상추"
  },
  {
