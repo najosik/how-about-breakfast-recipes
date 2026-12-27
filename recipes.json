@@ -25675,7 +25675,7 @@
   "weather": "-3도/부분적으로 흐림, 20분/운동(M)",
   "failed": false,
   "calories": null,
-  "title": "토마토팍시 토마토",
+  "title": "토마토 팍시",
   "credit": "#나의프랑스식오븐요리",
   "hashtags": [
    "나의프랑스식오븐요리",
@@ -25687,8 +25687,8 @@
    "토마토팍시"
   ],
   "intro": "20241228 #조식다이어리 1270, -3도/부분적으로 흐림, 20분/운동(M)\n프랑스어 Farci는 영어로 하면 Stuffed, ‘속을 채우다’는 뜻이다. 토마토, 파프리카 등의 속을 파내고 고기나 야채를 조리해서 속을 채운 요리다. \n속이 꽉찬 조식 99.9🎶 #토마토팍시",
-  "ingredients": "토마토 5개, (소재료) 양파 1/2개, 마늘 1개, 새송이 버섯 1개, 주키니 1/4개, 파마산치즈, 빵가루, 계란 1개, 올리브오일, 소금, 후추\n\n👉이렇게\n1. 토마토에 담을 소부터 만들자. 달군 팬에 올리브오일 두르고 다진 양파, 다진 마늘 볶다가 소금, 후추, 허브와 함께 다진 버섯 볶는다. 믹싱볼에 담고, \n2. 다진 주키니, 빵가루, 파마산치즈, 계란 1개, 소금 1t, 후추 1t 넣고 골고루 섞는다. \n3. 토마토 깨끗하게 씻어서 꼭지 부분을 잘라내고 속을 파낸 뒤 안과 밖에 올리브오일 바른 뒤 준비한 소를 담는다. \n4. 180도 오븐에 15분 구운 뒤 꼭지 부분은 꺼내고 210도로 올려서 15분 굽는다.  \n\nInspired by #나의프랑스식오븐요리\n\n#조식 #레시피 #미라클모닝 #토마토",
-  "steps": null,
+  "ingredients": "- 토마토 5개 \n- 소재료(양파 1/2개, 마늘 1개, 새송이 버섯 1개, 주키니 1/4개, 파마산치즈, 빵가루, 계란 1개, 올리브오일, 소금, 후추)",
+  "steps": "1. 토마토에 담을 소부터 만들자. 달군 팬에 올리브오일 두르고 다진 양파, 다진 마늘 볶다가 소금, 후추, 허브와 함께 다진 버섯 볶는다. 믹싱볼에 담고, \n2. 다진 주키니, 빵가루, 파마산치즈, 계란 1개, 소금 1t, 후추 1t 넣고 골고루 섞는다. \n3. 토마토 깨끗하게 씻어서 꼭지 부분을 잘라내고 속을 파낸 뒤 안과 밖에 올리브오일 바른 뒤 준비한 소를 담는다. \n4. 180도 오븐에 15분 구운 뒤 꼭지 부분은 꺼내고 210도로 올려서 15분 굽는다.  ",
   "raw": "20241228 #조식다이어리 1270, -3도/부분적으로 흐림, 20분/운동(M)\n\n프랑스어 Farci는 영어로 하면 Stuffed, ‘속을 채우다’는 뜻이다. 토마토, 파프리카 등의 속을 파내고 고기나 야채를 조리해서 속을 채운 요리다. \n\n속이 꽉찬 조식 99.9🎶 #토마토팍시\n\n👉재료는\n토마토 5개, (소재료) 양파 1/2개, 마늘 1개, 새송이 버섯 1개, 주키니 1/4개, 파마산치즈, 빵가루, 계란 1개, 올리브오일, 소금, 후추\n\n👉이렇게\n1. 토마토에 담을 소부터 만들자. 달군 팬에 올리브오일 두르고 다진 양파, 다진 마늘 볶다가 소금, 후추, 허브와 함께 다진 버섯 볶는다. 믹싱볼에 담고, \n2. 다진 주키니, 빵가루, 파마산치즈, 계란 1개, 소금 1t, 후추 1t 넣고 골고루 섞는다. \n3. 토마토 깨끗하게 씻어서 꼭지 부분을 잘라내고 속을 파낸 뒤 안과 밖에 올리브오일 바른 뒤 준비한 소를 담는다. \n4. 180도 오븐에 15분 구운 뒤 꼭지 부분은 꺼내고 210도로 올려서 15분 굽는다.  \n\nInspired by #나의프랑스식오븐요리\n\n#조식 #레시피 #미라클모닝 #토마토",
   "image": "https://images.how-about-breakfast.com/images/1270.jpg",
   "gallery": [
@@ -25698,13 +25698,6 @@
    "https://images.how-about-breakfast.com/images/1270_4.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1270.mp4",
-  "_en": {
-   "hash": "d069703c48f1c95dccb29905b2970843461f325f15aa3186e7699a3e9d2f9bc5",
-   "title": "Tomato Farci",
-   "intro": "20241228 #breakfastdiary 1270, -3°C/partly cloudy, 20 min/exercise (M)\nThe French word \"farci\" means \"stuffed\" in English. It's a dish where you hollow out tomatoes, bell peppers, and the like, and fill them with cooked meat or vegetables.\nA fully-stuffed breakfast, 99.9🎶 — #tomatofarci",
-   "ingredients": "5 tomatoes, (filling) 1/2 onion, 1 clove garlic, 1 king oyster mushroom, 1/4 zucchini, parmesan cheese, breadcrumbs, 1 egg, olive oil, salt, pepper",
-   "steps": "1. Let's start with the filling for the tomatoes. Heat olive oil in a pan, sauté the minced onion and garlic, then add the minced mushroom with salt, pepper, and herbs, and sauté. Transfer to a mixing bowl,\n2. Add the minced zucchini, breadcrumbs, parmesan cheese, 1 egg, 1t salt, and 1t pepper, and mix well.\n3. Wash the tomatoes well, cut off the tops, hollow them out, brush olive oil inside and out, and fill with the prepared filling.\n4. Bake in a 180°C oven for 15 minutes, then remove the tops, raise the temperature to 210°C, and bake for another 15 minutes.\n\nInspired by #myfrenchovencooking\n\n#breakfast #recipe #miraclemorning #tomato"
-  },
   "page_id": "토마토팍시-토마토"
  },
  {
