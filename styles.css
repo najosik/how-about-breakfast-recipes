@@ -268,6 +268,10 @@ p.subtitle{margin:0; color:var(--ink-soft); font-size:15px; max-width:560px;}
   display:inline-flex; align-items:center; gap:4px; margin-left:6px; font-size:11px; font-weight:700;
   color:#8a6100; border:1px solid #e8c465; border-radius:20px; padding:2px 9px; background:#fff3cf;
 }
+.yearly-medal-badge{
+  display:inline-flex; align-items:center; gap:4px; margin-left:6px; font-size:11px; font-weight:700;
+  color:var(--green-dark); border:1px solid var(--green); border-radius:20px; padding:2px 9px; background:var(--mint);
+}
 h3.card-title{
   font-family:'Nanum Myeongjo',serif; font-weight:700; font-size:18px;
   margin:0 0 8px; color:var(--teal-deep); line-height:1.35;
@@ -277,108 +281,104 @@ h3.card-title{
 .card-tags{display:flex; gap:6px; flex-wrap:wrap;}
 .card-tags span{font-size:11.5px; color:var(--teal-deep); background:var(--teal-pale); padding:2px 8px; border-radius:4px;}
 
-/* Vote page (이달의 조식) */
-/* ============ 명예의 전당 (Sub-Hall) ============ */
-.hall-hero{padding:36px 0 24px; display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap;}
-.hall-hero-text{display:flex; flex-direction:column; gap:8px;}
-.hall-title{margin:0; font-family:'Noto Serif KR',serif; font-size:44px; font-weight:900; line-height:1.1; letter-spacing:-0.02em; color:var(--ink);}
-.hall-subtitle{margin:0; font-size:15px; color:var(--text-2);}
-.hall-tabs{display:flex; gap:4px;}
-.hall-tabs button{height:44px; padding:0 14px; border:0; background:transparent; font:inherit; font-size:14.5px; color:var(--text-3); cursor:pointer; text-underline-offset:9px; text-decoration-thickness:3px; text-decoration-color:var(--green);}
-.hall-tabs button[aria-selected="true"]{color:var(--ink); font-weight:700; text-decoration:underline;}
+/* ============ 명예의 전당 (Sub-Hall) — 연간 "올해의 조식" 토너먼트 투표 ============ */
+.poty-hero{padding:36px 0 28px;}
+.poty-title{margin:0 0 8px; font-family:'Noto Serif KR',serif; font-size:44px; font-weight:900; line-height:1.1; letter-spacing:-0.02em; color:var(--ink);}
+.poty-subtitle{margin:0; font-size:15px; color:var(--text-2);}
 
-.hall-content{padding-top:24px; border-top:3px solid var(--ink);}
-.hall-podium{display:grid; grid-template-columns:6fr 6fr; gap:32px; margin-bottom:56px;}
-.hall-first-wrap{display:flex; flex-direction:column; gap:14px;}
-.hall-first-wrap .hall-vote-btn{align-self:flex-start;}
-.hall-first{display:flex; flex-direction:column; gap:14px; text-decoration:none; color:var(--ink);}
-.hall-first-media{position:relative;}
-.hall-first-media .card-photo{width:100%; aspect-ratio:auto; height:420px; margin:0;}
-.hall-first-media img,.hall-first-media .card-thumb{display:block; width:100%; height:420px; object-fit:cover; margin-bottom:0;}
-.hall-first-rank{position:absolute; left:0; top:0; padding:12px 18px 8px; background:var(--green); color:#fff; font-family:'Fraunces',serif; font-size:52px; font-weight:800; line-height:1;}
-.hall-first-meta{display:flex; justify-content:space-between; align-items:baseline; font-family:'Fraunces',serif; font-size:13.5px; color:var(--text-2);}
-.hall-first-meta .votes{font-size:19px; font-weight:800; color:var(--green-dark);}
-.hall-first-title{font-family:'Noto Serif KR',serif; font-size:26px; font-weight:900; line-height:1.3;}
+/* ---- 투표 진행 중 섹션 ---- */
+.poty-active{border-top:3px solid var(--ink); padding:28px 0 48px;}
+.poty-active-head{display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:10px;}
+.poty-active-eyebrow{display:flex; align-items:baseline; gap:12px;}
+.poty-active-eyebrow .year{font-family:'Fraunces',serif; font-size:30px; font-weight:800; color:var(--green-dark);}
+.poty-active-eyebrow .label{font-family:'Noto Serif KR',serif; font-size:22px; font-weight:900;}
+.poty-countdown{font-size:13.5px; color:var(--text-2); display:flex; align-items:center; gap:8px;}
+.poty-countdown .dday{font-family:'Fraunces',serif; font-weight:800; color:var(--clay); background:var(--clay-pale); padding:3px 10px;}
+.poty-participation{font-size:12.5px; color:var(--text-3); margin:0 0 10px;}
+.poty-note{margin-top:30px; padding:16px 18px; background:var(--mint); font-size:13px; color:var(--text-2); display:flex; gap:10px; align-items:flex-start; max-width:640px; margin-left:auto; margin-right:auto;}
 
-.hall-podium-side{display:flex; flex-direction:column; gap:28px;}
-.hall-side-wrap{display:flex; flex-direction:column; gap:10px; border-bottom:1px solid var(--rule); padding-bottom:24px;}
-.hall-side-wrap:last-child{border-bottom:0; padding-bottom:0;}
-.hall-side-wrap .hall-vote-btn{align-self:flex-start; margin-left:calc(180px + 20px);}
-.hall-side-item{display:flex; gap:20px; text-decoration:none; color:var(--ink);}
-.hall-side-media{position:relative; flex:0 0 auto;}
-.hall-side-media .card-photo{width:180px; aspect-ratio:auto; height:150px; margin:0;}
-.hall-side-media img,.hall-side-media .card-thumb{display:block; width:180px; height:150px; object-fit:cover; margin-bottom:0;}
-.hall-side-rank{position:absolute; left:0; top:0; padding:6px 12px 4px; background:var(--ink); color:var(--paper); font-family:'Fraunces',serif; font-size:28px; font-weight:800; line-height:1;}
-.hall-side-info{display:flex; flex-direction:column; justify-content:flex-end; gap:6px; min-width:0;}
-.hall-side-info .meta{font-family:'Fraunces',serif; font-size:12.5px; color:var(--text-2);}
-.hall-side-info .title{font-family:'Noto Serif KR',serif; font-size:18px; font-weight:900; line-height:1.35;}
-.hall-side-info .votes{font-family:'Fraunces',serif; font-size:15px; font-weight:800; color:var(--green-dark);}
+.poty-no-active{padding:60px 20px; text-align:center; color:var(--text-2); font-family:'Noto Serif KR',serif; font-size:18px;}
+.poty-no-active p{margin:10px 0 0; font-size:14px; color:var(--text-3); font-family:'Noto Sans KR',sans-serif;}
 
-.hall-rest-wrap{display:grid; grid-template-columns:8fr 4fr; gap:32px; padding-bottom:56px;}
-.hall-rest h2{margin:0; padding-bottom:12px; border-bottom:1px solid var(--ink); font-family:'Noto Serif KR',serif; font-size:22px; font-weight:900;}
-.hall-rest-list{margin:0; padding:0; list-style:none;}
-.hall-rest-list li{min-height:64px; display:flex; align-items:center; gap:18px; border-bottom:1px solid var(--rule);}
-.hall-rest-rank{width:48px; flex:0 0 auto; font-family:'Fraunces',serif; font-size:17px; font-weight:800; color:var(--text-3);}
-.hall-rest-list a.title{flex:1 1 auto; min-width:0; font-family:'Noto Serif KR',serif; font-size:16.5px; font-weight:700; color:var(--ink); text-decoration:none;}
-.hall-rest-list a.title:hover{color:var(--green-dark);}
-.hall-rest-votes{font-family:'Fraunces',serif; font-size:14px; color:var(--text-2); flex:0 0 auto;}
-.hall-vote-btn{flex:0 0 auto; width:96px; height:40px; border:1px solid var(--ink); background:transparent; color:var(--ink); font:inherit; font-size:13px; font-weight:700; cursor:pointer;}
-.hall-vote-btn[aria-pressed="true"]{background:var(--green); border-color:var(--green); color:#fff; cursor:default;}
-.hall-vote-btn:disabled:not([aria-pressed="true"]){opacity:0.4; cursor:default;}
+/* ---- "투표 완료" 카드 ---- */
+.poty-done{max-width:480px; margin:30px auto 0; text-align:center; padding:40px 32px; background:var(--mint);}
+.poty-done .check{font-size:34px; margin-bottom:14px;}
+.poty-done .eyebrow{font-family:'Fraunces',serif; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; color:var(--green-dark); margin-bottom:18px;}
+.poty-done .thumb{width:190px; height:190px; margin:0 auto 16px; overflow:hidden; box-shadow:0 14px 34px rgba(0,0,0,.12); background:var(--paper);}
+.poty-done .thumb img,.poty-done .thumb .card-thumb,.poty-done .thumb .card-photo{width:100%; height:100%; object-fit:cover; display:block; margin:0;}
+.poty-done .my-pick-label{font-size:12.5px; color:var(--text-3); margin-bottom:6px;}
+.poty-done .title{font-family:'Noto Serif KR',serif; font-size:23px; font-weight:900; color:var(--ink); margin-bottom:22px; word-break:keep-all;}
+.poty-done .msg{font-size:13.5px; color:var(--text-2); line-height:1.7; margin:0 0 22px;}
+.poty-done .replay-btn{height:42px; padding:0 22px; border:1px solid var(--line-strong); background:transparent; color:var(--text-2); font:inherit; font-size:13px; cursor:pointer;}
+.poty-done .replay-btn:hover{border-color:var(--ink); color:var(--ink);}
 
-.hall-howto{align-self:flex-start; padding:28px; background:var(--mint); display:flex; flex-direction:column; gap:14px;}
-.hall-howto-eyebrow{font-size:12px; letter-spacing:0.14em; font-weight:700; color:var(--green-dark);}
-.hall-howto-title{font-family:'Noto Serif KR',serif; font-size:22px; font-weight:900; line-height:1.35;}
-.hall-howto-desc{margin:0; font-size:14px; line-height:1.7; color:#3A3934;}
-.hall-howto a{font-size:13px; color:var(--green-dark);}
+/* ---- 역대 올해의 조식 아카이브 ---- */
+.poty-archive{padding:40px 0 60px;}
+.poty-archive h2{margin:0 0 28px; font-family:'Noto Serif KR',serif; font-size:26px; font-weight:900;}
+.poty-archive-empty{padding:48px 20px; text-align:center; background:var(--mint);}
+.poty-archive-empty .big{font-family:'Fraunces',serif; font-size:17px; font-weight:800; color:var(--green-dark); margin-bottom:10px;}
+.poty-archive-empty p{margin:0; font-size:14px; color:var(--text-2); line-height:1.7;}
 
-.hall-empty{padding:60px 20px; text-align:center; color:var(--text-2); font-family:'Noto Serif KR',serif; font-size:18px;}
+.poty-year-block{padding:40px 0; border-bottom:3px solid var(--ink);}
+.poty-year-block:first-child{padding-top:0;}
 
-@media (max-width:760px){
-  .hall-title{font-size:32px;}
-  .hall-hero{flex-direction:column; align-items:flex-start;}
-  .hall-podium{grid-template-columns:1fr; gap:24px;}
-  .hall-first-media .card-photo{height:280px;}
-  .hall-first-media img,.hall-first-media .card-thumb{height:280px;}
-  .hall-podium-side{flex-direction:row; flex-wrap:wrap;}
-  .hall-side-wrap{flex:1 1 calc(50% - 14px); min-width:0; border-bottom:0; padding-bottom:0;}
-  .hall-side-wrap .hall-vote-btn{margin-left:0;}
-  .hall-side-item{flex-direction:column; gap:8px;}
-  .hall-side-media .card-photo{width:100%; height:140px;}
-  .hall-side-media img,.hall-side-media .card-thumb{width:100%; height:140px;}
-  .hall-rest-wrap{grid-template-columns:1fr;}
-  .hall-rest-list li{gap:10px;}
-  .hall-vote-btn{width:76px;}
+.poty-winner{display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:start; margin-bottom:8px; text-decoration:none; color:inherit;}
+.poty-winner-media{position:relative;}
+.poty-winner-media .card-photo{width:100%; aspect-ratio:auto; height:380px; margin:0;}
+.poty-winner-media img,.poty-winner-media .card-thumb{display:block; width:100%; height:380px; object-fit:cover; margin-bottom:0;}
+.poty-winner-media .year-badge{position:absolute; left:0; top:0; background:var(--green); color:#fff; font-family:'Fraunces',serif; font-size:40px; font-weight:800; line-height:1; padding:14px 20px 10px;}
+.poty-winner-info{display:flex; flex-direction:column; justify-content:center; min-height:380px; gap:14px;}
+.poty-winner-info .eyebrow{font-family:'Fraunces',serif; font-size:13px; letter-spacing:0.1em; text-transform:uppercase; color:var(--green-dark);}
+.poty-winner-info .title{font-family:'Noto Serif KR',serif; font-size:36px; font-weight:900; line-height:1.25; color:var(--ink); word-break:keep-all;}
+.poty-winner-info .votes{font-family:'Fraunces',serif; font-size:17px; font-weight:800; color:var(--clay);}
+.poty-winner-info .meta{font-size:13px; color:var(--text-3);}
+
+.poty-rest-heading{margin:36px 0 14px; font-family:'Fraunces',serif; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-3); border-top:1px solid var(--rule); padding-top:20px;}
+.poty-rest-grid{display:grid; grid-template-columns:repeat(6,1fr); gap:18px;}
+.poty-rest-item{display:flex; flex-direction:column; gap:7px; text-decoration:none; color:inherit;}
+.poty-rest-item .rank{font-family:'Fraunces',serif; font-size:12px; font-weight:800; color:var(--text-3);}
+.poty-rest-item .card-photo{width:100%; aspect-ratio:1; margin:0;}
+.poty-rest-item img,.poty-rest-item .card-thumb{display:block; width:100%; aspect-ratio:1; object-fit:cover; margin-bottom:0;}
+.poty-rest-item .title{font-size:12.5px; font-weight:700; color:var(--ink); line-height:1.4; word-break:keep-all;}
+.poty-rest-item .votes{font-family:'Fraunces',serif; font-size:11.5px; color:var(--text-3);}
+
+@media (max-width:860px){
+  .poty-title{font-size:32px;}
+  .poty-winner{grid-template-columns:1fr; gap:18px;}
+  .poty-winner-media .card-photo,.poty-winner-media img,.poty-winner-media .card-thumb{height:280px;}
+  .poty-winner-info{min-height:auto;}
+  .poty-winner-info .title{font-size:28px;}
+  .poty-rest-grid{grid-template-columns:repeat(3,1fr);}
 }
 
 /* ---- World Cup bracket (separate module from vote-*, see worldcup.js) ---- */
 .wc-wrap{max-width:640px; margin:0 auto; text-align:center;}
-.wc-progress{font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--teal); margin-bottom:20px;}
-.wc-match{display:flex; align-items:center; justify-content:center; gap:18px;}
+.wc-progress{font-family:'Fraunces',serif; font-size:13px; letter-spacing:0.06em; text-transform:uppercase; color:var(--green-dark); margin-bottom:22px;}
+.wc-match{display:flex; align-items:center; justify-content:center; gap:22px;}
 .wc-card{
-  flex:1; max-width:220px; background:var(--paper-raised); border:1px solid var(--line); border-radius:6px;
-  padding:14px; cursor:pointer; transition:transform .25s ease, opacity .25s ease, border-color .15s, box-shadow .25s ease;
+  flex:1; max-width:240px; background:var(--paper); border:1px solid var(--rule);
+  padding:16px; cursor:pointer; transition:transform .25s ease, opacity .25s ease, border-color .15s, box-shadow .25s ease;
 }
-.wc-card:hover{border-color:var(--teal);}
-.wc-card .thumb{width:100%; aspect-ratio:1; border-radius:4px; overflow:hidden; margin:0 0 10px; background:var(--line);}
+.wc-card:hover{border-color:var(--green);}
+.wc-card .thumb{width:100%; aspect-ratio:1; overflow:hidden; margin:0 0 12px; background:var(--mint);}
 .wc-card .thumb img, .wc-card .thumb .card-photo{width:100%; height:100%; aspect-ratio:1; margin:0;}
 .wc-card .thumb img{object-fit:cover; display:block;}
-.wc-card .title{font-size:14px; font-weight:600; color:var(--ink); line-height:1.35;}
-.wc-vs{font-family:'Nanum Myeongjo',serif; font-size:20px; color:var(--ink-faint); flex:0 0 auto;}
-.wc-card.wc-pick{transform:scale(1.08); border-color:var(--teal); box-shadow:0 10px 28px rgba(0,0,0,.14); cursor:default;}
-.wc-card.wc-drop{transform:scale(.88); opacity:.25; cursor:default;}
+.wc-card .title{font-family:'Noto Serif KR',serif; font-size:15px; font-weight:700; color:var(--ink); line-height:1.4; word-break:keep-all;}
+.wc-vs{font-family:'Fraunces',serif; font-size:20px; font-weight:800; color:var(--text-3); flex:0 0 auto;}
+.wc-card.wc-pick{transform:scale(1.06); border-color:var(--green); box-shadow:0 10px 28px rgba(0,0,0,.12); cursor:default;}
+.wc-card.wc-drop{transform:scale(.9); opacity:.2; cursor:default;}
 .wc-champion{padding:36px 20px;}
 .wc-champion .crown{font-size:42px; margin-bottom:8px; animation:wc-bounce .6s ease;}
-.wc-champion .champion-label{font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--teal); margin-bottom:16px;}
-.wc-champion .thumb{width:200px; height:200px; margin:0 auto 16px; border-radius:8px; overflow:hidden; box-shadow:0 14px 34px rgba(0,0,0,.16); background:var(--line);}
+.wc-champion .champion-label{font-family:'Fraunces',serif; font-size:13px; letter-spacing:0.06em; text-transform:uppercase; color:var(--green-dark); margin-bottom:18px;}
+.wc-champion .thumb{width:220px; height:220px; margin:0 auto 18px; overflow:hidden; box-shadow:0 14px 34px rgba(0,0,0,.14); background:var(--mint);}
 .wc-champion .thumb img, .wc-champion .thumb .card-photo{width:100%; height:100%; aspect-ratio:1; margin:0;}
 .wc-champion .thumb img{object-fit:cover; display:block;}
-.wc-champion .title{font-family:'Nanum Myeongjo',serif; font-size:22px; color:var(--teal-deep);}
+.wc-champion .title{font-family:'Noto Serif KR',serif; font-size:24px; font-weight:900; color:var(--ink); word-break:keep-all;}
 .wc-announce{padding:70px 20px;}
-.wc-announce-text{font-family:'Nanum Myeongjo',serif; font-size:26px; color:var(--teal-deep); animation:wc-bounce .5s ease;}
+.wc-announce-text{font-family:'Noto Serif KR',serif; font-weight:900; font-size:26px; color:var(--green-dark); animation:wc-bounce .5s ease;}
 @keyframes wc-bounce{0%{transform:scale(.4); opacity:0;} 60%{transform:scale(1.15); opacity:1;} 100%{transform:scale(1);}}
-@media (max-width:520px){
-  .wc-match{flex-direction:column; gap:10px;}
+@media (max-width:640px){
+  .wc-match{flex-direction:column; gap:14px;}
   .wc-card{max-width:none; width:100%;}
   .wc-vs{padding:2px 0;}
 }
@@ -462,7 +462,7 @@ button.loadmore:hover{border-color:var(--teal); color:var(--teal);}
 .modal-hero-info{padding:22px 26px; display:flex; flex-direction:column; gap:12px;}
 .modal-eyebrow-row{display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
 .modal-eyebrow-row .stamp{margin-bottom:0;}
-.modal-eyebrow-row .fail-badge, .modal-eyebrow-row .medal-badge{margin-left:0;}
+.modal-eyebrow-row .fail-badge, .modal-eyebrow-row .medal-badge, .modal-eyebrow-row .yearly-medal-badge{margin-left:0;}
 .modal-date{font-family:'Fraunces',serif; font-weight:700; font-size:13px; color:var(--text-2);}
 .modal-weather{font-size:12.5px; color:var(--text-3);}
 .modal-share-btn{

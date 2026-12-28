@@ -49,23 +49,32 @@ SITE_BASE = 'https://how-about-breakfast.com'
 
 # 공유 CSS/JS가 바뀔 때마다 값을 올려서 Cloudflare/브라우저 캐시를 무효화한다.
 # (정적 페이지 index/archive/vote/privacy/en-privacy.html의 <link>/<script>도 함께 올려줄 것)
-ASSET_VERSION = '20261006'
+ASSET_VERSION = '20261228'
 
 
 def load_medal_winners():
-    """{page_id: target_month} for every 이달의 조식 vote round that has a
-    winner recorded - drives the medal badge on that record's card and
-    detail page. monthly-vote.json is optional (site works fine before the
-    feature's first round is ever registered)."""
+    """Returns (monthly_medals, yearly_medals), each {page_id: period_label},
+    for every vote round that has a winner recorded - drives the medal badge
+    on that record's card and detail page. monthly_medals comes from the
+    legacy "이달의 조식" (Breakfast of the Month) rounds (target_month);
+    yearly_medals comes from the "올해의 조식" (Breakfast of the Year) rounds
+    (target_year) the Hall of Fame page runs once a year. monthly-vote.json
+    is optional (site works fine before either feature's first round is ever
+    registered)."""
     if not os.path.exists(VOTE_PATH):
-        return {}
+        return {}, {}
     with open(VOTE_PATH, encoding='utf-8') as f:
         data = json.load(f)
-    return {
-        r['winner']: r['target_month']
-        for r in data.get('rounds', [])
-        if r.get('winner')
-    }
+    monthly_medals = {}
+    yearly_medals = {}
+    for r in data.get('rounds', []):
+        if not r.get('winner'):
+            continue
+        if 'target_year' in r:
+            yearly_medals[r['winner']] = r['target_year']
+        elif 'target_month' in r:
+            monthly_medals[r['winner']] = r['target_month']
+    return monthly_medals, yearly_medals
 
 # Static per-language labels for the recipe page chrome (headers, nav,
 # share button). Free-text recipe content itself comes from r['_en'].
@@ -86,6 +95,7 @@ LABELS = {
         'prev_prefix': '← 전날', 'next_suffix': '다음날 →',
         'footer_privacy': '개인정보처리방침',
         'medal_label': '이달의 조식',
+        'yearly_medal_label': '올해의 조식',
         'cook_start': '요리하기',
         'kcal_label': '1인분 열량',
         'no_checklist_note': '',
@@ -111,6 +121,7 @@ LABELS = {
         'prev_prefix': '← Previous', 'next_suffix': 'Next →',
         'footer_privacy': 'Privacy Policy',
         'medal_label': 'Breakfast of the Month',
+        'yearly_medal_label': 'Breakfast of the Year',
         'cook_start': 'Start Cooking',
         'kcal_label': 'Calories (per serving)',
         'no_checklist_note': '',
@@ -265,13 +276,15 @@ def clean_description(intro, title, fallback_suffix='레시피'):
     return cleaned[:150]
 
 
-def build_index(live, ids, medal_winners):
+def build_index(live, ids, monthly_medals, yearly_medals):
     slim = []
     for r, pid in zip(live, ids):
         rec = {k: r[k] for k in INDEX_FIELDS if k in r}
         rec['page_id'] = pid
-        if pid in medal_winners:
-            rec['medal'] = medal_winners[pid]
+        if pid in monthly_medals:
+            rec['medal'] = monthly_medals[pid]
+        if pid in yearly_medals:
+            rec['yearly_medal'] = yearly_medals[pid]
         slim.append(rec)
     with open(INDEX_PATH, 'w', encoding='utf-8') as f:
         json.dump(slim, f, ensure_ascii=False, separators=(',', ':'))
@@ -743,8 +756,9 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 """
 
 
-def build_pages(live, ids, lang='ko', medal_winners=None):
-    medal_winners = medal_winners or {}
+def build_pages(live, ids, lang='ko', monthly_medals=None, yearly_medals=None):
+    monthly_medals = monthly_medals or {}
+    yearly_medals = yearly_medals or {}
     labels = LABELS[lang]
     pages_dir = PAGES_DIR if lang == 'ko' else PAGES_DIR_EN
     url_prefix = 'recipes' if lang == 'ko' else 'en/recipes'
@@ -959,8 +973,12 @@ def build_pages(live, ids, lang='ko', medal_winners=None):
         robots_meta = '<meta name="robots" content="noindex,follow">' if thin else ''
 
         medal_badge = (
-            f'<span class="medal-badge" title="{esc(medal_winners[pid])}">🥇 {labels["medal_label"]}</span>'
-            if pid in medal_winners else ''
+            f'<span class="medal-badge" title="{esc(monthly_medals[pid])}">🥇 {labels["medal_label"]}</span>'
+            if pid in monthly_medals else ''
+        )
+        medal_badge += (
+            f'<span class="yearly-medal-badge" title="{esc(yearly_medals[pid])}">🏆 {labels["yearly_medal_label"]}</span>'
+            if pid in yearly_medals else ''
         )
 
         html_out = PAGE_TEMPLATE.format(
@@ -1025,18 +1043,18 @@ def main():
             json.dump(records, f, ensure_ascii=False, indent=1)
         print(f'recipes.json: froze {newly_assigned} new page_id(s)')
 
-    medal_winners = load_medal_winners()
+    monthly_medals, yearly_medals = load_medal_winners()
 
-    slim = build_index(live, ids, medal_winners)
+    slim = build_index(live, ids, monthly_medals, yearly_medals)
     print(f'recipes-index.json: {len(slim)} records')
 
     en_map = build_index_en(live, ids)
     print(f'recipes-index-en.json: {len(en_map)} records')
 
-    urls = build_pages(live, ids, lang='ko', medal_winners=medal_winners)
+    urls = build_pages(live, ids, lang='ko', monthly_medals=monthly_medals, yearly_medals=yearly_medals)
     print(f'recipe pages generated (ko): {len(urls)}')
 
-    urls_en = build_pages(live, ids, lang='en', medal_winners=medal_winners)
+    urls_en = build_pages(live, ids, lang='en', monthly_medals=monthly_medals, yearly_medals=yearly_medals)
     print(f'recipe pages generated (en): {len(urls_en)}')
 
     build_sitemap(urls, urls_en)

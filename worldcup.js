@@ -70,6 +70,13 @@ var WorldCup = (function () {
     en: { byePrefix: 'Bye', championLabel: 'Champion of the Month!', restart: 'Play Again' }
   };
 
+  // opts.championLabel overrides STR[lang].championLabel - callers outside
+  // the monthly "이달의 조식" admin tool (e.g. the yearly Hall of Fame vote)
+  // have their own wording for the champion screen.
+  function resolveChampionLabel(opts, t) {
+    return (opts && typeof opts.championLabel === 'string') ? opts.championLabel : t.championLabel;
+  }
+
   var ANNOUNCE_DURATION_MS = 1200;
 
   function announceText(size, lang) {
@@ -200,7 +207,7 @@ var WorldCup = (function () {
       container.innerHTML =
         '<div class="wc-champion">' +
         '<div class="crown">🏆</div>' +
-        '<div class="champion-label">' + escapeHtml(t.championLabel) + '</div>' +
+        '<div class="champion-label">' + escapeHtml(resolveChampionLabel(opts, t)) + '</div>' +
         '<div class="thumb">' + thumbHTML(champion) + '</div>' +
         '<div class="title">' + escapeHtml(cardTitle(champion)) + '</div>' +
         '</div>';

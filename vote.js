@@ -4,30 +4,104 @@
   // Fill in after deploying the vote-api Cloudflare Worker (cloudflare-worker/vote-api.js).
   var VOTE_API_URL = 'https://misty-hill-0027.howaboutbreakfast2020.workers.dev';
 
-  var content = document.getElementById('hallContent');
-  var tabsEl = document.getElementById('hallTabs');
+  var activeSection = document.getElementById('voteActiveSection');
+  var archiveContent = document.getElementById('archiveContent');
   var langToggle = document.getElementById('langToggle');
 
   var state = {
-    rounds: [],
+    rounds: [],  // every round in monthly-vote.json (legacy monthly + current yearly)
     byId: {},
-    tallies: {}, // round_id -> {page_id: count}
-    active: null, // the currently-open-for-voting round, or null
-    period: 'all',
+    active: null, // the yearly round currently open for voting, or null
+    tallies: {},  // round_id -> {page_id: count} - only fetched for yearly rounds
   };
+
+  var MONTH_NAMES_KO = ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'];
 
   function todayKST() {
     // en-CA gives YYYY-MM-DD directly, matching how dates are stored everywhere else on the site.
     return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Seoul' });
   }
 
+  function isYearly(r) { return !!r.target_year; }
+
+  // The Hall of Fame page only ever runs one round at a time, and only the
+  // yearly "올해의 조식" kind - legacy monthly rounds are history, listed in
+  // the admin tool but never surfaced here.
   function findActiveRound(rounds) {
     var today = todayKST();
-    return rounds.find(function (r) { return !r.winner && r.vote_start <= today && today <= r.vote_end; }) || null;
+    return rounds.filter(isYearly).find(function (r) {
+      return !r.winner && r.vote_start <= today && today <= r.vote_end;
+    }) || null;
   }
 
   function votedKeyFor(roundId) {
     return 'habVoted:' + roundId;
+  }
+
+  function sumTally(tally) {
+    var total = 0;
+    Object.keys(tally || {}).forEach(function (k) { total += (tally[k] || 0); });
+    return total;
+  }
+
+  function titleFor(r) {
+    return Shared.hasStaticEn(r, 'title') ? Shared.localizedText(r, 'title') : (r.title || I18N.t('untitled_fallback'));
+  }
+
+  function dateLabel(r) {
+    if (!r.date) return '';
+    var parts = r.date.split('-');
+    return parts[0] + '.' + parts[1] + '.' + parts[2];
+  }
+
+  function daysUntil(dateStr) {
+    var a = new Date(todayKST() + 'T00:00:00+09:00');
+    var b = new Date(dateStr + 'T00:00:00+09:00');
+    return Math.round((b - a) / 86400000);
+  }
+
+  function deadlineDateLabel(dateStr) {
+    if (I18N.getLang() === 'en') {
+      var d = new Date(dateStr + 'T00:00:00+09:00');
+      return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    }
+    var parts = dateStr.split('-');
+    var mm = parseInt(parts[1], 10);
+    var dd = parseInt(parts[2], 10);
+    return MONTH_NAMES_KO[mm - 1] + ' ' + dd + '일';
+  }
+
+  function rankLabel(n) {
+    return I18N.getLang() === 'en' ? ('#' + n) : (n + I18N.t('hall_rank_suffix'));
+  }
+
+  // Both return ready-to-insert HTML (dynamic text already escaped inside) -
+  // built procedurally per language, rather than via empty-string i18n
+  // suffix/prefix keys, since I18N.t() falls back to the Korean string
+  // whenever the current language's value is falsy/empty.
+  function deadlineText(round) {
+    var ddayLabel = 'D-' + Math.max(daysUntil(round.vote_end), 0);
+    var base = Shared.escapeHtml(I18N.t('vote_deadline_label')) +
+      ' <span class="dday">' + Shared.escapeHtml(ddayLabel) + '</span> · ' +
+      Shared.escapeHtml(deadlineDateLabel(round.vote_end));
+    return I18N.getLang() === 'en' ? base : (base + Shared.escapeHtml(I18N.t('vote_deadline_until')));
+  }
+
+  function participationText(totalParticipants) {
+    var n = totalParticipants.toLocaleString();
+    return I18N.getLang() === 'en'
+      ? (n + Shared.escapeHtml(I18N.t('vote_participation_suffix')))
+      : (Shared.escapeHtml(I18N.t('vote_participation_prefix')) + n + Shared.escapeHtml(I18N.t('vote_participation_suffix')));
+  }
+
+  // KO and EN order "votes earned / total / percent" differently, so this
+  // is built per-language rather than via concatenated i18n suffix keys.
+  function winnerVotesLineText(winnerVotes, total, pct) {
+    var wv = winnerVotes.toLocaleString();
+    var t = total.toLocaleString();
+    return I18N.getLang() === 'en'
+      ? (wv + ' votes · ' + pct + '% of ' + t + ' total')
+      : (wv + '표 획득 · 전체 ' + t + '표 중 ' + pct + '%');
   }
 
   Promise.all([
@@ -45,10 +119,10 @@
       data.all.forEach(function (r) { state.byId[r.page_id] = r; });
       state.active = findActiveRound(state.rounds);
 
-      // Every round's tally is fetched once up front (there are only a
-      // handful of rounds - one per month since launch) so switching
-      // between 이번 달/올해/전체 tabs afterward is instant, no refetch.
-      return Promise.all(state.rounds.map(function (r) {
+      // Only yearly rounds are ever shown on this page (active or in the
+      // archive), so only their tallies are worth fetching.
+      var yearlyRounds = state.rounds.filter(isYearly);
+      return Promise.all(yearlyRounds.map(function (r) {
         return fetch(VOTE_API_URL + '/tally?round=' + encodeURIComponent(r.id))
           .then(function (res) { return res.ok ? res.json() : {}; })
           .catch(function () { return {}; })
@@ -56,211 +130,200 @@
       }));
     })
     .then(function () {
-      bindTabs();
       bindLangToggle();
-      render();
+      renderActive();
+      renderArchive();
     })
     .catch(function (err) {
-      content.innerHTML = '<div class="hall-empty">' + I18N.t('load_error_archive') + '</div>';
+      activeSection.innerHTML = '<div class="poty-no-active">' + I18N.t('load_error_archive') + '</div>';
       console.error(err);
     });
 
-  function bindTabs() {
-    Array.prototype.forEach.call(tabsEl.querySelectorAll('button'), function (btn) {
-      btn.addEventListener('click', function () {
-        state.period = btn.getAttribute('data-period');
-        Array.prototype.forEach.call(tabsEl.querySelectorAll('button'), function (b) {
-          b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
-        });
-        render();
-      });
-    });
-  }
+  // ============ 투표 진행 중 섹션 ============
 
-  function roundsForPeriod(period) {
-    if (period === 'month') {
-      var month = todayKST().slice(0, 7);
-      return state.rounds.filter(function (r) { return r.target_month === month; });
-    }
-    if (period === 'year') {
-      var year = todayKST().slice(0, 4);
-      return state.rounds.filter(function (r) { return r.target_month && r.target_month.slice(0, 4) === year; });
-    }
-    return state.rounds;
-  }
-
-  // Sums each candidate's vote count across every round in the given
-  // period - a page_id normally only ever appears as a candidate once,
-  // but this adds correctly even in the rare case it's re-nominated.
-  function leaderboardFor(period) {
-    var rounds = roundsForPeriod(period);
-    var totals = {};
-    var monthOf = {};
-    rounds.forEach(function (r) {
-      var tally = state.tallies[r.id] || {};
-      (r.candidates || []).forEach(function (pid) {
-        totals[pid] = (totals[pid] || 0) + (tally[pid] || 0);
-        if (!monthOf[pid]) monthOf[pid] = r.target_month;
-      });
-    });
-    // Most rounds so far had exactly one manually-picked candidate each
-    // (no real vote competition), so a plain vote-count sort would always
-    // surface the same fixed order. A random tiebreaker (assigned once per
-    // render, not inside the comparator) rotates who gets the big spot
-    // while still respecting real vote totals whenever those differ.
-    return Object.keys(totals)
-      .map(function (pid) { return { pid: pid, votes: totals[pid], month: monthOf[pid], _r: Math.random() }; })
-      .filter(function (row) { return state.byId[row.pid]; })
-      .sort(function (a, b) { return (b.votes - a.votes) || (a._r - b._r); });
-  }
-
-  var MONTH_NAMES_KO = ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'];
-  var MONTH_NAMES_EN = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
-  function monthLabel(targetMonth) {
-    if (!targetMonth) return '';
-    var mm = parseInt(targetMonth.slice(5, 7), 10);
-    var names = I18N.getLang() === 'en' ? MONTH_NAMES_EN : MONTH_NAMES_KO;
-    return names[mm - 1] || '';
-  }
-
-  function titleFor(r) {
-    return Shared.hasStaticEn(r, 'title') ? Shared.localizedText(r, 'title') : (r.title || I18N.t('untitled_fallback'));
-  }
-
-  function votesLabel(n) {
-    var lang = I18N.getLang();
-    return lang === 'en' ? (n + (n === 1 ? ' vote' : ' votes')) : (n + I18N.t('hall_votes_suffix'));
-  }
-
-  function dateLabel(r) {
-    if (!r.date) return '';
-    var parts = r.date.split('-');
-    return parts[0] + '.' + parts[1] + '.' + parts[2];
-  }
-
-  // A leaderboard row is votable only if it's a candidate of the round
-  // that's *currently* open for voting - every other row (past winners,
-  // other periods) is read-only, since the vote API itself only accepts
-  // a vote for the active round's own candidates.
-  function activeVoteState(pid) {
-    if (!state.active) return null;
-    if ((state.active.candidates || []).indexOf(pid) === -1) return null;
-    var votedPageId = localStorage.getItem(votedKeyFor(state.active.id));
-    return { roundId: state.active.id, voted: !!votedPageId, isMine: votedPageId === pid };
-  }
-
-  function voteButtonHTML(pid) {
-    var vs = activeVoteState(pid);
-    if (!vs) return '';
-    var label = vs.isMine ? I18N.t('vote_voted_btn') : I18N.t('vote_btn');
-    return (
-      '<button type="button" class="hall-vote-btn" data-page-id="' + Shared.escapeHtml(pid) + '" data-round-id="' + Shared.escapeHtml(vs.roundId) + '"' +
-      (vs.voted ? ' disabled' : '') + ' aria-pressed="' + (vs.isMine ? 'true' : 'false') + '">' + Shared.escapeHtml(label) + '</button>'
-    );
-  }
-
-  function render() {
-    var rows = leaderboardFor(state.period);
-    if (!rows.length) {
-      content.innerHTML = '<div class="hall-empty">' + I18N.t('hall_empty') + '</div>';
+  function renderActive() {
+    var round = state.active;
+    if (!round) {
+      activeSection.innerHTML =
+        '<section class="poty-active"><div class="poty-no-active">' +
+        Shared.escapeHtml(I18N.t('vote_no_active_title')) +
+        '<p>' + Shared.escapeHtml(I18N.t('vote_no_active_desc')) + '</p>' +
+        '</div></section>';
       return;
     }
 
-    var first = rows[0];
-    var firstR = state.byId[first.pid];
-    var podiumRest = rows.slice(1, 3);
-    var rest = rows.slice(3, 10);
+    var candidateRecords = (round.candidates || [])
+      .map(function (pid) { return state.byId[pid]; })
+      .filter(Boolean);
+    var tally = state.tallies[round.id] || {};
+    var totalVotes = sumTally(tally);
 
-    // A vote <button> can't nest inside the card's <a> (invalid HTML,
-    // unpredictable tap behavior), so when a podium row happens to be
-    // the currently-votable candidate, its button renders as a sibling
-    // right under the card instead of inside it.
-    var firstHTML =
-      '<div class="hall-first-wrap">' +
-      '<a class="hall-first" href="' + Shared.escapeHtml(Shared.recipeUrl(firstR)) + '">' +
-      '<div class="hall-first-media">' + Shared.thumbHTML(firstR, 40) + '<span class="hall-first-rank">' + Shared.escapeHtml(monthLabel(first.month)) + '</span></div>' +
-      '<div class="hall-first-meta"><span>' + Shared.escapeHtml(dateLabel(firstR)) + '</span><span class="votes">' + Shared.escapeHtml(votesLabel(first.votes)) + '</span></div>' +
-      '<span class="hall-first-title">' + Shared.escapeHtml(titleFor(firstR)) + '</span>' +
-      '</a>' + voteButtonHTML(first.pid) + '</div>';
+    var headHTML =
+      '<div class="poty-active-head">' +
+      '<div class="poty-active-eyebrow"><span class="year">' + Shared.escapeHtml(round.target_year) + '</span>' +
+      '<span class="label">' + Shared.escapeHtml(I18N.t('vote_active_label')) + '</span></div>' +
+      '<div class="poty-countdown">' + deadlineText(round) + '</div></div>';
 
-    var sideHTML = podiumRest.map(function (row, i) {
-      var r = state.byId[row.pid];
-      return (
-        '<div class="hall-side-wrap">' +
-        '<a class="hall-side-item" href="' + Shared.escapeHtml(Shared.recipeUrl(r)) + '">' +
-        '<div class="hall-side-media">' + Shared.thumbHTML(r, 28) + '<span class="hall-side-rank">' + Shared.escapeHtml(monthLabel(row.month)) + '</span></div>' +
-        '<div class="hall-side-info"><span class="meta">' + Shared.escapeHtml(dateLabel(r)) + '</span>' +
-        '<span class="title">' + Shared.escapeHtml(titleFor(r)) + '</span>' +
-        '<span class="votes">' + Shared.escapeHtml(votesLabel(row.votes)) + '</span></div>' +
-        '</a>' + voteButtonHTML(row.pid) + '</div>'
-      );
-    }).join('');
+    var participationHTML = '<p class="poty-participation">' + participationText(totalVotes) + '</p>';
 
-    var restHTML = rest.map(function (row, i) {
-      var r = state.byId[row.pid];
-      return (
-        '<li><span class="hall-rest-rank">' + Shared.escapeHtml(monthLabel(row.month)) + '</span>' +
-        '<a class="title" href="' + Shared.escapeHtml(Shared.recipeUrl(r)) + '">' + Shared.escapeHtml(titleFor(r)) + '</a>' +
-        '<span class="hall-rest-votes">' + Shared.escapeHtml(votesLabel(row.votes)) + '</span>' +
-        voteButtonHTML(row.pid) +
-        '</li>'
-      );
-    }).join('');
+    var votedPageId = localStorage.getItem(votedKeyFor(round.id));
+    var hasVoted = !!(votedPageId && state.byId[votedPageId]);
 
-    content.innerHTML =
-      '<div class="hall-podium">' + firstHTML + '<div class="hall-podium-side">' + sideHTML + '</div></div>' +
-      (rest.length ? (
-        '<div class="hall-rest-wrap"><div class="hall-rest"><h2>' + Shared.escapeHtml(I18N.t('hall_rest_heading')) + '</h2>' +
-        '<ol class="hall-rest-list">' + restHTML + '</ol></div>' +
-        '<aside class="hall-howto">' +
-        '<span class="hall-howto-eyebrow">' + Shared.escapeHtml(I18N.t('hall_howto_eyebrow')) + '</span>' +
-        '<span class="hall-howto-title">' + Shared.escapeHtml(I18N.t('hall_howto_title')) + '</span>' +
-        '<p class="hall-howto-desc">' + Shared.escapeHtml(I18N.t('hall_howto_desc')) + '</p>' +
-        '<a href="privacy.html#vote">' + Shared.escapeHtml(I18N.t('hall_howto_privacy_link')) + '</a>' +
-        '</aside></div>'
-      ) : '');
+    var bodyHTML = hasVoted
+      ? doneCardHTML(state.byId[votedPageId])
+      : '<div id="wcStage" class="wc-wrap"></div>';
 
-    Array.prototype.forEach.call(content.querySelectorAll('.hall-vote-btn:not([disabled])'), function (btn) {
-      btn.addEventListener('click', function (e) {
-        e.preventDefault();
-        castVote(btn.getAttribute('data-round-id'), btn.getAttribute('data-page-id'), btn);
-      });
+    var noteHTML = hasVoted ? '' : (
+      '<div class="poty-note">💡 <span>' + Shared.escapeHtml(I18N.t('vote_hidden_tally_note')) + '</span></div>'
+    );
+
+    activeSection.innerHTML = '<section class="poty-active">' + headHTML + participationHTML + bodyHTML + noteHTML + '</section>';
+
+    if (hasVoted) {
+      bindReplayButton(round, candidateRecords);
+    } else {
+      playBracket(document.getElementById('wcStage'), candidateRecords, round, true);
+    }
+  }
+
+  function doneCardHTML(record) {
+    return (
+      '<div class="poty-done">' +
+      '<div class="check">✅</div>' +
+      '<div class="eyebrow">' + Shared.escapeHtml(I18N.t('vote_done_eyebrow')) + '</div>' +
+      '<div class="my-pick-label">' + Shared.escapeHtml(I18N.t('vote_done_mypick_label')) + '</div>' +
+      '<div class="thumb">' + Shared.thumbHTML(record, 60) + '</div>' +
+      '<div class="title">' + Shared.escapeHtml(titleFor(record)) + '</div>' +
+      '<p class="msg">' + Shared.escapeHtml(I18N.t('vote_done_msg')) + '</p>' +
+      '<button type="button" class="replay-btn" id="replayBtn">' + Shared.escapeHtml(I18N.t('vote_replay_btn')) + '</button>' +
+      '</div>'
+    );
+  }
+
+  function championLabelFor(round) {
+    return round.target_year + I18N.t('vote_champion_label_prefix');
+  }
+
+  // submitOnComplete=false is the "다시 둘러보기" replay - plays for fun only,
+  // the real vote (if any) stays exactly as first submitted.
+  function playBracket(container, candidates, round, submitOnComplete) {
+    WorldCup.start(container, candidates, {
+      lang: I18N.getLang(),
+      championLabel: championLabelFor(round),
+      onComplete: function (champion) {
+        if (submitOnComplete) submitVote(round.id, champion);
+      },
     });
   }
 
-  function castVote(roundId, pageId, btn) {
-    btn.disabled = true;
-    var original = btn.textContent;
-    btn.textContent = I18N.t('vote_loading');
+  function bindReplayButton(round, candidates) {
+    var btn = document.getElementById('replayBtn');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var doneCard = btn.closest('.poty-done');
+      var wrap = document.createElement('div');
+      wrap.className = 'wc-wrap';
+      wrap.id = 'wcStage';
+      doneCard.replaceWith(wrap);
+      playBracket(wrap, candidates, round, false);
+    });
+  }
 
+  function submitVote(roundId, champion) {
     fetch(VOTE_API_URL + '/vote', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ round_id: roundId, page_id: pageId }),
+      body: JSON.stringify({ round_id: roundId, page_id: champion.page_id }),
     })
       .then(function (r) { return r.json().then(function (body) { return { ok: r.ok, status: r.status, body: body }; }); })
       .then(function (res) {
-        if (res.ok) {
-          localStorage.setItem(votedKeyFor(roundId), pageId);
-          state.tallies[roundId] = state.tallies[roundId] || {};
-          state.tallies[roundId][pageId] = (state.tallies[roundId][pageId] || 0) + 1;
-          render();
+        if (res.ok || res.status === 409) {
+          // 409 (already voted) can happen on a double-submit race - either
+          // way, from here on this browser should see itself as having voted.
+          localStorage.setItem(votedKeyFor(roundId), champion.page_id);
+          // Let WorldCup's own champion screen (crown + title) stay on
+          // screen for a moment before swapping to the fuller "done" card.
+          setTimeout(renderActive, 900);
           return;
         }
-        btn.disabled = false;
-        btn.textContent = original;
-        var msg = res.status === 409 ? I18N.t('vote_error_duplicate') : I18N.t('vote_error_generic');
-        alert(msg);
-        if (res.status === 409) {
-          localStorage.setItem(votedKeyFor(roundId), pageId);
-          render();
-        }
+        showSubmitError();
       })
-      .catch(function () {
-        btn.disabled = false;
-        btn.textContent = original;
-        alert(I18N.t('vote_error_generic'));
-      });
+      .catch(function () { showSubmitError(); });
+  }
+
+  function showSubmitError() {
+    var stage = document.getElementById('wcStage');
+    if (!stage || !stage.parentNode) return;
+    var note = document.createElement('div');
+    note.className = 'poty-note';
+    note.innerHTML = '⚠️ <span>' + Shared.escapeHtml(I18N.t('vote_error_generic')) + '</span>';
+    stage.parentNode.insertBefore(note, stage.nextSibling);
+  }
+
+  // ============ 역대 올해의 조식 아카이브 ============
+
+  function winnerBlockHTML(round) {
+    var winnerRec = state.byId[round.winner];
+    if (!winnerRec) return '';
+    var tally = state.tallies[round.id] || {};
+    var total = sumTally(tally);
+    var winnerVotes = tally[round.winner] || 0;
+    var pct = total > 0 ? Math.round((winnerVotes / total) * 100) : 0;
+
+    var others = (round.candidates || [])
+      .filter(function (pid) { return pid !== round.winner; })
+      .map(function (pid) { return { pid: pid, votes: tally[pid] || 0 }; })
+      .filter(function (row) { return state.byId[row.pid]; })
+      .sort(function (a, b) { return b.votes - a.votes; });
+
+    var winnerHTML =
+      '<a class="poty-winner" href="' + Shared.escapeHtml(Shared.recipeUrl(winnerRec)) + '">' +
+      '<div class="poty-winner-media">' + Shared.thumbHTML(winnerRec, 60) +
+      '<span class="year-badge">' + Shared.escapeHtml(round.target_year) + '</span></div>' +
+      '<div class="poty-winner-info">' +
+      '<span class="eyebrow">🏆 ' + Shared.escapeHtml(round.target_year) + Shared.escapeHtml(I18N.t('hall_winner_eyebrow_suffix')) + '</span>' +
+      '<span class="title">' + Shared.escapeHtml(titleFor(winnerRec)) + '</span>' +
+      '<span class="votes">' + winnerVotesLineText(winnerVotes, total, pct) + '</span>' +
+      '<span class="meta">' + Shared.escapeHtml(dateLabel(winnerRec)) + '</span>' +
+      '</div></a>';
+
+    var restHeadingHTML = others.length
+      ? '<div class="poty-rest-heading">' + Shared.escapeHtml(I18N.t('hall_rest_heading_prefix')) + others.length +
+        Shared.escapeHtml(I18N.t('hall_rest_heading_suffix')) + '</div>'
+      : '';
+
+    var restGridHTML = others.map(function (row, i) {
+      var r = state.byId[row.pid];
+      var pct2 = total > 0 ? Math.round((row.votes / total) * 100) : 0;
+      return (
+        '<a class="poty-rest-item" href="' + Shared.escapeHtml(Shared.recipeUrl(r)) + '">' +
+        '<span class="rank">' + Shared.escapeHtml(rankLabel(i + 2)) + '</span>' +
+        Shared.thumbHTML(r, 30) +
+        '<span class="title">' + Shared.escapeHtml(titleFor(r)) + '</span>' +
+        '<span class="votes">' + row.votes.toLocaleString() + ' · ' + pct2 + '%</span>' +
+        '</a>'
+      );
+    }).join('');
+
+    return (
+      '<div class="poty-year-block">' + winnerHTML + restHeadingHTML +
+      (restGridHTML ? '<div class="poty-rest-grid">' + restGridHTML + '</div>' : '') +
+      '</div>'
+    );
+  }
+
+  function renderArchive() {
+    var finished = state.rounds
+      .filter(function (r) { return isYearly(r) && r.winner; })
+      .sort(function (a, b) { return b.id.localeCompare(a.id); });
+
+    if (!finished.length) {
+      archiveContent.innerHTML =
+        '<div class="poty-archive-empty"><div class="big">' + Shared.escapeHtml(I18N.t('hall_archive_empty_title')) + '</div>' +
+        '<p>' + Shared.escapeHtml(I18N.t('hall_archive_empty_desc')) + '</p></div>';
+      return;
+    }
+    archiveContent.innerHTML = finished.map(winnerBlockHTML).join('');
   }
 
   function bindLangToggle() {

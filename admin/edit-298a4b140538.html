@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261006">
+<link rel="stylesheet" href="../styles.css?v=20261228">
 <style>
   /* This page reuses the public site's design tokens (--paper, --ink, --teal,
      --clay, --line, --radius, etc.) from ../styles.css rather than defining
@@ -189,7 +189,7 @@
     <button type="button" class="tab-btn" data-tab="otdTab">오늘의 조식</button>
     <button type="button" class="tab-btn" data-tab="essayTab">에세이 후보</button>
     <button type="button" class="tab-btn" data-tab="missingTab">빠진 날짜</button>
-    <button type="button" class="tab-btn" data-tab="voteTab">이달의 투표</button>
+    <button type="button" class="tab-btn" data-tab="voteTab">올해의 투표</button>
     <button type="button" class="tab-btn" data-tab="wcTab">월드컵 테스트</button>
   </div>
 
@@ -310,17 +310,17 @@
   </div>
 
   <div id="voteTab" class="tabpage">
-    <p class="hint">"이달의 조식" 투표 라운드를 등록하고, 마감된 투표는 집계해서 우승을 확정합니다.</p>
+    <p class="hint">"올해의 조식" 투표 라운드를 등록하고, 마감된 투표는 집계해서 우승을 확정합니다. (과거에 등록된 월간 "이달의 조식" 라운드도 아래 목록에 함께 표시됩니다)</p>
     <div id="voteRoundsList"></div>
 
     <h2 style="font-size:1rem; margin-top:24px;">새 투표 라운드 등록</h2>
     <form id="voteRoundForm">
-      <label for="vTargetMonth">대상 월 (후보들이 올라온 달, YYYY-MM)</label>
-      <input type="text" id="vTargetMonth" placeholder="2026-08">
-      <label for="vVoteStart">투표 시작일 (보통 다음 달 1일)</label>
-      <input type="text" id="vVoteStart" placeholder="2026-09-01">
-      <label for="vVoteEnd">투표 종료일 (보통 다음 달 7일)</label>
-      <input type="text" id="vVoteEnd" placeholder="2026-09-07">
+      <label for="vTargetYear">대상 연도 (올해의 조식을 뽑을 연도, YYYY)</label>
+      <input type="text" id="vTargetYear" placeholder="2026">
+      <label for="vVoteStart">투표 시작일 (예: 12월 20일)</label>
+      <input type="text" id="vVoteStart" placeholder="2026-12-20">
+      <label for="vVoteEnd">투표 종료일 (예: 12월 31일)</label>
+      <input type="text" id="vVoteEnd" placeholder="2026-12-31">
 
       <div id="voteCandSlots"></div>
 
@@ -340,8 +340,8 @@
   <div id="status" style="display:none"></div>
 </div>
 
-<script src="../i18n.js?v=20261006"></script>
-<script src="../shared.js?v=20261006"></script>
+<script src="../i18n.js?v=20261228"></script>
+<script src="../shared.js?v=20261228"></script>
 <script src="../worldcup.js"></script>
 <script>
 (function () {
@@ -391,7 +391,7 @@
   var voteRoundsList = document.getElementById('voteRoundsList');
   var voteRoundForm = document.getElementById('voteRoundForm');
   var voteRoundSaveBtn = document.getElementById('voteRoundSaveBtn');
-  var vTargetMonth = document.getElementById('vTargetMonth');
+  var vTargetYear = document.getElementById('vTargetYear');
   var vVoteStart = document.getElementById('vVoteStart');
   var vVoteEnd = document.getElementById('vVoteEnd');
 
@@ -766,7 +766,8 @@
       });
   }
 
-  // ---- 이달의 조식 (Breakfast of the Month) vote round management ----
+  // ---- 올해의 조식 (Breakfast of the Year) vote round management
+  //      (also lists legacy 이달의 조식 / Breakfast of the Month rounds) ----
 
   function todayStr() {
     var d = new Date();
@@ -812,7 +813,8 @@
 
       var head = document.createElement('div');
       head.className = 'vrr-head';
-      head.innerHTML = '<span>' + escapeText(round.id) + ' (대상: ' + escapeText(round.target_month) + ')</span>' +
+      var targetLabel = round.target_year ? ('연도 ' + round.target_year) : ('월 ' + round.target_month);
+      head.innerHTML = '<span>' + escapeText(round.id) + ' (대상 ' + escapeText(targetLabel) + ')</span>' +
         '<span class="vrr-status">' + escapeText(status) + '</span>';
       row.appendChild(head);
 
@@ -919,11 +921,11 @@
       showStatus('err', '후보는 서로 달라야 합니다.');
       return;
     }
-    var targetMonth = vTargetMonth.value.trim();
+    var targetYear = vTargetYear.value.trim();
     var voteStart = vVoteStart.value.trim();
     var voteEnd = vVoteEnd.value.trim();
-    if (!/^\d{4}-\d{2}$/.test(targetMonth) || !/^\d{4}-\d{2}-\d{2}$/.test(voteStart) || !/^\d{4}-\d{2}-\d{2}$/.test(voteEnd)) {
-      showStatus('err', '날짜 형식을 확인해주세요 (YYYY-MM / YYYY-MM-DD).');
+    if (!/^\d{4}$/.test(targetYear) || !/^\d{4}-\d{2}-\d{2}$/.test(voteStart) || !/^\d{4}-\d{2}-\d{2}$/.test(voteEnd)) {
+      showStatus('err', '날짜 형식을 확인해주세요 (YYYY / YYYY-MM-DD).');
       return;
     }
 
@@ -931,7 +933,7 @@
     voteRoundSaveBtn.textContent = '등록 중...';
     submitToWorker({
       action: 'add_vote_round',
-      round: { target_month: targetMonth, candidates: candidates, vote_start: voteStart, vote_end: voteEnd },
+      round: { target_year: targetYear, candidates: candidates, vote_start: voteStart, vote_end: voteEnd },
     })
       .then(function (res) {
         if (res.ok) {
