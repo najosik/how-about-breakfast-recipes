@@ -85739,7 +85739,7 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "수고했어올해도 직장인 조식",
+  "title": "통당근 오븐구이",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -85754,8 +85754,8 @@
    "직장인"
   ],
   "intro": "20201231, 오븐에 충분히 구운 당근의 단맛은 팬에 적당히 데친 그것과는 차원이 다르다. 당근을 구성하는 분자 차원에서 끌어올린 고급스러운 단맛이다. \n-당근 1개를 적당히 잘라 팬에 올리고 올리브오일을 두른다. \n-200도에 30분, 소금과 후추를 곁들인다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 당근 1개(약 200g)\n- 올리브오일 2t\n- 소금 한 꼬집\n- 후추 약간",
+  "steps": "1. 오븐을 200도로 예열한다.\n2. 당근은 껍질째 씻어 물기를 닦고, 길게 4등분해 손가락 굵기로 자른다.\n3. 오븐 팬에 올리고 올리브오일을 고루 버무려 서로 겹치지 않게 편다.\n4. 200도에서 30분 굽는다. 15분쯤에 한 번 뒤집는다.\n5. 소금과 후추를 뿌린다.",
   "raw": "20201231, 오븐에 충분히 구운 당근의 단맛은 팬에 적당히 데친 그것과는 차원이 다르다. 당근을 구성하는 분자 차원에서 끌어올린 고급스러운 단맛이다. \n\n-당근 1개를 적당히 잘라 팬에 올리고 올리브오일을 두른다. \n-200도에 30분, 소금과 후추를 곁들인다. \n\n#수고했어올해도\n\n#직장인 #조식 #아침밥 #아침밥상 #나의프랑스식오븐요리 #당근 #breakfast #carrot #salad",
   "pre_label": "D-43",
   "image": "https://images.how-about-breakfast.com/images/pre-43.jpg",
@@ -85763,13 +85763,6 @@
    "https://images.how-about-breakfast.com/images/pre-43.jpg",
    "https://images.how-about-breakfast.com/images/pre-43_2.jpg"
   ],
-  "_en": {
-   "hash": "a6cb15c61a1a61e857b3cc93a7172f35de0cf90ff99d3efd3d10bde347db1536",
-   "title": "Well Done This Year Too: Office Worker's Breakfast",
-   "intro": "20201231, The sweetness of a carrot roasted thoroughly in the oven is on a completely different level from one simply blanched in a pan — a refined sweetness drawn out at the molecular level of the carrot itself. \n-Cut 1 carrot into pieces, lay it in a pan, and drizzle with olive oil. \n-Roast at 200°C for 30 minutes, and finish with salt and pepper.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "수고했어올해도-직장인-조식"
  },
  {
