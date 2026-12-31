@@ -50575,7 +50575,7 @@
   "weather": "-5도/대체로흐림",
   "failed": false,
   "calories": null,
-  "title": "모닝루틴 파스타 홍합탕",
+  "title": "홍합 국물 파스타",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -50598,8 +50598,8 @@
    "홍합탕"
   ],
   "intro": "20221231, #조식다이어리 638, -5도/대체로흐림\nHappy New Year! \n파스타면을 삶는다. 먹다 남은 홍합탕 국물에 파슬리를 한 움큼 떼어 넣는다. 파스타면을 넣고 면에 국물이 배일 때까지 끓인다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 스파게티 90g\n- 남은 홍합탕 국물 250ml(홍합과 마늘을 물에 넣고 끓이다가, 입이 벌어지면 5분 더 끓여 대파와 후추를 넣으면 끝)\n- 파슬리 한 움큼\n- 후추 약간",
+  "steps": "1. 끓는 물에 스파게티를 포장지 시간보다 3분 짧게 삶는다.\n2. 넓은 팬에 홍합탕 국물을 붓고 팔팔 끓인다.\n3. 스파게티를 넣고 중강불에서 3분, 국물이 면에 밸 때까지 저으며 졸인다.\n4. 파슬리를 손으로 뜯어 넣는다.\n5. 후추를 뿌린다.",
   "raw": "20221231, #조식다이어리 638, -5도/대체로흐림\n\nHappy New Year! \n\n파스타면을 삶는다. 먹다 남은 홍합탕 국물에 파슬리를 한 움큼 떼어 넣는다. 파스타면을 넣고 면에 국물이 배일 때까지 끓인다. \n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #파스타 #홍합탕 #홍합\n#breakfast #pasta #musselsoup #mussel",
   "image": "https://images.how-about-breakfast.com/images/638.jpg",
   "gallery": [
@@ -50608,13 +50608,6 @@
    "https://images.how-about-breakfast.com/images/638_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/638.mp4",
-  "_en": {
-   "hash": "96c550d5fefcdd89099f2502fc19e36c1692d3ac0e6e80b787a9a177b4b9c943",
-   "title": "Mussel Broth Pasta",
-   "intro": "20221231, #breakfastdiary 638, -5°C/mostly cloudy\nHappy New Year!\nBoil the pasta. Add a handful of parsley to the leftover mussel broth from last night. Add the pasta and simmer until the noodles soak up the broth.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "모닝루틴-파스타-홍합탕"
  },
  {
