@@ -50461,7 +50461,7 @@
   "weather": "-10도/맑음, 11분/운동",
   "failed": false,
   "calories": null,
-  "title": "청경채두부탕 모닝루틴 두부",
+  "title": "청경채 두부탕",
   "credit": null,
   "hashtags": [
    "bokchoy",
@@ -50486,8 +50486,8 @@
    "홈쿡"
   ],
   "intro": "20230102, #조식다이어리 639, -10도/맑음, 11분/운동\n23년엔 어마어마한 대단한 결심 보다 그냥 하는 한 해가 되기로, \n정말 간단한 #청경채두부탕\n-끓는 물 500ml에 표고버섯, 두부를 넣고 끓인다. \n-간장 1/2, 청주 1, 치킨파우더 1/2를 넣어 간을 한다. \n-청경채를 4~5등분해서 넣고 살짝 데치듯 삶는다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 두부 1/2모(약 150g)\n- 표고버섯 4개\n- 청경채 2포기\n- 물 500ml\n- 간장 1/2T\n- 청주 1T\n- 치킨파우더 1/2T",
+  "steps": "1. 표고버섯은 기둥을 떼고 도톰하게 썬다. 두부는 한입 크기로 깍둑 썬다.\n2. 청경채는 4~5등분하고 줄기와 잎을 나눈다.\n3. 끓는 물에 표고버섯과 두부를 넣고 중불에서 5분 끓인다.\n4. 간장, 청주, 치킨파우더로 간한다.\n5. 청경채 줄기를 넣고 30초, 잎을 넣고 30초 더 끓인다.",
   "raw": "20230102, #조식다이어리 639, -10도/맑음, 11분/운동\n\n23년엔 어마어마한 대단한 결심 보다 그냥 하는 한 해가 되기로, \n\n정말 간단한 #청경채두부탕\n\n-끓는 물 500ml에 표고버섯, 두부를 넣고 끓인다. \n-간장 1/2, 청주 1, 치킨파우더 1/2를 넣어 간을 한다. \n-청경채를 4~5등분해서 넣고 살짝 데치듯 삶는다. \n\n#직장인 #조식 #아침밥 #아침밥상 #먹스타그램 #홈쿡 #집밥 #혼밥 #모닝루틴 #미라클모닝 #두부 #청경채 #표고버섯\n#breakfast #bokchoy #dubu #tofu #mushroom ",
   "image": "https://images.how-about-breakfast.com/images/639.jpg",
   "gallery": [
@@ -50495,13 +50495,6 @@
    "https://images.how-about-breakfast.com/images/639_2.jpg",
    "https://images.how-about-breakfast.com/images/639_3.jpg"
   ],
-  "_en": {
-   "hash": "1ad31fe8456cf0ba504298804803bc2f81d0c170b01c3b192fe0cc49ad5587d4",
-   "title": "Bok Choy Tofu Soup",
-   "intro": "20230102, #breakfastdiary 639, -10°C/clear, 11min/exercise\nInstead of huge, dramatic resolutions this year, I've decided 2023 will just be a year of doing.\nA really simple #bokchoytofusoup\n1. Bring 500ml of water to a boil and add shiitake mushrooms and tofu.\n2. Season with 1/2 soy sauce, 1 cooking wine, and 1/2 chicken powder.\n3. Cut the bok choy into 4-5 pieces, add it in, and simmer briefly until just tender.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "청경채두부탕-모닝루틴-두부"
  },
  {
