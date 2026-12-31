@@ -25600,7 +25600,7 @@
   "weather": "2도/대체로 흐림",
   "failed": false,
   "calories": null,
-  "title": "비트고구마샐러드 비트 고구마",
+  "title": "비트 고구마 샐러드",
   "credit": "@chef_zouheir",
   "hashtags": [
    "고구마",
@@ -25612,8 +25612,8 @@
    "조식다이어리"
   ],
   "intro": "20250101 #조식다이어리 1274, 2도/대체로 흐림\n글쎄,\n해님과 달님을\n삼백예순다섯 개나\n공짜로 받았지 뭡니까\n그 위에 수없이 많은 별빛과\n새소리와 구름과 그리고\n꽃과 물소리와 바람과\n풀벌레 소리들은\n덤으로 받았지 뭡니까\n이제,\n또 다시 삼백예순 다섯개의\n새로운 해님과 달님을\n공짜로 받을 차례입니다.\n그 위에\n얼마나 더 많은 좋은 것들을\n덤으로 받을지 모르는 일입니다\n그렇게 잘 살면 되는 일입니다\n그 위에 더 무엇을 바라시겠습니까?\n(나태주, 새해인사)\n그렇게 잘 살면 되는 일입니다. 25년 첫 조식은 #비트고구마샐러드",
-  "ingredients": "비트 1개, 고구마 2개, 리코타치즈, 올리브오일, 소금, 후추, (드레싱) 올리브오일 2T, 발사믹식초 1T, 꿀 1T\n\n👉이렇게\n1. 비트와 고구마 다듬어서 깍둑썰기한다. 오븐 팬에 담고 올리브오일, 소금, 후추 얹고 골고루 섞어서 200 오븐에 30분 굽는다. \n2. 올리브오일 2T, 발사믹식초 1T, 꿀 1T 넣고 섞어서 드레싱을 만든다. \n3. 믹싱볼에 비트, 고구마 넣고 호두, 드레싱 넣고 넣고 골고루 섞는다. \n4. 접시에 담고 리코타치즈, 파슬리 얹는다. \n\nInspired by @chef_zouheir\n\n#조식 #레시피 #미라클모닝 #비트 #고구마",
-  "steps": null,
+  "ingredients": "- 비트 1개 \n- 고구마 2개 \n- 리코타치즈 \n- 올리브오일 \n- 소금 \n- 후추 \n- 드레싱(올리브오일 2T, 발사믹식초 1T, 꿀 1T)",
+  "steps": "1. 비트와 고구마 다듬어서 깍둑썰기한다. 오븐 팬에 담고 올리브오일, 소금, 후추 얹고 골고루 섞어서 200 오븐에 30분 굽는다. \n2. 올리브오일 2T, 발사믹식초 1T, 꿀 1T 넣고 섞어서 드레싱을 만든다. \n3. 믹싱볼에 비트, 고구마 넣고 호두, 드레싱 넣고 넣고 골고루 섞는다. \n4. 접시에 담고 리코타치즈, 파슬리 얹는다. ",
   "raw": "20250101 #조식다이어리 1274, 2도/대체로 흐림\n\n글쎄,\n해님과 달님을\n삼백예순다섯 개나\n공짜로 받았지 뭡니까\n\n그 위에 수없이 많은 별빛과\n새소리와 구름과 그리고\n꽃과 물소리와 바람과\n풀벌레 소리들은\n덤으로 받았지 뭡니까\n\n이제,\n또 다시 삼백예순 다섯개의\n새로운 해님과 달님을\n공짜로 받을 차례입니다.\n\n그 위에\n얼마나 더 많은 좋은 것들을\n덤으로 받을지 모르는 일입니다\n\n그렇게 잘 살면 되는 일입니다\n그 위에 더 무엇을 바라시겠습니까?\n(나태주, 새해인사)\n\n그렇게 잘 살면 되는 일입니다. 25년 첫 조식은 #비트고구마샐러드\n\n👉재료는\n비트 1개, 고구마 2개, 리코타치즈, 올리브오일, 소금, 후추, (드레싱) 올리브오일 2T, 발사믹식초 1T, 꿀 1T\n\n👉이렇게\n1. 비트와 고구마 다듬어서 깍둑썰기한다. 오븐 팬에 담고 올리브오일, 소금, 후추 얹고 골고루 섞어서 200 오븐에 30분 굽는다. \n2. 올리브오일 2T, 발사믹식초 1T, 꿀 1T 넣고 섞어서 드레싱을 만든다. \n3. 믹싱볼에 비트, 고구마 넣고 호두, 드레싱 넣고 넣고 골고루 섞는다. \n4. 접시에 담고 리코타치즈, 파슬리 얹는다. \n\nInspired by @chef_zouheir\n\n#조식 #레시피 #미라클모닝 #비트 #고구마",
   "image": "https://images.how-about-breakfast.com/images/1274.jpg",
   "gallery": [
@@ -25622,13 +25622,6 @@
    "https://images.how-about-breakfast.com/images/1274_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/1274.mp4",
-  "_en": {
-   "hash": "fc7b3e81cdbcbc8f1e9c57d180b4258d5296ca98633fdaa44b6c9b0762616afc",
-   "title": "Beet Sweet Potato Salad",
-   "intro": "20250101 #breakfastdiary 1274, 2°C/mostly cloudy\nWell,\nI got the sun and moon\nthree hundred sixty-five of them\nfor free, if you think about it\nAnd on top of that, countless starlight\nand birdsong and clouds and\nflowers and the sound of water and wind\nand the sound of insects in the grass\nwere all thrown in for free too\nNow,\nit's time again to receive\nthree hundred sixty-five new\nsuns and moons\nfor free\nAnd who knows how many more good things\nwill come thrown in on top of that\nJust live well, that's all there is to it\nWhat more could you possibly ask for on top of that?\n(Na Tae-ju, New Year's Greeting)\nJust live well, that's all there is to it. The first breakfast of '25 is #beetsweetpotatosalad",
-   "ingredients": "1 beet, 2 sweet potatoes, ricotta cheese, olive oil, salt, pepper, (dressing) 2T olive oil, 1T balsamic vinegar, 1T honey",
-   "steps": "1. Trim the beet and sweet potato and cut into cubes. Place on an oven tray, add olive oil, salt, and pepper, toss well, and roast in a 200°C oven for 30 minutes.\n2. Mix 2T olive oil, 1T balsamic vinegar, and 1T honey to make the dressing.\n3. In a mixing bowl, combine the beet and sweet potato with walnuts and the dressing, and toss well.\n4. Plate it and top with ricotta cheese and parsley.\n\nInspired by @chef_zouheir\n\n#breakfast #recipe #miraclemorning #beet #sweetpotato"
-  },
   "page_id": "비트고구마샐러드-비트-고구마"
  },
  {
