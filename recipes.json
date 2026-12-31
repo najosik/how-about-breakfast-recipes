@@ -38532,7 +38532,7 @@
   "weather": "0도/흐림, 21분/운동(Y)",
   "failed": false,
   "calories": null,
-  "title": "비트사과샐러드 비트",
+  "title": "비트 사과 샐러드",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38543,8 +38543,8 @@
    "조식다이어리"
   ],
   "intro": "20240102, #조식다이어리 940, 0도/흐림, 21분/운동(Y)\n갑분 수박샐러드 느낌의 #비트사과샐러드\n비트는 껍질째 1시간 정도 충분히 삶는다. 비트와 사과 1/2개 네모나게 썬다. \n(오늘의 킥) 자른 뒤 사과에는 레몬주스를 뿌려둔다. 갈변도 막고 상큼함을 더할 수 있다. \n비트와 사과를 볼에 담아 비네그레트 드레싱, 딜 뜯어서 넣고 골고루 섞는다. 접시에 담고 페타 치즈를 올린다. 잠깐, 먹기 전에 올리브오일과 후추 조금~",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 비트 1개(약 200g)\n- 사과 1/2개\n- 페타치즈 40g\n- 레몬즙 1t\n- 딜 2~3줄기\n- 올리브오일 1/2t(마무리용)\n- 후추 약간\n- 드레싱(올리브오일 2t, 화이트와인 비니거 1t, 소금 한 꼬집)",
+  "steps": "1. 비트는 껍질째 씻어 1시간, 젓가락이 쑥 들어갈 때까지 삶는다.\n2. 한 김 식혀 껍질을 벗기고 1.5cm로 네모나게 썬다.\n3. 사과도 같은 크기로 썰어 바로 레몬즙을 뿌린다.\n4. 볼에 비트와 사과를 담고 드레싱과 뜯은 딜을 넣어 골고루 섞는다.\n5. 접시에 담고 페타치즈를 올린다.\n6. 먹기 직전 올리브오일과 후추를 뿌린다.",
   "raw": "20240102, #조식다이어리 940, 0도/흐림, 21분/운동(Y)\n\n갑분 수박샐러드 느낌의 #비트사과샐러드\n\n비트는 껍질째 1시간 정도 충분히 삶는다. 비트와 사과 1/2개 네모나게 썬다. \n(오늘의 킥) 자른 뒤 사과에는 레몬주스를 뿌려둔다. 갈변도 막고 상큼함을 더할 수 있다. \n비트와 사과를 볼에 담아 비네그레트 드레싱, 딜 뜯어서 넣고 골고루 섞는다. 접시에 담고 페타 치즈를 올린다. 잠깐, 먹기 전에 올리브오일과 후추 조금~\n\n#조식 #레시피 #미라클모닝 #비트",
   "image": "https://images.how-about-breakfast.com/images/940.jpg",
   "gallery": [
@@ -38553,13 +38553,6 @@
    "https://images.how-about-breakfast.com/images/940_3.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/940.mp4",
-  "_en": {
-   "hash": "36235567e7f1fce8ac44d63a8c3e310a82bcfc37a4dda28085c221f3e3929765",
-   "title": "Beet and Apple Salad",
-   "intro": "20240102, #breakfastdiary 940, 0°C/cloudy, 21 min/workout (Y)\n#beetandapplesalad, which suddenly gives off watermelon-salad vibes\nBoil the beet whole, skin on, for about an hour until fully cooked. Cut the beet and half an apple into small cubes. \n(Today's trick) After cutting, sprinkle the apple with lemon juice — it keeps the browning at bay and adds a bit of freshness. \nPut the beet and apple in a bowl with vinaigrette dressing and torn dill, and mix well. Plate it and top with feta cheese. Wait — before eating, a little olive oil and pepper~",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "비트사과샐러드-비트"
  },
  {
