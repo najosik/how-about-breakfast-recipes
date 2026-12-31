@@ -85595,7 +85595,7 @@
   "weather": null,
   "failed": false,
   "calories": null,
-  "title": "강제훈 니스풍참치샐러드",
+  "title": "니스풍 참치샐러드",
   "credit": null,
   "hashtags": [
    "breakfast",
@@ -85610,8 +85610,8 @@
    "직장인"
   ],
   "intro": "20200102, 2021 신축년, 흰 소의 해. 다르게 읽으면 새로 짓거나 신의 축복도 될 법한 ‘신축’. 그 말뜻처럼 이 세상을 새로 짓거나 신의 축복을 가득 내려 코로나19로 점철된 2020년을 물리치고 새로운 2021년을 지으소서. 금곡마을에서 태어난 금송아지가 기원합니다.\n2021년, 신의 축복을 기대해보자. \n-세상에서 제일 예쁜 버터헤드레터스를 깨끗이 씻어 4등분 한다. \n-적양파, 방울토마토, 아스파라거스, 그린빈, 계란, 블랙올리브를 사이좋게 플레이팅한다. \n-홀그레인 머스타드, 화이트와인 비니거, 올리브 오일 드레싱과 후추를 곁들인다.",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 버터헤드레터스 1포기(약 150g)\n- 계란 2개\n- 아스파라거스 4대\n- 그린빈 60g\n- 방울토마토 5개\n- 적양파 1/8개\n- 블랙올리브 6개\n- 후추 약간\n- 드레싱(홀그레인 머스타드 1t, 화이트와인 비니거 1t, 올리브오일 2t)",
+  "steps": "1. 계란은 끓는 물에 8분 삶아 찬물에 식히고 반으로 자른다.\n2. 끓는 물에 그린빈을 3분, 아스파라거스를 1분 30초 데쳐 찬물에 헹군다.\n3. 버터헤드레터스는 씻어 물기를 털고 심을 남긴 채 4등분한다.\n4. 적양파는 얇게 썰어 찬물에 담갔다 건지고, 방울토마토는 반으로 자른다.\n5. 드레싱 재료를 섞는다.\n6. 접시에 레터스를 놓고 나머지를 종류별로 모아 담는다.\n7. 드레싱을 두르고 후추를 뿌린다.",
   "raw": "20200102, 2021 신축년, 흰 소의 해. 다르게 읽으면 새로 짓거나 신의 축복도 될 법한 ‘신축’. 그 말뜻처럼 이 세상을 새로 짓거나 신의 축복을 가득 내려 코로나19로 점철된 2020년을 물리치고 새로운 2021년을 지으소서. 금곡마을에서 태어난 금송아지가 기원합니다.\n#강제훈\n\n2021년, 신의 축복을 기대해보자. \n\n-세상에서 제일 예쁜 버터헤드레터스를 깨끗이 씻어 4등분 한다. \n-적양파, 방울토마토, 아스파라거스, 그린빈, 계란, 블랙올리브를 사이좋게 플레이팅한다. \n-홀그레인 머스타드, 화이트와인 비니거, 올리브 오일 드레싱과 후추를 곁들인다. \n\n#직장인 #조식 #아침밥 #아침밥상 #나의프랑스식샐러드 #니스풍참치샐러드 #breakfast #salad #nicestylesalad",
   "pre_label": "2021-01-02-2",
   "image": "https://images.how-about-breakfast.com/images/2021-01-02-x.jpg",
@@ -85619,13 +85619,6 @@
    "https://images.how-about-breakfast.com/images/2021-01-02-x.jpg",
    "https://images.how-about-breakfast.com/images/2021-01-02-x_2.jpg"
   ],
-  "_en": {
-   "hash": "3b5b716e92a6d80807a3d4b99153874a76b8ea63a27429f2d1924e748e591a2c",
-   "title": "Kang Je-hun's Niçoise-Style Tuna Salad",
-   "intro": "20200102\n2021 is the Year of Sinchuk, the White Ox. Read a different way, 'sinchuk' could also mean 'newly built' or 'divine blessing.' In that spirit, may this world be newly built, may it be filled with divine blessing, may 2020 with all its COVID-19 be driven out and a new 2021 be raised up in its place. So prays this golden calf, born in Geumgok village.\nHere's hoping for divine blessing in 2021.\n-Wash the prettiest butterhead lettuce in the world and cut it into quarters.\n-Arrange red onion, cherry tomatoes, asparagus, green beans, egg, and black olives together nicely.\n-Add a dressing of whole-grain mustard, white wine vinegar, and olive oil, along with a bit of pepper.",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "강제훈-니스풍참치샐러드"
  },
  {
