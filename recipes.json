@@ -38678,7 +38678,7 @@
   "weather": "-1/눈",
   "failed": false,
   "calories": null,
-  "title": "아보카도크로스티니 아보카도",
+  "title": "아보카도 크로스티니",
   "credit": null,
   "hashtags": [
    "레시피",
@@ -38689,8 +38689,8 @@
    "조식다이어리"
   ],
   "intro": "20231230, #조식다이어리 937, -1/눈 \n아보카도는 신문에 싸서 실온에 둔다. 그리고 가끔 열어 얼마나 익었는지 확인해 보고 좀 더 따뜻한 곳으로 혹은 서늘한 곳으로 옮겨둔다. 아보카도를 맛있게 먹는 방법이다. \n올리브 오일 3, 화이트 와인 비니거 1에 방울토마토 잘라서 재워둔다.  \n아보카도 1개 반으로 가르고 껍질을 벗겨서 썬다. \n빵에 올리브 오일 두르고 앞뒤로 굽는다. \n빵에 재워 둔 방울토마토 올리고 소금 조금, 아보카도 올리고 레몬 주스, 레몬 제스트, 올리브 오일 조금, 후추후추후추\n*오래 전 망원동에 있었던 Pers의 레시피",
-  "ingredients": null,
-  "steps": null,
+  "ingredients": "- 사워도우 2장\n- 아보카도 1개\n- 방울토마토 12개\n- 레몬 1/2개(즙과 제스트)\n- 올리브오일 1T(빵 굽기 2t, 마무리 1t)\n- 소금 한 꼬집\n- 후추 넉넉히\n- 드레싱(올리브오일 3t, 화이트와인 비니거 1t)",
+  "steps": "1. 방울토마토는 반으로 잘라 드레싱에 10~15분 재워 둔다.\n2. 아보카도는 반으로 갈라 씨와 껍질을 벗기고 얇게 썬다.\n3. 팬에 올리브오일 2t를 두르고 빵을 앞뒤로 노릇하게 굽는다.\n4. 빵에 재워 둔 방울토마토를 올리고 소금을 조금 뿌린다.\n5. 아보카도를 올리고 레몬즙, 레몬 제스트, 올리브오일 1t, 후추를 뿌린다.",
   "raw": "20231230, #조식다이어리 937, -1/눈 \n\n아보카도는 신문에 싸서 실온에 둔다. 그리고 가끔 열어 얼마나 익었는지 확인해 보고 좀 더 따뜻한 곳으로 혹은 서늘한 곳으로 옮겨둔다. 아보카도를 맛있게 먹는 방법이다. \n\n#아보카도크로스티니\n\n올리브 오일 3, 화이트 와인 비니거 1에 방울토마토 잘라서 재워둔다.  \n아보카도 1개 반으로 가르고 껍질을 벗겨서 썬다. \n빵에 올리브 오일 두르고 앞뒤로 굽는다. \n빵에 재워 둔 방울토마토 올리고 소금 조금, 아보카도 올리고 레몬 주스, 레몬 제스트, 올리브 오일 조금, 후추후추후추\n\n*오래 전 망원동에 있었던 Pers의 레시피\n\n#조식 #레시피 #미라클모닝 #아보카도 ",
   "image": "https://images.how-about-breakfast.com/images/937.jpg",
   "gallery": [
@@ -38698,13 +38698,6 @@
    "https://images.how-about-breakfast.com/images/937_2.jpg"
   ],
   "video": "https://images.how-about-breakfast.com/images/937.mp4",
-  "_en": {
-   "hash": "8f9f58520c9af47eaf1d1c19503b9e3b0ac6a946d2b4ed847dce928e6c464c19",
-   "title": "Avocado Crostini",
-   "intro": "20231230, #breakfastdiary 937, -1°C/snow \nWrap the avocado in newspaper and leave it at room temperature. Open it up now and then to check how ripe it is, and move it somewhere warmer or cooler as needed. That's how to get the most out of an avocado. \nMarinate halved cherry tomatoes in 3 olive oil and 1 white wine vinegar. \nHalve one avocado, peel, and slice. \nDrizzle bread with olive oil and toast on both sides. \nTop the bread with the marinated cherry tomatoes and a little salt, then the avocado, lemon juice, lemon zest, a touch more olive oil, and pepper, pepper, pepper\n*A recipe from Pers, a place that used to be in Mangwon-dong long ago",
-   "ingredients": "",
-   "steps": ""
-  },
   "page_id": "아보카도크로스티니-아보카도"
  },
  {
